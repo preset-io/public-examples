@@ -1,10 +1,6 @@
 dashboard_title: Workaroo Example - User Dashboard
 description: null
-css: "\nCopy\n\n/* Workaroo – User Dashboard */\n \n.dashboard-component-chart-holder\
-  \ {\n  border: 1px #ededed solid;\n}\n \n \n.dragdroppable-row {\n  border-radius:\
-  \ 12px;\n  overflow: hidden;\n}\n \n.dashboard-filter-panel a {\n  background-color:\
-  \ white !important;\n}\n\n/* Canvas */\n.dashboard-content,\n.dashboard-content\
-  \ > .grid-container {\n  background-color: #DEE6F2 !important;\n}\n \n \n"
+css: ''
 slug: null
 certified_by: ''
 certification_details: ''

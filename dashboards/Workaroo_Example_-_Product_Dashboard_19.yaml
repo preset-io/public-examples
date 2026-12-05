@@ -1,11 +1,7 @@
 dashboard_title: Workaroo Example - Product Dashboard
 description: Feature usage, platform distribution, and user behavior analytics for
   Workaroo. Uses synthetic data for demonstration purposes.
-css: ".dashboard-component-chart-holder {\n  border: 1px #f9f9f9 solid;\n  border-radius:\
-  \ 2px;\n}\n\n.dashboard-component-chart-holder:has([class*=\"big_number\"]) {\n\
-  \  background-color:#f9f9f9;\n}\n\n\n \n.dashboard-filter-panel a {\n  background-color:\
-  \ #575799 !important;\n}\n\n/* Canvas */\n.dashboard-content,\n.dashboard-content\
-  \ > .grid-container {\n  background-color: #FFFFFF !important;\n}\n "
+css: ''
 slug: null
 certified_by: ''
 certification_details: ''

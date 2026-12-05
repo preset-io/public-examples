@@ -1,11 +1,7 @@
 dashboard_title: Workaroo Example - HR Dashboard
 description: HR analytics across headcount, hiring, attrition, and employee engagement
   for Workaroo (2023-2026)
-css: ".dashboard-component-chart-holder {\n  border: 1px #575799 solid;\n}\n\n.dashboard-component-chart-holder:has([class*=\"\
-  big_number\"]) {\n  background-color:#D3D3FF;\n}\n\n.dragdroppable-row {\n  border-radius:\
-  \ 1px;\n  overflow: hidden;\n}\n \n.dashboard-filter-panel a {\n  background-color:\
-  \ #575799 !important;\n}\n\n/* Canvas */\n.dashboard-content,\n.dashboard-content\
-  \ > .grid-container {\n  background-color: #9D9DCC !important;\n}\n "
+css: ''
 slug: null
 certified_by: ''
 certification_details: ''

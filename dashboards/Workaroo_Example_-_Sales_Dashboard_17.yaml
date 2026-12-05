@@ -1,8 +1,7 @@
 dashboard_title: Workaroo Example - Sales Dashboard
 description: Sales pipeline, performance, rep metrics, and forecasting for Workaroo.
   Uses synthetic data for demonstration purposes.
-css: ".dashboard-component-chart-holder {\n  border: 1px #D5F2E6 solid;\n}\n\n.dragdroppable-row\
-  \ {\n  border-radius: 2px;\n  overflow: hidden;\n}\n \n"
+css: ''
 slug: null
 certified_by: ''
 certification_details: ''

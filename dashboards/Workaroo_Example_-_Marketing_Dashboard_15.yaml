@@ -2,8 +2,7 @@ dashboard_title: Workaroo Example - Marketing Dashboard
 description: Marketing analytics for Workaroo including website traffic, campaign
   performance, and lead generation metrics. Uses synthetic data for demonstration
   purposes.
-css: "/* Canvas */\n.dashboard-content,\n.dashboard-content > .grid-container {\n\
-  \  background-color: #F7F8FB !important;\n}"
+css: ''
 slug: null
 certified_by: ''
 certification_details: ''
