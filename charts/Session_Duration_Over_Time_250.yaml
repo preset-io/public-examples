@@ -66,7 +66,7 @@ params:
   y_axis_title_position: Left
   sort_series_type: sum
   sort_series_ascending: false
-  color_scheme: supersetColors
+  color_scheme: presetColors
   time_shift_color: true
   show_value: false
   only_total: true
@@ -137,7 +137,7 @@ query_context: '{"datasource": {"id": 83, "type": "table"}, "force": false, "que
   "forecastPeriods": 10, "forecastInterval": 0.8, "x_axis_title": "", "x_axis_title_margin":
   0, "y_axis_title": "Minutes", "y_axis_title_margin": 50, "y_axis_title_position":
   "Left", "sort_series_type": "sum", "sort_series_ascending": false, "color_scheme":
-  "supersetColors", "time_shift_color": true, "show_value": false, "only_total": true,
+  "presetColors", "time_shift_color": true, "show_value": false, "only_total": true,
   "percentage_threshold": 0, "area": false, "opacity": 0.2, "markerEnabled": false,
   "markerSize": 6, "zoomable": false, "minorTicks": false, "show_legend": false, "legendType":
   "scroll", "legendOrientation": "top", "x_axis_time_format": "smart_date", "xAxisLabelRotation":

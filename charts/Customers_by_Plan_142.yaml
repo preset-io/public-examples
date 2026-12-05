@@ -44,7 +44,7 @@ params:
     expressionType: SIMPLE
     operator: TEMPORAL_RANGE
     subject: created_at
-  color_scheme: supersetColors
+  color_scheme: presetColors
   show_labels: true
   show_upper_labels: true
   label_type: key_value
@@ -71,8 +71,8 @@ query_context: '{"datasource": {"id": 53, "type": "table"}, "force": false, "que
   "WHERE", "comparator": "churned", "expressionType": "SIMPLE", "operator": "!=",
   "subject": "current_plan"}, {"clause": "WHERE", "comparator": "No filter", "expressionType":
   "SIMPLE", "operator": "TEMPORAL_RANGE", "subject": "created_at"}], "color_scheme":
-  "supersetColors", "show_labels": true, "show_upper_labels": true, "label_type":
-  "key_value", "number_format": "SMART_NUMBER", "date_format": "smart_date", "extra_form_data":
+  "presetColors", "show_labels": true, "show_upper_labels": true, "label_type": "key_value",
+  "number_format": "SMART_NUMBER", "date_format": "smart_date", "extra_form_data":
   {}, "dashboards": [], "force": false, "result_format": "json", "result_type": "full"},
   "result_format": "json", "result_type": "full"}'
 cache_timeout: null

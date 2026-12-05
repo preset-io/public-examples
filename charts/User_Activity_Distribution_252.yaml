@@ -41,7 +41,7 @@ params:
   bins: 15
   normalize: false
   cumulative: false
-  color_scheme: supersetColors
+  color_scheme: presetColors
   show_value: false
   show_legend: false
   x_axis_title: Events per User-Day
@@ -70,7 +70,7 @@ query_context: '{"datasource": {"id": 83, "type": "table"}, "force": false, "que
   "total_events", "groupby": [], "adhoc_filters": [{"clause": "WHERE", "comparator":
   "No filter", "expressionType": "SIMPLE", "operator": "TEMPORAL_RANGE", "subject":
   "date"}], "row_limit": "100000", "bins": 15, "normalize": false, "cumulative": false,
-  "color_scheme": "supersetColors", "show_value": false, "show_legend": false, "x_axis_title":
+  "color_scheme": "presetColors", "show_value": false, "show_legend": false, "x_axis_title":
   "Events per User-Day", "x_axis_format": "SMART_NUMBER", "y_axis_title": "", "y_axis_format":
   "SMART_NUMBER", "extra_form_data": {}, "dashboards": [19], "force": false, "result_format":
   "json", "result_type": "full"}, "result_format": "json", "result_type": "full"}'

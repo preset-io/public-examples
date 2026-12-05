@@ -591,7 +591,7 @@ metadata:
   expanded_slices: {}
   refresh_frequency: 0
   timed_refresh_immune_slices: []
-  color_scheme: marketing
+  color_scheme: presetColors
   label_colors: {}
   cross_filters_enabled: false
   native_filter_configuration:
@@ -1045,16 +1045,8 @@ metadata:
   chart_customization_config: []
   default_filters: '{}'
   filter_bar_orientation: HORIZONTAL
-  color_scheme_domain:
-  - '#afa9ec'
-  - '#5dcaa5'
-  - '#fac775'
-  - '#ed93b1'
-  - '#85b7eb'
-  - '#97c459'
-  shared_label_colors:
-  - email
-  - partner
+  color_scheme_domain: []
+  shared_label_colors: []
   map_label_colors:
     google: '#afa9ec'
     linkedin: '#5dcaa5'

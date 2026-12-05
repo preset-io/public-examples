@@ -764,7 +764,7 @@ metadata:
   expanded_slices: {}
   refresh_frequency: 0
   timed_refresh_immune_slices: []
-  color_scheme: d3Category20b
+  color_scheme: presetColors
   label_colors: {}
   cross_filters_enabled: false
   native_filter_configuration:
@@ -1579,31 +1579,8 @@ metadata:
   chart_customization_config: []
   default_filters: '{}'
   filter_bar_orientation: HORIZONTAL
-  color_scheme_domain:
-  - '#393b79'
-  - '#5254a3'
-  - '#6b6ecf'
-  - '#9c9ede'
-  - '#637939'
-  - '#8ca252'
-  - '#b5cf6b'
-  - '#cedb9c'
-  - '#8c6d31'
-  - '#bd9e39'
-  - '#e7ba52'
-  - '#e7cb94'
-  - '#843c39'
-  - '#ad494a'
-  - '#d6616b'
-  - '#e7969c'
-  - '#7b4173'
-  - '#a55194'
-  - '#ce6dbd'
-  - '#de9ed6'
-  shared_label_colors:
-  - Departures
-  - Employees
-  - Hires
+  color_scheme_domain: []
+  shared_label_colors: []
   map_label_colors:
     Headcount: '#393b79'
     Employees: '#393b79'

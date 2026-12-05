@@ -600,7 +600,7 @@ metadata:
   expanded_slices: {}
   refresh_frequency: 0
   timed_refresh_immune_slices: []
-  color_scheme: blueToGreen
+  color_scheme: presetColors
   label_colors: {}
   cross_filters_enabled: false
   native_filter_configuration:
@@ -1028,23 +1028,8 @@ metadata:
   chart_customization_config: []
   default_filters: '{}'
   filter_bar_orientation: HORIZONTAL
-  color_scheme_domain:
-  - '#3200A7'
-  - '#004CDA'
-  - '#0074F1'
-  - '#0096EF'
-  - '#53BFFF'
-  - '#41C8E6'
-  - '#30DEDE'
-  - '#04D9C7'
-  - '#00EAA2'
-  - '#A6FF93'
-  shared_label_colors:
-  - SUM(total_usage)
-  - web
-  - mobile_ios
-  - mobile_android
-  - mobile_web
+  color_scheme_domain: []
+  shared_label_colors: []
   map_label_colors:
     core: '#3200A7'
     templates: '#004CDA'

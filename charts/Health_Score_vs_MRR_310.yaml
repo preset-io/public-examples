@@ -66,7 +66,7 @@ params:
   y_axis_title_position: Left
   sort_series_type: sum
   sort_series_ascending: false
-  color_scheme: supersetColors
+  color_scheme: presetColors
   time_shift_color: true
   show_value: false
   only_total: true
@@ -134,7 +134,7 @@ query_context: '{"datasource": {"id": 74, "type": "table"}, "force": false, "que
   "forecastPeriods": 10, "forecastInterval": 0.8, "x_axis_title": "Health Score",
   "x_axis_title_margin": 30, "y_axis_title": "MRR", "y_axis_title_margin": 30, "y_axis_title_position":
   "Left", "sort_series_type": "sum", "sort_series_ascending": false, "color_scheme":
-  "supersetColors", "time_shift_color": true, "show_value": false, "only_total": true,
+  "presetColors", "time_shift_color": true, "show_value": false, "only_total": true,
   "percentage_threshold": 0, "markerEnabled": false, "markerSize": 6, "zoomable":
   false, "minorTicks": false, "show_legend": false, "legendType": "scroll", "legendOrientation":
   "top", "x_axis_time_format": "smart_date", "x_axis_number_format": "SMART_NUMBER",

@@ -55,7 +55,7 @@ params:
   y_axis_title_position: Left
   sort_series_type: sum
   sort_series_ascending: false
-  color_scheme: supersetColors
+  color_scheme: presetColors
   time_shift_color: true
   seriesType: line
   opacity: 0.2
@@ -117,8 +117,8 @@ query_context: '{"datasource": {"id": 79, "type": "table"}, "force": false, "que
   [], "forecastEnabled": false, "forecastPeriods": 10, "forecastInterval": 0.8, "x_axis_title":
   "", "x_axis_title_margin": 15, "y_axis_title": "New Signups", "y_axis_title_margin":
   30, "y_axis_title_position": "Left", "sort_series_type": "sum", "sort_series_ascending":
-  false, "color_scheme": "supersetColors", "time_shift_color": true, "seriesType":
-  "line", "opacity": 0.2, "show_value": false, "only_total": true, "percentage_threshold":
+  false, "color_scheme": "presetColors", "time_shift_color": true, "seriesType": "line",
+  "opacity": 0.2, "show_value": false, "only_total": true, "percentage_threshold":
   0, "show_extra_controls": false, "markerEnabled": false, "markerSize": 6, "minorTicks":
   false, "zoomable": false, "show_legend": true, "legendType": "scroll", "legendOrientation":
   "top", "x_axis_time_format": "smart_date", "xAxisLabelRotation": 0, "xAxisLabelInterval":

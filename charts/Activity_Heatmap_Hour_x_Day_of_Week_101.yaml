@@ -64,7 +64,7 @@ params:
   sort_y_axis: value_asc
   normalize_across: heatmap
   legend_type: continuous
-  linear_color_scheme: echarts_gradient
+  linear_color_scheme: superset_seq_1
   border_color:
     a: 1
     b: 0
@@ -122,7 +122,7 @@ query_context: '{"datasource": {"id": 81, "type": "table"}, "force": false, "que
   false, "label": "SUM(total_events)", "optionName": "metric_bq6x5dxvfyj_zgn7bltxtcs",
   "sqlExpression": null}, "adhoc_filters": [], "row_limit": 10000, "sort_x_axis":
   "alpha_asc", "sort_y_axis": "value_asc", "normalize_across": "heatmap", "legend_type":
-  "continuous", "linear_color_scheme": "echarts_gradient", "border_color": {"a": 1,
+  "continuous", "linear_color_scheme": "superset_seq_1", "border_color": {"a": 1,
   "b": 0, "g": 0, "r": 0}, "border_width": 0, "xscale_interval": -1, "yscale_interval":
   -1, "left_margin": "auto", "bottom_margin": "auto", "value_bounds": [null, null],
   "y_axis_format": "SMART_NUMBER", "x_axis_time_format": "smart_date", "xAxisLabelRotation":

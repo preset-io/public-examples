@@ -68,7 +68,7 @@ params:
   y_axis_title_position: Left
   sort_series_type: sum
   sort_series_ascending: false
-  color_scheme: supersetColors
+  color_scheme: presetColors
   time_shift_color: true
   seriesType: line
   opacity: 0.2
@@ -141,17 +141,17 @@ query_context: '{"datasource": {"id": 67, "type": "table"}, "force": false, "que
   "annotation_layers": [], "forecastEnabled": false, "forecastPeriods": 10, "forecastInterval":
   0.8, "x_axis_title": "", "x_axis_title_margin": 0, "y_axis_title": "", "y_axis_title_margin":
   0, "y_axis_title_position": "Left", "sort_series_type": "sum", "sort_series_ascending":
-  false, "color_scheme": "supersetColors", "time_shift_color": true, "seriesType":
-  "line", "opacity": 0.2, "show_value": false, "stack": "Stack", "only_total": true,
-  "percentage_threshold": 0, "show_extra_controls": false, "markerEnabled": false,
-  "markerSize": 6, "minorTicks": false, "zoomable": false, "show_legend": true, "legendType":
-  "scroll", "legendOrientation": "top", "x_axis_time_format": "smart_date", "xAxisLabelRotation":
-  0, "xAxisLabelInterval": "auto", "force_max_interval": false, "rich_tooltip": true,
-  "showTooltipTotal": true, "showTooltipPercentage": false, "tooltipSortByMetric":
-  false, "tooltipTimeFormat": "smart_date", "y_axis_format": "SMART_NUMBER", "logAxis":
-  false, "minorSplitLine": false, "truncateXAxis": true, "truncateYAxis": false, "y_axis_bounds":
-  [null, null], "extra_form_data": {}, "dashboards": [19], "force": false, "result_format":
-  "json", "result_type": "full"}, "result_format": "json", "result_type": "full"}'
+  false, "color_scheme": "presetColors", "time_shift_color": true, "seriesType": "line",
+  "opacity": 0.2, "show_value": false, "stack": "Stack", "only_total": true, "percentage_threshold":
+  0, "show_extra_controls": false, "markerEnabled": false, "markerSize": 6, "minorTicks":
+  false, "zoomable": false, "show_legend": true, "legendType": "scroll", "legendOrientation":
+  "top", "x_axis_time_format": "smart_date", "xAxisLabelRotation": 0, "xAxisLabelInterval":
+  "auto", "force_max_interval": false, "rich_tooltip": true, "showTooltipTotal": true,
+  "showTooltipPercentage": false, "tooltipSortByMetric": false, "tooltipTimeFormat":
+  "smart_date", "y_axis_format": "SMART_NUMBER", "logAxis": false, "minorSplitLine":
+  false, "truncateXAxis": true, "truncateYAxis": false, "y_axis_bounds": [null, null],
+  "extra_form_data": {}, "dashboards": [19], "force": false, "result_format": "json",
+  "result_type": "full"}, "result_format": "json", "result_type": "full"}'
 cache_timeout: null
 uuid: b08697cb-e4f5-4b36-82f8-5e4ae6935209
 version: 1.0.0

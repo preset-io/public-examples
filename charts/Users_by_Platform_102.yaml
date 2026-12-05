@@ -65,7 +65,7 @@ params:
     subject: date
   row_limit: 100
   sort_by_metric: true
-  color_scheme: lyftColors
+  color_scheme: presetColors
   show_labels_threshold: 5
   threshold_for_other: 0
   show_legend: true
@@ -124,7 +124,7 @@ query_context: '{"datasource": {"id": 83, "type": "table"}, "force": false, "que
   "hasCustomLabel": false, "label": "COUNT_DISTINCT(user_id)", "optionName": "metric_tj6dxpdx5da_9fxakhvfu2u",
   "sqlExpression": null}, "adhoc_filters": [{"clause": "WHERE", "comparator": "No
   filter", "expressionType": "SIMPLE", "operator": "TEMPORAL_RANGE", "subject": "date"}],
-  "row_limit": 100, "sort_by_metric": true, "color_scheme": "lyftColors", "show_labels_threshold":
+  "row_limit": 100, "sort_by_metric": true, "color_scheme": "presetColors", "show_labels_threshold":
   5, "threshold_for_other": 0, "show_legend": true, "legendType": "scroll", "legendOrientation":
   "top", "label_type": "key_percent", "number_format": "SMART_NUMBER", "date_format":
   "smart_date", "show_labels": true, "labels_outside": true, "label_line": false,

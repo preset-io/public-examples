@@ -1120,7 +1120,7 @@ metadata:
     - 1543407257
     - 1249625432
     - 788001931
-  color_scheme: blueToGreen
+  color_scheme: presetColors
   refresh_frequency: 0
   expanded_slices: {}
   label_colors: {}
@@ -1389,23 +1389,8 @@ metadata:
     - TAB-S4nwf61YlWo0Pf744O2RC
   filter_bar_orientation: HORIZONTAL
   chart_customization_config: []
-  color_scheme_domain:
-  - '#3200A7'
-  - '#004CDA'
-  - '#0074F1'
-  - '#0096EF'
-  - '#53BFFF'
-  - '#41C8E6'
-  - '#30DEDE'
-  - '#04D9C7'
-  - '#00EAA2'
-  - '#A6FF93'
-  shared_label_colors:
-  - Customers
-  - count
-  - enterprise
-  - free
-  - pro
+  color_scheme_domain: []
+  shared_label_colors: []
   map_label_colors:
     '2026-03-01': '#3200A7'
     '2026-04-01': '#004CDA'

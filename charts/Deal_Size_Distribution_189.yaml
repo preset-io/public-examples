@@ -58,7 +58,7 @@ params:
   bins: 15
   normalize: true
   cumulative: false
-  color_scheme: supersetColors
+  color_scheme: presetColors
   show_value: true
   show_legend: false
   x_axis_title: Deal Size ($)
@@ -92,7 +92,7 @@ query_context: '{"datasource": {"id": 59, "type": "table"}, "force": false, "que
   "comparator": [true], "datasourceWarning": false, "expressionType": "SIMPLE", "filterOptionName":
   "filter_mun72ej8f7_9cg1bl6vzls", "isExtra": false, "isNew": false, "operator": "IN",
   "operatorId": "IN", "sqlExpression": null, "subject": "closed_won"}], "row_limit":
-  10000, "bins": 15, "normalize": true, "cumulative": false, "color_scheme": "supersetColors",
+  10000, "bins": 15, "normalize": true, "cumulative": false, "color_scheme": "presetColors",
   "show_value": true, "show_legend": false, "x_axis_title": "Deal Size ($)", "x_axis_format":
   "SMART_NUMBER", "y_axis_title": "Count", "y_axis_format": ",.1%", "extra_form_data":
   {}, "dashboards": [17], "force": false, "result_format": "json", "result_type":

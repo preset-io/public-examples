@@ -61,7 +61,7 @@ params:
   row_limit: 10
   sort_by_metric: true
   percent_calculation_type: first_step
-  color_scheme: supersetColors
+  color_scheme: presetColors
   show_legend: true
   legendOrientation: top
   label_type: 0
@@ -109,7 +109,7 @@ query_context: '{"datasource": {"id": 84, "type": "table"}, "force": false, "que
   "sqlExpression": null, "datasourceWarning": false, "hasCustomLabel": false, "label":
   "SUM(leads)", "optionName": "metric_rdtdib0lll9_om7qzvw9no"}, "adhoc_filters": [],
   "row_limit": 10, "sort_by_metric": true, "percent_calculation_type": "first_step",
-  "color_scheme": "supersetColors", "show_legend": true, "legendOrientation": "top",
+  "color_scheme": "presetColors", "show_legend": true, "legendOrientation": "top",
   "label_type": 0, "tooltip_label_type": 5, "number_format": "SMART_NUMBER", "show_labels":
   true, "show_tooltip_labels": true, "extra_form_data": {}, "dashboards": [15], "force":
   false, "result_format": "json", "result_type": "full"}, "result_format": "json",

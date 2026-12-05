@@ -68,7 +68,7 @@ params:
   row_limit: 10
   sort_by_metric: true
   percent_calculation_type: first_step
-  color_scheme: supersetColors
+  color_scheme: presetColors
   show_legend: true
   legendOrientation: top
   label_type: 0
@@ -117,11 +117,10 @@ query_context: '{"datasource": {"id": 85, "type": "table"}, "force": false, "que
   "adhoc_filters": [{"clause": "WHERE", "comparator": ["closed_won", "closed_lost"],
   "expressionType": "SIMPLE", "operator": "NOT IN", "subject": "stage"}], "row_limit":
   10, "sort_by_metric": true, "percent_calculation_type": "first_step", "color_scheme":
-  "supersetColors", "show_legend": true, "legendOrientation": "top", "label_type":
-  0, "tooltip_label_type": 5, "number_format": "SMART_NUMBER", "show_labels": true,
-  "show_tooltip_labels": true, "extra_form_data": {}, "dashboards": [17], "force":
-  false, "result_format": "json", "result_type": "full"}, "result_format": "json",
-  "result_type": "full"}'
+  "presetColors", "show_legend": true, "legendOrientation": "top", "label_type": 0,
+  "tooltip_label_type": 5, "number_format": "SMART_NUMBER", "show_labels": true, "show_tooltip_labels":
+  true, "extra_form_data": {}, "dashboards": [17], "force": false, "result_format":
+  "json", "result_type": "full"}, "result_format": "json", "result_type": "full"}'
 cache_timeout: null
 uuid: d3baaf57-ef3f-4707-8755-e35eee2dba24
 version: 1.0.0

@@ -40,7 +40,7 @@ params:
     expressionType: SIMPLE
   row_limit: 100
   sort_by_metric: true
-  color_scheme: supersetColors
+  color_scheme: presetColors
   show_labels_threshold: 5
   threshold_for_other: 0
   show_legend: true
@@ -77,7 +77,7 @@ query_context: '{"datasource": {"id": 61, "type": "table"}, "force": false, "que
   true, "matrixify_charts_per_row": 4, "matrixify_cell_title_template": "", "groupby":
   ["source"], "metric": "count", "adhoc_filters": [{"clause": "WHERE", "subject":
   "signed_up_at", "operator": "TEMPORAL_RANGE", "comparator": "No filter", "expressionType":
-  "SIMPLE"}], "row_limit": 100, "sort_by_metric": true, "color_scheme": "supersetColors",
+  "SIMPLE"}], "row_limit": 100, "sort_by_metric": true, "color_scheme": "presetColors",
   "show_labels_threshold": 5, "threshold_for_other": 0, "show_legend": true, "legendType":
   "scroll", "legendOrientation": "top", "label_type": "key_percent", "number_format":
   "SMART_NUMBER", "date_format": "smart_date", "show_labels": true, "labels_outside":

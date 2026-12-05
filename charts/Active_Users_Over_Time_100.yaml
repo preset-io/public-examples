@@ -81,7 +81,7 @@ params:
   y_axis_title_position: Left
   sort_series_type: sum
   sort_series_ascending: false
-  color_scheme: supersetColors
+  color_scheme: presetColors
   show_value: false
   area: false
   markerEnabled: false
@@ -154,7 +154,7 @@ query_context: '{"datasource": {"id": 78, "type": "table"}, "force": false, "que
   [], "forecastEnabled": false, "forecastPeriods": 10, "forecastInterval": 0.8, "x_axis_title":
   "", "x_axis_title_margin": 15, "y_axis_title": "Active Users", "y_axis_title_margin":
   30, "y_axis_title_position": "Left", "sort_series_type": "sum", "sort_series_ascending":
-  false, "color_scheme": "supersetColors", "show_value": false, "area": false, "markerEnabled":
+  false, "color_scheme": "presetColors", "show_value": false, "area": false, "markerEnabled":
   false, "zoomable": false, "minorTicks": false, "show_legend": false, "x_axis_time_format":
   "smart_date", "xAxisLabelRotation": 0, "xAxisLabelInterval": "auto", "force_max_interval":
   false, "rich_tooltip": true, "showTooltipTotal": true, "showTooltipPercentage":

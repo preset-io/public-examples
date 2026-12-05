@@ -45,7 +45,7 @@ params:
   row_limit: 10
   sort_by_metric: true
   percent_calculation_type: first_step
-  color_scheme: supersetColors
+  color_scheme: presetColors
   show_legend: true
   legendOrientation: top
   label_type: 0
@@ -79,7 +79,7 @@ query_context: '{"datasource": {"id": 92, "type": "table"}, "force": false, "que
   "datasourceWarning": false, "expressionType": "SIMPLE", "hasCustomLabel": true,
   "label": "Candidates", "optionName": "metric_candidates", "sqlExpression": null},
   "adhoc_filters": [], "row_limit": 10, "sort_by_metric": true, "percent_calculation_type":
-  "first_step", "color_scheme": "supersetColors", "show_legend": true, "legendOrientation":
+  "first_step", "color_scheme": "presetColors", "show_legend": true, "legendOrientation":
   "top", "label_type": 0, "tooltip_label_type": 5, "number_format": "SMART_NUMBER",
   "show_labels": true, "show_tooltip_labels": true, "extra_form_data": {}, "dashboards":
   [21], "force": false, "result_format": "json", "result_type": "full"}, "result_format":

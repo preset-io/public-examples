@@ -774,7 +774,7 @@ metadata:
   expanded_slices: {}
   refresh_frequency: 0
   timed_refresh_immune_slices: []
-  color_scheme: preset
+  color_scheme: presetColors
   label_colors: {}
   cross_filters_enabled: true
   native_filter_configuration:
@@ -1543,17 +1543,8 @@ metadata:
   chart_customization_config: []
   default_filters: '{}'
   filter_bar_orientation: HORIZONTAL
-  color_scheme_domain:
-  - '#178f7a'
-  - '#2fc096'
-  - '#1e745e'
-  - '#1d997a'
-  - '#b9e4d8'
-  - '#004e3c'
-  shared_label_colors:
-  - demo
-  - AVG(win_rate)
-  - SUM(amount)
+  color_scheme_domain: []
+  shared_label_colors: []
   map_label_colors:
     All Pipeline: '#178f7a'
     Demo+: '#2fc096'

@@ -66,7 +66,7 @@ params:
     filterOptionName: filter_30l4we9q7ps_w9w979cwpfg
   row_limit: 100
   sort_by_metric: true
-  color_scheme: supersetColors
+  color_scheme: presetColors
   show_labels_threshold: 5
   threshold_for_other: 0
   show_legend: true
@@ -117,7 +117,7 @@ query_context: '{"datasource": {"id": 55, "type": "table"}, "force": false, "que
   "operator": "NOT IN", "operatorId": "NOT_IN", "comparator": [null], "clause": "WHERE",
   "sqlExpression": null, "isExtra": false, "isNew": false, "datasourceWarning": false,
   "filterOptionName": "filter_30l4we9q7ps_w9w979cwpfg"}], "row_limit": 100, "sort_by_metric":
-  true, "color_scheme": "supersetColors", "show_labels_threshold": 5, "threshold_for_other":
+  true, "color_scheme": "presetColors", "show_labels_threshold": 5, "threshold_for_other":
   0, "show_legend": true, "legendType": "scroll", "legendOrientation": "top", "label_type":
   "key", "number_format": "SMART_NUMBER", "date_format": "smart_date", "show_labels":
   true, "labels_outside": true, "label_line": true, "show_total": false, "outerRadius":

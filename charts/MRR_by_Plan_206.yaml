@@ -49,7 +49,7 @@ params:
     expressionType: SIMPLE
   row_limit: 100
   sort_by_metric: true
-  color_scheme: supersetColors
+  color_scheme: presetColors
   show_labels_threshold: 5
   threshold_for_other: 0
   show_legend: true
@@ -94,7 +94,7 @@ query_context: '{"datasource": {"id": 62, "type": "table"}, "force": false, "que
   "optionName": "metric_mrr", "sqlExpression": null}, "adhoc_filters": [{"clause":
   "WHERE", "subject": "started_at", "operator": "TEMPORAL_RANGE", "comparator": "No
   filter", "expressionType": "SIMPLE"}], "row_limit": 100, "sort_by_metric": true,
-  "color_scheme": "supersetColors", "show_labels_threshold": 5, "threshold_for_other":
+  "color_scheme": "presetColors", "show_labels_threshold": 5, "threshold_for_other":
   0, "show_legend": true, "legendType": "scroll", "legendOrientation": "top", "label_type":
   "key", "number_format": "SMART_NUMBER", "date_format": "smart_date", "show_labels":
   true, "labels_outside": true, "label_line": false, "show_total": false, "outerRadius":

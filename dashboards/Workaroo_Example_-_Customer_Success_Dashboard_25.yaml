@@ -1624,31 +1624,8 @@ metadata:
   chart_customization_config: []
   default_filters: '{}'
   filter_bar_orientation: HORIZONTAL
-  color_scheme_domain:
-  - '#6BD3B3'
-  - '#FCC550'
-  - '#408184'
-  - '#66CBE2'
-  - '#EE5960'
-  - '#484E5A'
-  - '#FF874E'
-  - '#03748E'
-  - '#C9BBAB'
-  - '#B17BAA'
-  - '#B5E9D9'
-  - '#FDE2A7'
-  - '#9FC0C1'
-  - '#B2E5F0'
-  - '#F6ACAF'
-  - '#A4A6AC'
-  - '#FFC3A6'
-  - '#81B9C6'
-  - '#E4DDD5'
-  - '#D9BDD5'
-  shared_label_colors:
-  - COUNT(ticket_id)
-  - AVG(score)
-  - AVG(total_events)
+  color_scheme_domain: []
+  shared_label_colors: []
   map_label_colors:
     Accounts: '#6BD3B3'
     AVG(mrr): '#6BD3B3'

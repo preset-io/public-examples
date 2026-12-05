@@ -66,7 +66,7 @@ params:
     comparator: No filter
     expressionType: SIMPLE
   row_limit: 10
-  color_scheme: supersetColors
+  color_scheme: presetColors
   show_legend: true
   legendType: scroll
   legendOrientation: top
@@ -113,7 +113,7 @@ query_context: '{"datasource": {"id": 74, "type": "table"}, "force": false, "que
   "SIMPLE", "hasCustomLabel": true, "label": "Support", "optionName": "metric_support_score",
   "sqlExpression": null}], "adhoc_filters": [{"clause": "WHERE", "subject": "calculated_at",
   "operator": "TEMPORAL_RANGE", "comparator": "No filter", "expressionType": "SIMPLE"}],
-  "row_limit": 10, "color_scheme": "supersetColors", "show_legend": true, "legendType":
+  "row_limit": 10, "color_scheme": "presetColors", "show_legend": true, "legendType":
   "scroll", "legendOrientation": "top", "show_labels": true, "label_type": "value",
   "label_position": "top", "number_format": "SMART_NUMBER", "date_format": "smart_date",
   "is_circle": false, "extra_form_data": {}, "dashboards": [25], "force": false, "result_format":

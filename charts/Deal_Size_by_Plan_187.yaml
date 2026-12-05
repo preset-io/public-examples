@@ -77,7 +77,7 @@ params:
   y_axis_title: ''
   y_axis_title_margin: 0
   y_axis_title_position: Left
-  color_scheme: supersetColors
+  color_scheme: presetColors
   x_ticks_layout: auto
   number_format: SMART_NUMBER
   date_format: smart_date
@@ -117,7 +117,7 @@ query_context: '{"datasource": {"id": 59, "type": "table"}, "force": false, "que
   "datasourceWarning": false, "filterOptionName": "filter_zs24gtvusn_qy4riervu1"}],
   "row_limit": 10000, "whiskerOptions": "Tukey", "x_axis_title": "", "x_axis_title_margin":
   0, "y_axis_title": "", "y_axis_title_margin": 0, "y_axis_title_position": "Left",
-  "color_scheme": "supersetColors", "x_ticks_layout": "auto", "number_format": "SMART_NUMBER",
+  "color_scheme": "presetColors", "x_ticks_layout": "auto", "number_format": "SMART_NUMBER",
   "date_format": "smart_date", "zoomable": false, "extra_form_data": {}, "dashboards":
   [17], "force": false, "result_format": "json", "result_type": "full"}, "result_format":
   "json", "result_type": "full"}'

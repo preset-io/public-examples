@@ -716,7 +716,7 @@ metadata:
   expanded_slices: {}
   refresh_frequency: 0
   timed_refresh_immune_slices: []
-  color_scheme: sales
+  color_scheme: presetColors
   label_colors: {}
   cross_filters_enabled: false
   native_filter_configuration:
@@ -1294,16 +1294,8 @@ metadata:
   chart_customization_config: []
   default_filters: '{}'
   filter_bar_orientation: HORIZONTAL
-  shared_label_colors:
-  - SUM(mrr_change)
-  color_scheme_domain:
-  - '#4169cc'
-  - '#8b5cf6'
-  - '#06a3c4'
-  - '#f59e0b'
-  - '#93c5fd'
-  - '#a99ae8'
-  - '#4ec8d8'
+  shared_label_colors: []
+  color_scheme_domain: []
   map_label_colors:
     SUM(net_new_mrr): '#4169cc'
     enterprise: '#4169cc'
