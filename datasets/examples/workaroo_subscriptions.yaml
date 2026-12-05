@@ -1,0 +1,177 @@
+table_name: workaroo_subscriptions
+main_dttm_col: started_at
+currency_code_column: null
+description: Customer subscriptions with plan, MRR, seats, billing cycle and start/end
+  dates. One row per subscription change (new, upgrade, churn).
+default_endpoint: null
+offset: 0
+cache_timeout: null
+catalog: null
+schema: public
+sql: null
+params: null
+template_params: null
+filter_select_enabled: true
+fetch_values_predicate: null
+extra: null
+normalize_columns: false
+always_filter_main_dttm: false
+folders: null
+uuid: 41f54c05-f4ce-47a8-8f56-66c75a0143f5
+metrics:
+- metric_name: count
+  verbose_name: COUNT(*)
+  metric_type: count
+  expression: COUNT(*)
+  description: Number of rows.
+  d3format: null
+  currency: null
+  extra: null
+  warning_text: null
+  uuid: cd1e6385-437b-4467-8995-ceec713db839
+columns:
+- column_name: ended_at
+  verbose_name: null
+  is_dttm: true
+  is_active: true
+  type: TIMESTAMP WITHOUT TIME ZONE
+  advanced_data_type: null
+  groupby: true
+  filterable: true
+  expression: '"ended_at" + make_interval(days => ((CURRENT_DATE - DATE ''2026-12-31'')
+    / 7 * 7))'
+  description: End date (empty if ongoing).
+  python_date_format: null
+  datetime_format: null
+  extra: null
+  uuid: 28dd5a6f-17bf-4a7c-aafb-d7cb0e2df628
+- column_name: started_at
+  verbose_name: null
+  is_dttm: true
+  is_active: true
+  type: TIMESTAMP WITHOUT TIME ZONE
+  advanced_data_type: null
+  groupby: true
+  filterable: true
+  expression: '"started_at" + make_interval(days => ((CURRENT_DATE - DATE ''2026-12-31'')
+    / 7 * 7))'
+  description: Start date.
+  python_date_format: null
+  datetime_format: null
+  extra: null
+  uuid: 83c33aad-bd66-429e-844a-43a7f61d7437
+- column_name: mrr
+  verbose_name: null
+  is_dttm: false
+  is_active: true
+  type: BIGINT
+  advanced_data_type: null
+  groupby: true
+  filterable: true
+  expression: ''
+  description: Monthly recurring revenue in US dollars.
+  python_date_format: null
+  datetime_format: null
+  extra: null
+  uuid: 8d75e208-6400-41bd-b6f2-07d0d9d187ae
+- column_name: previous_plan
+  verbose_name: null
+  is_dttm: false
+  is_active: true
+  type: TEXT
+  advanced_data_type: null
+  groupby: true
+  filterable: true
+  expression: ''
+  description: Plan before this change.
+  python_date_format: null
+  datetime_format: null
+  extra: null
+  uuid: 6fb00ea7-a1da-42b8-b91c-498e307101d8
+- column_name: seats_purchased
+  verbose_name: null
+  is_dttm: false
+  is_active: true
+  type: BIGINT
+  advanced_data_type: null
+  groupby: true
+  filterable: true
+  expression: ''
+  description: Seats purchased.
+  python_date_format: null
+  datetime_format: null
+  extra: null
+  uuid: 1a10ac99-00aa-4c5b-830d-56f2c72241d5
+- column_name: plan
+  verbose_name: null
+  is_dttm: false
+  is_active: true
+  type: TEXT
+  advanced_data_type: null
+  groupby: true
+  filterable: true
+  expression: ''
+  description: Plan (pro or enterprise for deals; also churned for subscriptions).
+  python_date_format: null
+  datetime_format: null
+  extra: null
+  uuid: 79194b07-51ad-45aa-91ff-1221d4d7c60f
+- column_name: subscription_id
+  verbose_name: null
+  is_dttm: false
+  is_active: true
+  type: BIGINT
+  advanced_data_type: null
+  groupby: true
+  filterable: true
+  expression: ''
+  description: Subscription ID (joins to workaroo_subscriptions).
+  python_date_format: null
+  datetime_format: null
+  extra: null
+  uuid: 23b66700-991f-4e38-bd17-d954daec55b1
+- column_name: change_type
+  verbose_name: null
+  is_dttm: false
+  is_active: true
+  type: TEXT
+  advanced_data_type: null
+  groupby: true
+  filterable: true
+  expression: ''
+  description: 'Subscription change: new, upgrade or churn.'
+  python_date_format: null
+  datetime_format: null
+  extra: null
+  uuid: e2e3b675-b1c2-4aa9-a9d3-0e4d8ec0ac8c
+- column_name: customer_id
+  verbose_name: null
+  is_dttm: false
+  is_active: true
+  type: BIGINT
+  advanced_data_type: null
+  groupby: true
+  filterable: true
+  expression: ''
+  description: Workaroo customer account ID (joins to workaroo_customers).
+  python_date_format: null
+  datetime_format: null
+  extra: null
+  uuid: c25b1ba3-d9aa-4796-b489-6860d748db29
+- column_name: billing_cycle
+  verbose_name: null
+  is_dttm: false
+  is_active: true
+  type: TEXT
+  advanced_data_type: null
+  groupby: true
+  filterable: true
+  expression: ''
+  description: Monthly or annual billing.
+  python_date_format: null
+  datetime_format: null
+  extra: null
+  uuid: 3f595561-f584-48ba-a45f-b3d674f27b0e
+version: 1.0.0
+database_uuid: a2dc77af-e654-49bb-b321-40f6b559a1ee
+data: https://raw.githubusercontent.com/preset-io/public-examples/master/data/workaroo_subscriptions.csv.gz

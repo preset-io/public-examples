@@ -1,0 +1,215 @@
+table_name: Workaroo - Rep Performance Summary
+main_dttm_col: null
+currency_code_column: null
+description: 'Per-rep totals: opportunities, deals won/lost, win rate, revenue won
+  and average sales cycle. Built on workaroo_opportunities and workaroo_sales_reps.'
+default_endpoint: null
+offset: 0
+cache_timeout: null
+catalog: preset_qa
+schema: public
+sql: "SELECT\n    r.rep_id,\n    r.rep_name,\n    r.team,\n    r.region,\n    r.quota_monthly,\n\
+  \    r.is_active,\n    COUNT(DISTINCT o.opportunity_id) AS total_opportunities,\n\
+  \    COUNT(DISTINCT CASE WHEN o.closed_won = 'true' THEN o.opportunity_id END) AS\
+  \ deals_won,\n    COUNT(DISTINCT CASE WHEN o.stage = 'closed_lost' THEN o.opportunity_id\
+  \ END) AS deals_lost,\n    SUM(CASE WHEN o.closed_won = 'true' THEN o.amount::numeric\
+  \ ELSE 0 END) AS revenue_won,\n    ROUND(\n        COUNT(DISTINCT CASE WHEN o.closed_won\
+  \ = 'true' THEN o.opportunity_id END)::numeric /\n        NULLIF(COUNT(DISTINCT\
+  \ CASE WHEN o.stage IN ('closed_won', 'closed_lost') THEN o.opportunity_id END),\
+  \ 0),\n        3\n    ) AS win_rate,\n    ROUND(AVG(CASE WHEN o.closed_won = 'true'\
+  \ THEN o.days_in_pipeline::numeric END), 1) AS avg_sales_cycle\nFROM workaroo_sales_reps\
+  \ r\nLEFT JOIN workaroo_opportunities o ON r.rep_id = o.rep_id\nGROUP BY r.rep_id,\
+  \ r.rep_name, r.team, r.region, r.quota_monthly, r.is_active\nORDER BY revenue_won\
+  \ DESC"
+params: null
+template_params: null
+filter_select_enabled: true
+fetch_values_predicate: null
+extra: null
+normalize_columns: false
+always_filter_main_dttm: false
+folders: []
+uuid: b8c3b486-88cf-4f21-9978-dd9b026fd1e5
+metrics:
+- metric_name: count
+  verbose_name: COUNT(*)
+  metric_type: count
+  expression: COUNT(*)
+  description: Number of rows.
+  d3format: null
+  currency: null
+  extra:
+    warning_markdown: ''
+  warning_text: null
+  uuid: cbb8909d-c5a3-41d2-b91e-02c34ff278ad
+columns:
+- column_name: deals_lost
+  verbose_name: null
+  is_dttm: false
+  is_active: true
+  type: LONGINTEGER
+  advanced_data_type: null
+  groupby: true
+  filterable: true
+  expression: ''
+  description: Deals lost.
+  python_date_format: null
+  datetime_format: null
+  extra: {}
+  uuid: 24e58e66-225f-4c86-8510-ddd0f30083a0
+- column_name: team
+  verbose_name: null
+  is_dttm: false
+  is_active: true
+  type: STRING
+  advanced_data_type: null
+  groupby: true
+  filterable: true
+  expression: ''
+  description: Sales team (inbound, outbound, enterprise).
+  python_date_format: null
+  datetime_format: null
+  extra: {}
+  uuid: 6780075d-65be-4dff-86e7-307efd95d0d5
+- column_name: deals_won
+  verbose_name: null
+  is_dttm: false
+  is_active: true
+  type: LONGINTEGER
+  advanced_data_type: null
+  groupby: true
+  filterable: true
+  expression: ''
+  description: Deals won.
+  python_date_format: null
+  datetime_format: null
+  extra: {}
+  uuid: e9ffd2b2-08a2-410a-b856-3d91f5841d20
+- column_name: rep_id
+  verbose_name: null
+  is_dttm: false
+  is_active: true
+  type: LONGINTEGER
+  advanced_data_type: null
+  groupby: true
+  filterable: true
+  expression: ''
+  description: Sales rep ID (joins to workaroo_sales_reps).
+  python_date_format: null
+  datetime_format: null
+  extra: {}
+  uuid: 266de9b4-520f-4de9-ba12-0024ef2faa9b
+- column_name: total_opportunities
+  verbose_name: null
+  is_dttm: false
+  is_active: true
+  type: LONGINTEGER
+  advanced_data_type: null
+  groupby: true
+  filterable: true
+  expression: ''
+  description: Total opportunities owned.
+  python_date_format: null
+  datetime_format: null
+  extra: {}
+  uuid: 62ca98cf-8ed4-4b03-9c91-9fbca5096e20
+- column_name: quota_monthly
+  verbose_name: null
+  is_dttm: false
+  is_active: true
+  type: LONGINTEGER
+  advanced_data_type: null
+  groupby: true
+  filterable: true
+  expression: ''
+  description: Rep's monthly sales quota in US dollars.
+  python_date_format: null
+  datetime_format: null
+  extra: {}
+  uuid: ef85c41c-04d1-40ed-9c23-a857f17165f4
+- column_name: region
+  verbose_name: null
+  is_dttm: false
+  is_active: true
+  type: STRING
+  advanced_data_type: null
+  groupby: true
+  filterable: true
+  expression: ''
+  description: Geographic region (APAC, EMEA, LATAM; empty for North America).
+  python_date_format: null
+  datetime_format: null
+  extra: {}
+  uuid: 0fd110c3-aadc-45b3-bd99-bbb22be3e1a9
+- column_name: avg_sales_cycle
+  verbose_name: null
+  is_dttm: false
+  is_active: true
+  type: DECIMAL
+  advanced_data_type: null
+  groupby: true
+  filterable: true
+  expression: ''
+  description: Average days from creation to close for closed deals.
+  python_date_format: null
+  datetime_format: null
+  extra: {}
+  uuid: 646d3ba0-9691-41e5-aea0-2a7f4b3a929e
+- column_name: revenue_won
+  verbose_name: null
+  is_dttm: false
+  is_active: true
+  type: DECIMAL
+  advanced_data_type: null
+  groupby: true
+  filterable: true
+  expression: ''
+  description: Total value of won deals in US dollars.
+  python_date_format: null
+  datetime_format: null
+  extra: {}
+  uuid: 4860bbc7-8f4b-4ce2-942a-590d6d163229
+- column_name: rep_name
+  verbose_name: null
+  is_dttm: false
+  is_active: true
+  type: STRING
+  advanced_data_type: null
+  groupby: true
+  filterable: true
+  expression: ''
+  description: Sales rep's name.
+  python_date_format: null
+  datetime_format: null
+  extra: {}
+  uuid: 908ff76b-0e28-4f5e-9e62-c94df3e1db3f
+- column_name: win_rate
+  verbose_name: null
+  is_dttm: false
+  is_active: true
+  type: DECIMAL
+  advanced_data_type: null
+  groupby: true
+  filterable: true
+  expression: ''
+  description: Deals won divided by deals closed (0-1).
+  python_date_format: null
+  datetime_format: null
+  extra: {}
+  uuid: ad6fc53d-6b0c-4540-8617-c4338538f9d7
+- column_name: is_active
+  verbose_name: null
+  is_dttm: false
+  is_active: true
+  type: BOOLEAN
+  advanced_data_type: null
+  groupby: true
+  filterable: true
+  expression: ''
+  description: Whether the record is currently active.
+  python_date_format: null
+  datetime_format: null
+  extra: {}
+  uuid: 8b3bcc7a-f0f5-425a-9dbd-1173eb3887a3
+version: 1.0.0
+database_uuid: a2dc77af-e654-49bb-b321-40f6b559a1ee

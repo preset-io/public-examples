@@ -1,0 +1,104 @@
+slice_name: Deal Size Distribution
+description: null
+certified_by: null
+certification_details: null
+viz_type: histogram_v2
+params:
+  datasource: 59__table
+  viz_type: histogram_v2
+  slice_id: 189
+  matrixify_enable_horizontal_layout: false
+  matrixify_show_column_headers: true
+  matrixify_mode_columns: metrics
+  matrixify_dimension_selection_mode_columns: members
+  matrixify_dimension_columns:
+    dimension: ''
+    values: []
+  matrixify_topn_value_columns: 10
+  matrixify_topn_order_columns: desc
+  matrixify_enable_vertical_layout: false
+  matrixify_show_row_labels: true
+  matrixify_mode_rows: dimensions
+  matrixify_dimension_selection_mode_rows: members
+  matrixify_dimension_rows:
+    dimension: ''
+    values: []
+  matrixify_topn_value_rows: 10
+  matrixify_topn_order_rows: desc
+  matrixify_row_height: 300
+  matrixify_fit_columns_dynamically: true
+  matrixify_charts_per_row: 4
+  matrixify_cell_title_template: ''
+  column: amount
+  groupby: []
+  adhoc_filters:
+  - clause: WHERE
+    comparator: No filter
+    datasourceWarning: false
+    expressionType: SIMPLE
+    filterOptionName: filter_idp4bl9rvri_bcbaeotkjuh
+    isExtra: false
+    isNew: false
+    operator: TEMPORAL_RANGE
+    sqlExpression: null
+    subject: created_at
+  - clause: WHERE
+    comparator:
+    - true
+    datasourceWarning: false
+    expressionType: SIMPLE
+    filterOptionName: filter_mun72ej8f7_9cg1bl6vzls
+    isExtra: false
+    isNew: false
+    operator: IN
+    operatorId: IN
+    sqlExpression: null
+    subject: closed_won
+  row_limit: 10000
+  bins: 15
+  normalize: true
+  cumulative: false
+  color_scheme: supersetColors
+  show_value: true
+  show_legend: false
+  x_axis_title: Deal Size ($)
+  x_axis_format: SMART_NUMBER
+  y_axis_title: Count
+  y_axis_format: ',.1%'
+  extra_form_data: {}
+  dashboards:
+  - 17
+query_context: '{"datasource": {"id": 59, "type": "table"}, "force": false, "queries":
+  [{"filters": [{"col": "created_at", "op": "TEMPORAL_RANGE", "val": "No filter"},
+  {"col": "closed_won", "op": "IN", "val": [true]}], "extras": {"having": "", "where":
+  ""}, "applied_time_extras": {}, "columns": ["amount"], "annotation_layers": [],
+  "row_limit": 10000, "series_limit": 0, "group_others_when_limit_reached": false,
+  "order_desc": true, "url_params": {}, "custom_params": {}, "custom_form_data": {},
+  "post_processing": [{"operation": "histogram", "options": {"column": "amount", "groupby":
+  [], "bins": 15, "cumulative": false, "normalize": true}}]}], "form_data": {"datasource":
+  "59__table", "viz_type": "histogram_v2", "slice_id": 189, "matrixify_enable_horizontal_layout":
+  false, "matrixify_show_column_headers": true, "matrixify_mode_columns": "metrics",
+  "matrixify_dimension_selection_mode_columns": "members", "matrixify_dimension_columns":
+  {"dimension": "", "values": []}, "matrixify_topn_value_columns": 10, "matrixify_topn_order_columns":
+  "desc", "matrixify_enable_vertical_layout": false, "matrixify_show_row_labels":
+  true, "matrixify_mode_rows": "dimensions", "matrixify_dimension_selection_mode_rows":
+  "members", "matrixify_dimension_rows": {"dimension": "", "values": []}, "matrixify_topn_value_rows":
+  10, "matrixify_topn_order_rows": "desc", "matrixify_row_height": 300, "matrixify_fit_columns_dynamically":
+  true, "matrixify_charts_per_row": 4, "matrixify_cell_title_template": "", "column":
+  "amount", "groupby": [], "adhoc_filters": [{"clause": "WHERE", "comparator": "No
+  filter", "datasourceWarning": false, "expressionType": "SIMPLE", "filterOptionName":
+  "filter_idp4bl9rvri_bcbaeotkjuh", "isExtra": false, "isNew": false, "operator":
+  "TEMPORAL_RANGE", "sqlExpression": null, "subject": "created_at"}, {"clause": "WHERE",
+  "comparator": [true], "datasourceWarning": false, "expressionType": "SIMPLE", "filterOptionName":
+  "filter_mun72ej8f7_9cg1bl6vzls", "isExtra": false, "isNew": false, "operator": "IN",
+  "operatorId": "IN", "sqlExpression": null, "subject": "closed_won"}], "row_limit":
+  10000, "bins": 15, "normalize": true, "cumulative": false, "color_scheme": "supersetColors",
+  "show_value": true, "show_legend": false, "x_axis_title": "Deal Size ($)", "x_axis_format":
+  "SMART_NUMBER", "y_axis_title": "Count", "y_axis_format": ",.1%", "extra_form_data":
+  {}, "dashboards": [17], "force": false, "result_format": "json", "result_type":
+  "full"}, "result_format": "json", "result_type": "full"}'
+cache_timeout: null
+uuid: b92f323a-1881-4dbc-8b95-027e8ccc5e20
+version: 1.0.0
+dataset_uuid: 31d6572c-55c5-487c-afe6-01deddc15601
+tags: []

@@ -1,0 +1,334 @@
+table_name: workaroo_employees
+main_dttm_col: hire_date
+currency_code_column: null
+description: 'Workaroo''s internal employee roster (HR data): department, title, level,
+  office, salary, hire and termination dates. One row per employee, current and former.'
+default_endpoint: null
+offset: 0
+cache_timeout: null
+catalog: preset_qa
+schema: public
+sql: ''
+params: null
+template_params: null
+filter_select_enabled: true
+fetch_values_predicate: null
+extra: null
+normalize_columns: false
+always_filter_main_dttm: false
+folders: []
+uuid: 603fc24a-f616-4da5-b329-e6a2e4d88feb
+metrics:
+- metric_name: active_employees
+  verbose_name: Active Employees
+  metric_type: null
+  expression: COUNT(*) FILTER (WHERE termination_date IS NULL)
+  description: null
+  d3format: null
+  currency: null
+  extra:
+    warning_markdown: ''
+  warning_text: null
+  uuid: 661db5c6-c7c4-4987-b1aa-e059b4c98a66
+- metric_name: avg_tenure_days
+  verbose_name: Avg Tenure (Days)
+  metric_type: null
+  expression: AVG(DATE '2026-12-31' - hire_date::date)
+  description: null
+  d3format: null
+  currency: null
+  extra:
+    warning_markdown: ''
+  warning_text: null
+  uuid: b4a7f1b8-9eda-498b-970d-11451b0e280b
+- metric_name: count
+  verbose_name: Total Employees
+  metric_type: count
+  expression: COUNT(*)
+  description: Number of rows.
+  d3format: null
+  currency: null
+  extra:
+    warning_markdown: ''
+  warning_text: null
+  uuid: 554cee0a-06dc-4ef0-a0af-6e4eaf189f5a
+- metric_name: avg_salary
+  verbose_name: Avg Salary
+  metric_type: null
+  expression: AVG(salary)
+  description: null
+  d3format: null
+  currency: null
+  extra:
+    warning_markdown: ''
+  warning_text: null
+  uuid: 24d91f8e-1368-4851-bf21-0b3316cb4d18
+columns:
+- column_name: tenure_bucket
+  verbose_name: null
+  is_dttm: false
+  is_active: true
+  type: null
+  advanced_data_type: null
+  groupby: true
+  filterable: true
+  expression: "CASE \n  WHEN (COALESCE(termination_date::date, DATE '2026-12-31')\
+    \ - hire_date::date)::numeric / 30.0 < 6 THEN '0-6 months' \n  WHEN (COALESCE(termination_date::date,\
+    \ DATE '2026-12-31') - hire_date::date)::numeric / 30.0 < 12 THEN '6-12 months'\
+    \ \n  WHEN (COALESCE(termination_date::date, DATE '2026-12-31') - hire_date::date)::numeric\
+    \ / 30.0 < 24 THEN '1-2 years' \n  WHEN (COALESCE(termination_date::date, DATE\
+    \ '2026-12-31') - hire_date::date)::numeric / 30.0 < 36 THEN '2-3 years' \n  ELSE\
+    \ '3+ years' \nEND"
+  description: Tenure band (e.g. 0-6 months, 1-2 years).
+  python_date_format: null
+  datetime_format: null
+  extra:
+    warning_markdown: null
+  uuid: a3bfcb8c-097a-402b-9a15-f5a9de770a69
+- column_name: is_active
+  verbose_name: null
+  is_dttm: false
+  is_active: true
+  type: null
+  advanced_data_type: null
+  groupby: true
+  filterable: true
+  expression: CASE WHEN termination_date IS NULL THEN 'Active' ELSE 'Terminated' END
+  description: Active if still employed, otherwise Terminated.
+  python_date_format: null
+  datetime_format: null
+  extra:
+    warning_markdown: null
+  uuid: 6e527996-e35c-4efa-a576-c86112e0907c
+- column_name: tenure_months
+  verbose_name: null
+  is_dttm: false
+  is_active: true
+  type: null
+  advanced_data_type: null
+  groupby: true
+  filterable: true
+  expression: EXTRACT(EPOCH FROM (COALESCE(termination_date::date, DATE '2026-12-31')
+    - hire_date::date)) / 2592000
+  description: Months of employment (to termination date, or to the latest date in
+    the data if still employed).
+  python_date_format: null
+  datetime_format: null
+  extra:
+    warning_markdown: null
+  uuid: cac5b716-305e-417d-9a67-8609d587a7d2
+- column_name: termination_date
+  verbose_name: null
+  is_dttm: true
+  is_active: true
+  type: TIMESTAMP WITHOUT TIME ZONE
+  advanced_data_type: null
+  groupby: true
+  filterable: true
+  expression: '"termination_date" + make_interval(days => ((CURRENT_DATE - DATE ''2026-12-31'')
+    / 7 * 7))'
+  description: Date the employee left (empty if still employed).
+  python_date_format: null
+  datetime_format: null
+  extra:
+    warning_markdown: null
+  uuid: fa7a3b02-e6a0-46d3-baa8-da3af6001f16
+- column_name: hire_date
+  verbose_name: null
+  is_dttm: true
+  is_active: true
+  type: TIMESTAMP WITHOUT TIME ZONE
+  advanced_data_type: null
+  groupby: true
+  filterable: true
+  expression: '"hire_date" + make_interval(days => ((CURRENT_DATE - DATE ''2026-12-31'')
+    / 7 * 7))'
+  description: Date the employee was hired.
+  python_date_format: null
+  datetime_format: null
+  extra:
+    warning_markdown: null
+  uuid: bfed2ce0-b705-4c62-9380-6f8b6b5b5a61
+- column_name: manager_id
+  verbose_name: null
+  is_dttm: false
+  is_active: true
+  type: DOUBLE PRECISION
+  advanced_data_type: null
+  groupby: true
+  filterable: true
+  expression: ''
+  description: Employee ID of the person's manager.
+  python_date_format: null
+  datetime_format: null
+  extra:
+    warning_markdown: null
+  uuid: 92a3e154-bd53-4248-a668-84532327250f
+- column_name: employee_name
+  verbose_name: null
+  is_dttm: false
+  is_active: true
+  type: TEXT
+  advanced_data_type: null
+  groupby: true
+  filterable: true
+  expression: ''
+  description: Employee's full name.
+  python_date_format: null
+  datetime_format: null
+  extra:
+    warning_markdown: null
+  uuid: ab060d26-b4b0-4901-921f-f76a7f121314
+- column_name: title
+  verbose_name: null
+  is_dttm: false
+  is_active: true
+  type: TEXT
+  advanced_data_type: null
+  groupby: true
+  filterable: true
+  expression: ''
+  description: Employee's job title.
+  python_date_format: null
+  datetime_format: null
+  extra:
+    warning_markdown: null
+  uuid: 7e4fa79e-c764-4206-b1a3-ae9148064634
+- column_name: level
+  verbose_name: null
+  is_dttm: false
+  is_active: true
+  type: TEXT
+  advanced_data_type: null
+  groupby: true
+  filterable: true
+  expression: ''
+  description: Job level (IC = individual contributor, M = manager, E = executive).
+  python_date_format: null
+  datetime_format: null
+  extra:
+    warning_markdown: null
+  uuid: fd6fa2b5-378d-470a-aaa3-ae94d0e3216b
+- column_name: employee_id
+  verbose_name: null
+  is_dttm: false
+  is_active: true
+  type: BIGINT
+  advanced_data_type: null
+  groupby: true
+  filterable: true
+  expression: ''
+  description: Workaroo employee ID (joins to workaroo_employees).
+  python_date_format: null
+  datetime_format: null
+  extra:
+    warning_markdown: null
+  uuid: e53509f9-9ea1-4525-9bd2-e043bebeaece
+- column_name: salary
+  verbose_name: null
+  is_dttm: false
+  is_active: true
+  type: BIGINT
+  advanced_data_type: null
+  groupby: true
+  filterable: true
+  expression: ''
+  description: Annual salary in US dollars.
+  python_date_format: null
+  datetime_format: null
+  extra:
+    warning_markdown: null
+  uuid: 354980aa-8d64-4e96-8436-b737de1409e4
+- column_name: gender
+  verbose_name: null
+  is_dttm: false
+  is_active: true
+  type: TEXT
+  advanced_data_type: null
+  groupby: true
+  filterable: true
+  expression: ''
+  description: Employee gender.
+  python_date_format: null
+  datetime_format: null
+  extra:
+    warning_markdown: null
+  uuid: a2064b7d-9353-4d2e-8285-cfa5f3f86053
+- column_name: region
+  verbose_name: null
+  is_dttm: false
+  is_active: true
+  type: TEXT
+  advanced_data_type: null
+  groupby: true
+  filterable: true
+  expression: ''
+  description: Geographic region (APAC, EMEA, LATAM; empty for North America).
+  python_date_format: null
+  datetime_format: null
+  extra:
+    warning_markdown: null
+  uuid: 7edba737-3a59-4141-a309-6a2d8ce168b4
+- column_name: department
+  verbose_name: null
+  is_dttm: false
+  is_active: true
+  type: TEXT
+  advanced_data_type: null
+  groupby: true
+  filterable: true
+  expression: ''
+  description: Employee's department.
+  python_date_format: null
+  datetime_format: null
+  extra:
+    warning_markdown: null
+  uuid: 762566d5-6702-49c7-b768-618a5c24e261
+- column_name: office
+  verbose_name: null
+  is_dttm: false
+  is_active: true
+  type: TEXT
+  advanced_data_type: null
+  groupby: true
+  filterable: true
+  expression: ''
+  description: Office location.
+  python_date_format: null
+  datetime_format: null
+  extra:
+    warning_markdown: null
+  uuid: 1f6cf845-9048-49ab-b21c-d7724beaaa94
+- column_name: employment_type
+  verbose_name: null
+  is_dttm: false
+  is_active: true
+  type: TEXT
+  advanced_data_type: null
+  groupby: true
+  filterable: true
+  expression: ''
+  description: Full-time, part-time or contractor.
+  python_date_format: null
+  datetime_format: null
+  extra:
+    warning_markdown: null
+  uuid: 356f2de9-2aa9-4496-a68c-edc9503d3965
+- column_name: termination_type
+  verbose_name: null
+  is_dttm: false
+  is_active: true
+  type: TEXT
+  advanced_data_type: null
+  groupby: true
+  filterable: true
+  expression: ''
+  description: Whether the departure was voluntary or involuntary.
+  python_date_format: null
+  datetime_format: null
+  extra:
+    warning_markdown: null
+  uuid: 58cb568c-a8e3-4722-a6c9-368abad5e9a2
+version: 1.0.0
+database_uuid: a2dc77af-e654-49bb-b321-40f6b559a1ee
+data: https://raw.githubusercontent.com/preset-io/public-examples/master/data/workaroo_employees.csv.gz

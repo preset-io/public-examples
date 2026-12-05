@@ -1,0 +1,219 @@
+table_name: workaroo_daily_user_activity
+main_dttm_col: date
+currency_code_column: null
+description: Daily product usage per individual user, by platform. One row per user
+  per day with activity. Use for DAU/MAU, engagement and retention analysis.
+default_endpoint: null
+offset: 0
+cache_timeout: null
+catalog: preset_qa
+schema: public
+sql: ''
+params: null
+template_params: null
+filter_select_enabled: true
+fetch_values_predicate: null
+extra: null
+normalize_columns: false
+always_filter_main_dttm: false
+folders: null
+uuid: 838ba661-d540-4aed-a2dd-1af634324ce7
+metrics:
+- metric_name: count
+  verbose_name: COUNT(*)
+  metric_type: count
+  expression: COUNT(*)
+  description: Number of rows.
+  d3format: null
+  currency: null
+  extra:
+    warning_markdown: ''
+  warning_text: null
+  uuid: 0683ff90-435f-4e25-be54-66428a0ce767
+columns:
+- column_name: date
+  verbose_name: null
+  is_dttm: true
+  is_active: true
+  type: TIMESTAMP WITHOUT TIME ZONE
+  advanced_data_type: null
+  groupby: true
+  filterable: true
+  expression: '"date" + make_interval(days => ((CURRENT_DATE - DATE ''2026-12-31'')
+    / 7 * 7))'
+  description: Activity date.
+  python_date_format: null
+  datetime_format: null
+  extra: {}
+  uuid: 80ebb7e3-e8d6-4a63-847d-1cd96337914a
+- column_name: hour_of_day
+  verbose_name: null
+  is_dttm: false
+  is_active: true
+  type: BIGINT
+  advanced_data_type: null
+  groupby: true
+  filterable: true
+  expression: ''
+  description: Hour of day (0-23) of the user's main activity.
+  python_date_format: null
+  datetime_format: null
+  extra: {}
+  uuid: 5048af6f-855b-41e5-b589-30c6f2a0b03f
+- column_name: tasks_completed
+  verbose_name: null
+  is_dttm: false
+  is_active: true
+  type: BIGINT
+  advanced_data_type: null
+  groupby: true
+  filterable: true
+  expression: ''
+  description: Tasks completed that day.
+  python_date_format: null
+  datetime_format: null
+  extra: {}
+  uuid: 0c7f8a53-6b41-4e20-917b-2f8011121e27
+- column_name: total_events
+  verbose_name: null
+  is_dttm: false
+  is_active: true
+  type: BIGINT
+  advanced_data_type: null
+  groupby: true
+  filterable: true
+  expression: ''
+  description: Total product events that day.
+  python_date_format: null
+  datetime_format: null
+  extra: {}
+  uuid: 6341115f-7130-40b3-bb41-e2ec732041c2
+- column_name: platform
+  verbose_name: null
+  is_dttm: false
+  is_active: true
+  type: TEXT
+  advanced_data_type: null
+  groupby: true
+  filterable: true
+  expression: ''
+  description: Platform used (web, mobile web, iOS, Android).
+  python_date_format: null
+  datetime_format: null
+  extra: {}
+  uuid: 8eb69f21-db85-4d1d-af1a-008347f7a017
+- column_name: integrations_used
+  verbose_name: null
+  is_dttm: false
+  is_active: true
+  type: BIGINT
+  advanced_data_type: null
+  groupby: true
+  filterable: true
+  expression: ''
+  description: Number of integrations used that day.
+  python_date_format: null
+  datetime_format: null
+  extra: {}
+  uuid: 5ace0bc0-3e0f-4169-8347-9fb64f4ddd1d
+- column_name: total_session_duration_seconds
+  verbose_name: null
+  is_dttm: false
+  is_active: true
+  type: BIGINT
+  advanced_data_type: null
+  groupby: true
+  filterable: true
+  expression: ''
+  description: Total time the user spent in sessions that day, in seconds.
+  python_date_format: null
+  datetime_format: null
+  extra: {}
+  uuid: 5cbf3980-e165-4409-945e-e7dd7d290b52
+- column_name: api_calls
+  verbose_name: null
+  is_dttm: false
+  is_active: true
+  type: BIGINT
+  advanced_data_type: null
+  groupby: true
+  filterable: true
+  expression: ''
+  description: API calls made that day.
+  python_date_format: null
+  datetime_format: null
+  extra: {}
+  uuid: 0c151889-d0b7-4131-94b2-d143c25a6a82
+- column_name: user_id
+  verbose_name: null
+  is_dttm: false
+  is_active: true
+  type: BIGINT
+  advanced_data_type: null
+  groupby: true
+  filterable: true
+  expression: ''
+  description: Workaroo user ID (joins to workaroo_users).
+  python_date_format: null
+  datetime_format: null
+  extra: {}
+  uuid: d80a949e-1ca2-4fe4-8f25-9ee3d15ae277
+- column_name: sessions
+  verbose_name: null
+  is_dttm: false
+  is_active: true
+  type: BIGINT
+  advanced_data_type: null
+  groupby: true
+  filterable: true
+  expression: ''
+  description: Number of sessions the user had that day.
+  python_date_format: null
+  datetime_format: null
+  extra: {}
+  uuid: 339c62af-e082-4693-b7ce-b2d872a4ca9d
+- column_name: tasks_created
+  verbose_name: null
+  is_dttm: false
+  is_active: true
+  type: BIGINT
+  advanced_data_type: null
+  groupby: true
+  filterable: true
+  expression: ''
+  description: Tasks created that day.
+  python_date_format: null
+  datetime_format: null
+  extra: {}
+  uuid: fb92ec21-f1c6-44ef-9ffe-da4969b68143
+- column_name: customer_id
+  verbose_name: null
+  is_dttm: false
+  is_active: true
+  type: BIGINT
+  advanced_data_type: null
+  groupby: true
+  filterable: true
+  expression: ''
+  description: Workaroo customer account ID (joins to workaroo_customers).
+  python_date_format: null
+  datetime_format: null
+  extra: {}
+  uuid: fe22cf6c-abf9-4fb8-a572-67cbc62c2a37
+- column_name: projects_created
+  verbose_name: null
+  is_dttm: false
+  is_active: true
+  type: BIGINT
+  advanced_data_type: null
+  groupby: true
+  filterable: true
+  expression: ''
+  description: Projects created that day.
+  python_date_format: null
+  datetime_format: null
+  extra: {}
+  uuid: 629f3766-6e4a-48a6-8872-42dabe239ac7
+version: 1.0.0
+database_uuid: a2dc77af-e654-49bb-b321-40f6b559a1ee
+data: https://raw.githubusercontent.com/preset-io/public-examples/master/data/workaroo_daily_user_activity.csv.gz

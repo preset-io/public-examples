@@ -1,0 +1,135 @@
+table_name: workaroo_feature_usage
+main_dttm_col: date
+currency_code_column: null
+description: 'Daily usage of each Workaroo product feature: total uses, unique users
+  and unique customers. One row per feature per day.'
+default_endpoint: null
+offset: 0
+cache_timeout: null
+catalog: null
+schema: public
+sql: null
+params: null
+template_params: null
+filter_select_enabled: true
+fetch_values_predicate: null
+extra: null
+normalize_columns: false
+always_filter_main_dttm: false
+folders: null
+uuid: c3ac782b-bbd2-4a64-af53-bcb25968431d
+metrics:
+- metric_name: count
+  verbose_name: COUNT(*)
+  metric_type: count
+  expression: COUNT(*)
+  description: Number of rows.
+  d3format: null
+  currency: null
+  extra: null
+  warning_text: null
+  uuid: eea49df7-039e-427b-aa14-de0e3adf52e6
+columns:
+- column_name: date
+  verbose_name: null
+  is_dttm: true
+  is_active: true
+  type: TIMESTAMP WITHOUT TIME ZONE
+  advanced_data_type: null
+  groupby: true
+  filterable: true
+  expression: '"date" + make_interval(days => ((CURRENT_DATE - DATE ''2026-12-31'')
+    / 7 * 7))'
+  description: Activity date.
+  python_date_format: null
+  datetime_format: null
+  extra: null
+  uuid: 03a0d2b3-9806-4695-8adc-8a9d6dee6092
+- column_name: unique_users
+  verbose_name: null
+  is_dttm: false
+  is_active: true
+  type: BIGINT
+  advanced_data_type: null
+  groupby: true
+  filterable: true
+  expression: ''
+  description: Distinct users who used the feature that day.
+  python_date_format: null
+  datetime_format: null
+  extra: null
+  uuid: 3932056b-204e-475b-bac3-3909d9d850ae
+- column_name: feature_category
+  verbose_name: null
+  is_dttm: false
+  is_active: true
+  type: TEXT
+  advanced_data_type: null
+  groupby: true
+  filterable: true
+  expression: ''
+  description: Feature category (core, templates, integrations, analytics, workflows,
+    security).
+  python_date_format: null
+  datetime_format: null
+  extra: null
+  uuid: b1d23adb-c2ce-4d15-800d-413dc354504a
+- column_name: usage_id
+  verbose_name: null
+  is_dttm: false
+  is_active: true
+  type: BIGINT
+  advanced_data_type: null
+  groupby: true
+  filterable: true
+  expression: ''
+  description: Feature usage record ID.
+  python_date_format: null
+  datetime_format: null
+  extra: null
+  uuid: 209906b2-f1af-4d4b-ad08-c47bfd15b952
+- column_name: feature_name
+  verbose_name: null
+  is_dttm: false
+  is_active: true
+  type: TEXT
+  advanced_data_type: null
+  groupby: true
+  filterable: true
+  expression: ''
+  description: Product feature name.
+  python_date_format: null
+  datetime_format: null
+  extra: null
+  uuid: d405a3dd-8f65-4f60-bbc4-bfd1e32b31e6
+- column_name: total_usage
+  verbose_name: null
+  is_dttm: false
+  is_active: true
+  type: BIGINT
+  advanced_data_type: null
+  groupby: true
+  filterable: true
+  expression: ''
+  description: Total times the feature was used that day.
+  python_date_format: null
+  datetime_format: null
+  extra: null
+  uuid: 6c09f657-0f57-4f7e-a2c3-b778fd39de79
+- column_name: unique_customers
+  verbose_name: null
+  is_dttm: false
+  is_active: true
+  type: BIGINT
+  advanced_data_type: null
+  groupby: true
+  filterable: true
+  expression: ''
+  description: Distinct customers who used the feature that day.
+  python_date_format: null
+  datetime_format: null
+  extra: null
+  uuid: 91d81c71-e937-4b6d-9d32-3f0b285419ab
+version: 1.0.0
+database_uuid: a2dc77af-e654-49bb-b321-40f6b559a1ee
+data: https://raw.githubusercontent.com/preset-io/public-examples/master/data/workaroo_feature_usage.csv.gz

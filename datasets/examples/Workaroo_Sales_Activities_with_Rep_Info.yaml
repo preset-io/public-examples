@@ -1,0 +1,178 @@
+table_name: Workaroo - Sales Activities with Rep Info
+main_dttm_col: activity_date
+currency_code_column: null
+description: Sales activities joined with the rep's name, team and region. Built on
+  workaroo_sales_activities and workaroo_sales_reps.
+default_endpoint: null
+offset: 0
+cache_timeout: null
+catalog: preset_qa
+schema: public
+sql: "SELECT \n    sa.activity_id,\n    sa.rep_id,\n    sr.rep_name,\n    sr.team,\n\
+  \    sr.region AS rep_region,\n    sa.opportunity_id,\n    sa.activity_type,\n \
+  \   sa.activity_date,\n    sa.outcome,\n    sa.duration_minutes\nFROM workaroo_sales_activities\
+  \ sa\nJOIN workaroo_sales_reps sr ON sa.rep_id = sr.rep_id"
+params: null
+template_params: null
+filter_select_enabled: true
+fetch_values_predicate: null
+extra: null
+normalize_columns: false
+always_filter_main_dttm: false
+folders: null
+uuid: 795cd9f7-50e9-4810-a0a3-40b8073f9978
+metrics:
+- metric_name: count
+  verbose_name: COUNT(*)
+  metric_type: count
+  expression: COUNT(*)
+  description: Number of rows.
+  d3format: null
+  currency: null
+  extra: null
+  warning_text: null
+  uuid: 1ee16ca9-d393-43bd-8eee-edb6467fc1e6
+columns:
+- column_name: activity_date
+  verbose_name: null
+  is_dttm: true
+  is_active: true
+  type: DATETIME
+  advanced_data_type: null
+  groupby: true
+  filterable: true
+  expression: '"activity_date" + make_interval(days => ((CURRENT_DATE - DATE ''2026-12-31'')
+    / 7 * 7))'
+  description: Date of the activity.
+  python_date_format: null
+  datetime_format: null
+  extra: null
+  uuid: a65072a1-d2b1-47aa-9820-730c1253640c
+- column_name: outcome
+  verbose_name: null
+  is_dttm: false
+  is_active: true
+  type: STRING
+  advanced_data_type: null
+  groupby: true
+  filterable: true
+  expression: null
+  description: Activity outcome.
+  python_date_format: null
+  datetime_format: null
+  extra: null
+  uuid: 000e5785-79a4-4b20-be1b-4dea2891a2fb
+- column_name: opportunity_id
+  verbose_name: null
+  is_dttm: false
+  is_active: true
+  type: LONGINTEGER
+  advanced_data_type: null
+  groupby: true
+  filterable: true
+  expression: null
+  description: Opportunity ID (joins to workaroo_opportunities).
+  python_date_format: null
+  datetime_format: null
+  extra: null
+  uuid: bb732d60-c2de-4f00-a7b4-7c69116d5581
+- column_name: duration_minutes
+  verbose_name: null
+  is_dttm: false
+  is_active: true
+  type: LONGINTEGER
+  advanced_data_type: null
+  groupby: true
+  filterable: true
+  expression: null
+  description: Activity length in minutes.
+  python_date_format: null
+  datetime_format: null
+  extra: null
+  uuid: 96003695-a07c-48f9-a8f5-19387433bc22
+- column_name: rep_name
+  verbose_name: null
+  is_dttm: false
+  is_active: true
+  type: STRING
+  advanced_data_type: null
+  groupby: true
+  filterable: true
+  expression: null
+  description: Sales rep's name.
+  python_date_format: null
+  datetime_format: null
+  extra: null
+  uuid: 7ca5ad11-f833-48ff-92a0-b201a73559d2
+- column_name: team
+  verbose_name: null
+  is_dttm: false
+  is_active: true
+  type: STRING
+  advanced_data_type: null
+  groupby: true
+  filterable: true
+  expression: null
+  description: Sales team (inbound, outbound, enterprise).
+  python_date_format: null
+  datetime_format: null
+  extra: null
+  uuid: 1c0bbe64-6c17-4158-903e-b28545b8486a
+- column_name: activity_id
+  verbose_name: null
+  is_dttm: false
+  is_active: true
+  type: LONGINTEGER
+  advanced_data_type: null
+  groupby: true
+  filterable: true
+  expression: null
+  description: Sales activity ID.
+  python_date_format: null
+  datetime_format: null
+  extra: null
+  uuid: cdfa2c5a-b64a-45ec-a642-59940bf25350
+- column_name: rep_id
+  verbose_name: null
+  is_dttm: false
+  is_active: true
+  type: LONGINTEGER
+  advanced_data_type: null
+  groupby: true
+  filterable: true
+  expression: null
+  description: Sales rep ID (joins to workaroo_sales_reps).
+  python_date_format: null
+  datetime_format: null
+  extra: null
+  uuid: b5baada9-88a9-489c-9276-81c417a3094d
+- column_name: activity_type
+  verbose_name: null
+  is_dttm: false
+  is_active: true
+  type: STRING
+  advanced_data_type: null
+  groupby: true
+  filterable: true
+  expression: null
+  description: Activity type (call, email, demo, meeting).
+  python_date_format: null
+  datetime_format: null
+  extra: null
+  uuid: 3705fbf8-a8d9-4d74-9fa8-d65f53ede292
+- column_name: rep_region
+  verbose_name: null
+  is_dttm: false
+  is_active: true
+  type: STRING
+  advanced_data_type: null
+  groupby: true
+  filterable: true
+  expression: null
+  description: Sales rep's region.
+  python_date_format: null
+  datetime_format: null
+  extra: null
+  uuid: 1a2e726e-9111-4961-94c7-c619fb7ec33b
+version: 1.0.0
+database_uuid: a2dc77af-e654-49bb-b321-40f6b559a1ee

@@ -1,0 +1,313 @@
+slice_name: Sessions by Platform
+description: null
+certified_by: null
+certification_details: null
+viz_type: ag-grid-table
+params:
+  datasource: 83__table
+  viz_type: ag-grid-table
+  slice_id: 246
+  matrixify_enable_horizontal_layout: false
+  matrixify_show_column_headers: true
+  matrixify_mode_columns: metrics
+  matrixify_dimension_selection_mode_columns: members
+  matrixify_dimension_columns:
+    dimension: ''
+    values: []
+  matrixify_topn_value_columns: 10
+  matrixify_topn_order_columns: desc
+  matrixify_enable_vertical_layout: false
+  matrixify_show_row_labels: true
+  matrixify_mode_rows: dimensions
+  matrixify_dimension_selection_mode_rows: members
+  matrixify_dimension_rows:
+    dimension: ''
+    values: []
+  matrixify_topn_value_rows: 10
+  matrixify_topn_order_rows: desc
+  matrixify_row_height: 300
+  matrixify_fit_columns_dynamically: true
+  matrixify_charts_per_row: 4
+  matrixify_cell_title_template: ''
+  query_mode: aggregate
+  groupby:
+  - platform
+  temporal_columns_lookup:
+    date: true
+  metrics:
+  - expressionType: SIMPLE
+    column:
+      advanced_data_type: null
+      certification_details: null
+      certified_by: null
+      column_name: sessions
+      description: null
+      expression: ''
+      filterable: true
+      groupby: true
+      id: 1411
+      is_certified: false
+      is_dttm: false
+      python_date_format: null
+      type: LONGINTEGER
+      type_generic: 0
+      uuid: 08df87c1-4407-44a2-a17a-f98af4eea65f
+      verbose_name: null
+      warning_markdown: null
+    aggregate: SUM
+    sqlExpression: null
+    datasourceWarning: false
+    hasCustomLabel: true
+    label: Sessions
+    optionName: metric_sessions
+  - expressionType: SIMPLE
+    column:
+      advanced_data_type: null
+      certification_details: null
+      certified_by: null
+      column_name: user_id
+      description: null
+      expression: ''
+      filterable: true
+      groupby: true
+      id: 1409
+      is_certified: false
+      is_dttm: false
+      python_date_format: null
+      type: LONGINTEGER
+      type_generic: 0
+      uuid: f405cbd9-d86f-4c7b-a06b-db097309577d
+      verbose_name: null
+      warning_markdown: null
+    aggregate: COUNT
+    sqlExpression: null
+    datasourceWarning: false
+    hasCustomLabel: true
+    label: Users
+    optionName: metric_user_id
+  - expressionType: SQL
+    sqlExpression: AVG(total_session_duration_seconds)/60
+    column: null
+    aggregate: null
+    datasourceWarning: false
+    hasCustomLabel: true
+    label: Avg Duration (min)
+    optionName: metric_gjoiaena4n5_ku6g7pbwc9j
+  all_columns:
+  - platform
+  percent_metrics: []
+  adhoc_filters:
+  - clause: WHERE
+    subject: date
+    operator: TEMPORAL_RANGE
+    comparator: No filter
+    expressionType: SIMPLE
+  order_by_cols: []
+  row_limit: 1000
+  order_desc: true
+  show_totals: false
+  table_timestamp_format: smart_date
+  include_search: true
+  allow_render_html: true
+  show_raw_record_totals: false
+  show_cell_bars: true
+  align_pn: false
+  color_pn: true
+  comparison_color_enabled: false
+  comparison_color_scheme: Green
+  table_state:
+    columnState:
+    - colId: platform
+      width: 205
+      hide: false
+      pinned: null
+      sort: null
+      sortIndex: null
+      aggFunc: null
+      rowGroup: false
+      rowGroupIndex: null
+      pivot: false
+      pivotIndex: null
+      flex: 1
+    - colId: Sessions
+      width: 204
+      hide: false
+      pinned: null
+      sort: null
+      sortIndex: null
+      aggFunc: Metric total
+      rowGroup: false
+      rowGroupIndex: null
+      pivot: false
+      pivotIndex: null
+      flex: 1
+    - colId: Users
+      width: 205
+      hide: false
+      pinned: null
+      sort: null
+      sortIndex: null
+      aggFunc: Metric total
+      rowGroup: false
+      rowGroupIndex: null
+      pivot: false
+      pivotIndex: null
+      flex: 1
+    sortModel: []
+    filterModel: {}
+    metricSqlExpressions:
+      Avg Sessions per Customer: AVG(total_sessions)
+      '%Avg Sessions per Customer': AVG(total_sessions)
+      Active Customers: COUNT(DISTINCT customer_id)
+      '%Active Customers': COUNT(DISTINCT customer_id)
+      count: COUNT(*)
+      '%count': COUNT(*)
+      Active Users: SUM(active_users)
+      '%Active Users': SUM(active_users)
+      Total Sessions: SUM(total_sessions)
+      '%Total Sessions': SUM(total_sessions)
+      Total Events: SUM(total_events)
+      '%Total Events': SUM(total_events)
+      platform: platform
+      PLATFORM: platform
+      hour_of_day: hour_of_day
+      HOUR_OF_DAY: hour_of_day
+      customer_name: customer_name
+      CUSTOMER_NAME: customer_name
+      current_plan: current_plan
+      CURRENT_PLAN: current_plan
+      region: region
+      REGION: region
+      industry_name: industry_name
+      INDUSTRY_NAME: industry_name
+      day_of_week: EXTRACT(DOW FROM date)
+      date: date
+      DATE: date
+      user_id: user_id
+      USER_ID: user_id
+      customer_id: customer_id
+      CUSTOMER_ID: customer_id
+      sessions: sessions
+      SESSIONS: sessions
+      total_events: total_events
+      TOTAL_EVENTS: total_events
+      tasks_created: tasks_created
+      TASKS_CREATED: tasks_created
+      tasks_completed: tasks_completed
+      TASKS_COMPLETED: tasks_completed
+      projects_created: projects_created
+      PROJECTS_CREATED: projects_created
+      integrations_used: integrations_used
+      INTEGRATIONS_USED: integrations_used
+      api_calls: api_calls
+      API_CALLS: api_calls
+      total_session_duration_seconds: total_session_duration_seconds
+      TOTAL_SESSION_DURATION_SECONDS: total_session_duration_seconds
+      employee_count_range: employee_count_range
+      EMPLOYEE_COUNT_RANGE: employee_count_range
+    pagination:
+      page: 0
+      pageSize: 100
+  comparison_type: values
+  extra_form_data: {}
+  dashboards:
+  - 19
+query_context: '{"datasource": {"id": 83, "type": "table"}, "force": false, "queries":
+  [{"filters": [{"col": "date", "op": "TEMPORAL_RANGE", "val": "No filter"}], "extras":
+  {"having": "", "where": ""}, "applied_time_extras": {}, "columns": ["platform"],
+  "metrics": [{"expressionType": "SIMPLE", "column": {"advanced_data_type": null,
+  "certification_details": null, "certified_by": null, "column_name": "sessions",
+  "description": null, "expression": "", "filterable": true, "groupby": true, "id":
+  1411, "is_certified": false, "is_dttm": false, "python_date_format": null, "type":
+  "LONGINTEGER", "type_generic": 0, "uuid": "08df87c1-4407-44a2-a17a-f98af4eea65f",
+  "verbose_name": null, "warning_markdown": null}, "aggregate": "SUM", "sqlExpression":
+  null, "datasourceWarning": false, "hasCustomLabel": true, "label": "Sessions", "optionName":
+  "metric_sessions"}, {"expressionType": "SIMPLE", "column": {"advanced_data_type":
+  null, "certification_details": null, "certified_by": null, "column_name": "user_id",
+  "description": null, "expression": "", "filterable": true, "groupby": true, "id":
+  1409, "is_certified": false, "is_dttm": false, "python_date_format": null, "type":
+  "LONGINTEGER", "type_generic": 0, "uuid": "f405cbd9-d86f-4c7b-a06b-db097309577d",
+  "verbose_name": null, "warning_markdown": null}, "aggregate": "COUNT", "sqlExpression":
+  null, "datasourceWarning": false, "hasCustomLabel": true, "label": "Users", "optionName":
+  "metric_user_id"}, {"expressionType": "SQL", "sqlExpression": "AVG(total_session_duration_seconds)/60",
+  "column": null, "aggregate": null, "datasourceWarning": false, "hasCustomLabel":
+  true, "label": "Avg Duration (min)", "optionName": "metric_gjoiaena4n5_ku6g7pbwc9j"}],
+  "orderby": [[{"expressionType": "SIMPLE", "column": {"advanced_data_type": null,
+  "certification_details": null, "certified_by": null, "column_name": "sessions",
+  "description": null, "expression": "", "filterable": true, "groupby": true, "id":
+  1411, "is_certified": false, "is_dttm": false, "python_date_format": null, "type":
+  "LONGINTEGER", "type_generic": 0, "uuid": "08df87c1-4407-44a2-a17a-f98af4eea65f",
+  "verbose_name": null, "warning_markdown": null}, "aggregate": "SUM", "sqlExpression":
+  null, "datasourceWarning": false, "hasCustomLabel": true, "label": "Sessions", "optionName":
+  "metric_sessions"}, false]], "annotation_layers": [], "row_limit": 1000, "series_limit":
+  0, "group_others_when_limit_reached": false, "order_desc": true, "url_params": {},
+  "custom_params": {}, "custom_form_data": {}, "post_processing": [], "time_offsets":
+  []}], "form_data": {"datasource": "83__table", "viz_type": "ag-grid-table", "slice_id":
+  246, "matrixify_enable_horizontal_layout": false, "matrixify_show_column_headers":
+  true, "matrixify_mode_columns": "metrics", "matrixify_dimension_selection_mode_columns":
+  "members", "matrixify_dimension_columns": {"dimension": "", "values": []}, "matrixify_topn_value_columns":
+  10, "matrixify_topn_order_columns": "desc", "matrixify_enable_vertical_layout":
+  false, "matrixify_show_row_labels": true, "matrixify_mode_rows": "dimensions", "matrixify_dimension_selection_mode_rows":
+  "members", "matrixify_dimension_rows": {"dimension": "", "values": []}, "matrixify_topn_value_rows":
+  10, "matrixify_topn_order_rows": "desc", "matrixify_row_height": 300, "matrixify_fit_columns_dynamically":
+  true, "matrixify_charts_per_row": 4, "matrixify_cell_title_template": "", "query_mode":
+  "aggregate", "groupby": ["platform"], "temporal_columns_lookup": {"date": true},
+  "metrics": [{"expressionType": "SIMPLE", "column": {"advanced_data_type": null,
+  "certification_details": null, "certified_by": null, "column_name": "sessions",
+  "description": null, "expression": "", "filterable": true, "groupby": true, "id":
+  1411, "is_certified": false, "is_dttm": false, "python_date_format": null, "type":
+  "LONGINTEGER", "type_generic": 0, "uuid": "08df87c1-4407-44a2-a17a-f98af4eea65f",
+  "verbose_name": null, "warning_markdown": null}, "aggregate": "SUM", "sqlExpression":
+  null, "datasourceWarning": false, "hasCustomLabel": true, "label": "Sessions", "optionName":
+  "metric_sessions"}, {"expressionType": "SIMPLE", "column": {"advanced_data_type":
+  null, "certification_details": null, "certified_by": null, "column_name": "user_id",
+  "description": null, "expression": "", "filterable": true, "groupby": true, "id":
+  1409, "is_certified": false, "is_dttm": false, "python_date_format": null, "type":
+  "LONGINTEGER", "type_generic": 0, "uuid": "f405cbd9-d86f-4c7b-a06b-db097309577d",
+  "verbose_name": null, "warning_markdown": null}, "aggregate": "COUNT", "sqlExpression":
+  null, "datasourceWarning": false, "hasCustomLabel": true, "label": "Users", "optionName":
+  "metric_user_id"}, {"expressionType": "SQL", "sqlExpression": "AVG(total_session_duration_seconds)/60",
+  "column": null, "aggregate": null, "datasourceWarning": false, "hasCustomLabel":
+  true, "label": "Avg Duration (min)", "optionName": "metric_gjoiaena4n5_ku6g7pbwc9j"}],
+  "all_columns": ["platform"], "percent_metrics": [], "adhoc_filters": [{"clause":
+  "WHERE", "subject": "date", "operator": "TEMPORAL_RANGE", "comparator": "No filter",
+  "expressionType": "SIMPLE"}], "order_by_cols": [], "row_limit": 1000, "order_desc":
+  true, "show_totals": false, "table_timestamp_format": "smart_date", "include_search":
+  true, "allow_render_html": true, "show_raw_record_totals": false, "show_cell_bars":
+  true, "align_pn": false, "color_pn": true, "comparison_color_enabled": false, "comparison_color_scheme":
+  "Green", "table_state": {"columnState": [{"colId": "platform", "width": 205, "hide":
+  false, "pinned": null, "sort": null, "sortIndex": null, "aggFunc": null, "rowGroup":
+  false, "rowGroupIndex": null, "pivot": false, "pivotIndex": null, "flex": 1}, {"colId":
+  "Sessions", "width": 204, "hide": false, "pinned": null, "sort": null, "sortIndex":
+  null, "aggFunc": "Metric total", "rowGroup": false, "rowGroupIndex": null, "pivot":
+  false, "pivotIndex": null, "flex": 1}, {"colId": "Users", "width": 205, "hide":
+  false, "pinned": null, "sort": null, "sortIndex": null, "aggFunc": "Metric total",
+  "rowGroup": false, "rowGroupIndex": null, "pivot": false, "pivotIndex": null, "flex":
+  1}], "sortModel": [], "filterModel": {}, "metricSqlExpressions": {"Avg Sessions
+  per Customer": "AVG(total_sessions)", "%Avg Sessions per Customer": "AVG(total_sessions)",
+  "Active Customers": "COUNT(DISTINCT customer_id)", "%Active Customers": "COUNT(DISTINCT
+  customer_id)", "count": "COUNT(*)", "%count": "COUNT(*)", "Active Users": "SUM(active_users)",
+  "%Active Users": "SUM(active_users)", "Total Sessions": "SUM(total_sessions)", "%Total
+  Sessions": "SUM(total_sessions)", "Total Events": "SUM(total_events)", "%Total Events":
+  "SUM(total_events)", "platform": "platform", "PLATFORM": "platform", "hour_of_day":
+  "hour_of_day", "HOUR_OF_DAY": "hour_of_day", "customer_name": "customer_name", "CUSTOMER_NAME":
+  "customer_name", "current_plan": "current_plan", "CURRENT_PLAN": "current_plan",
+  "region": "region", "REGION": "region", "industry_name": "industry_name", "INDUSTRY_NAME":
+  "industry_name", "day_of_week": "EXTRACT(DOW FROM date)", "date": "date", "DATE":
+  "date", "user_id": "user_id", "USER_ID": "user_id", "customer_id": "customer_id",
+  "CUSTOMER_ID": "customer_id", "sessions": "sessions", "SESSIONS": "sessions", "total_events":
+  "total_events", "TOTAL_EVENTS": "total_events", "tasks_created": "tasks_created",
+  "TASKS_CREATED": "tasks_created", "tasks_completed": "tasks_completed", "TASKS_COMPLETED":
+  "tasks_completed", "projects_created": "projects_created", "PROJECTS_CREATED": "projects_created",
+  "integrations_used": "integrations_used", "INTEGRATIONS_USED": "integrations_used",
+  "api_calls": "api_calls", "API_CALLS": "api_calls", "total_session_duration_seconds":
+  "total_session_duration_seconds", "TOTAL_SESSION_DURATION_SECONDS": "total_session_duration_seconds",
+  "employee_count_range": "employee_count_range", "EMPLOYEE_COUNT_RANGE": "employee_count_range"},
+  "pagination": {"page": 0, "pageSize": 100}}, "comparison_type": "values", "extra_form_data":
+  {}, "dashboards": [19], "force": false, "result_format": "json", "result_type":
+  "full"}, "result_format": "json", "result_type": "full"}'
+cache_timeout: null
+uuid: 04f9ac9e-bfd2-4c06-990f-73343930a281
+version: 1.0.0
+dataset_uuid: c5539cea-adeb-4112-95ef-74e802fa66b3
+tags: []

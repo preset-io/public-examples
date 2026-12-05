@@ -1,0 +1,131 @@
+slice_name: HR - Voluntary vs Involuntary
+description: null
+certified_by: null
+certification_details: null
+viz_type: pie
+params:
+  datasource: 90__table
+  viz_type: pie
+  slice_id: 269
+  matrixify_enable_horizontal_layout: false
+  matrixify_show_column_headers: true
+  matrixify_mode_columns: metrics
+  matrixify_dimension_selection_mode_columns: members
+  matrixify_dimension_columns:
+    dimension: ''
+    values: []
+  matrixify_topn_value_columns: 10
+  matrixify_topn_order_columns: desc
+  matrixify_enable_vertical_layout: false
+  matrixify_show_row_labels: true
+  matrixify_mode_rows: dimensions
+  matrixify_dimension_selection_mode_rows: members
+  matrixify_dimension_rows:
+    dimension: ''
+    values: []
+  matrixify_topn_value_rows: 10
+  matrixify_topn_order_rows: desc
+  matrixify_row_height: 300
+  matrixify_fit_columns_dynamically: true
+  matrixify_charts_per_row: 4
+  matrixify_cell_title_template: ''
+  groupby:
+  - termination_type
+  metric:
+    aggregate: COUNT
+    column:
+      column_name: employee_id
+    datasourceWarning: false
+    expressionType: SIMPLE
+    hasCustomLabel: true
+    label: Count
+    optionName: metric_employee_id
+    sqlExpression: null
+  adhoc_filters:
+  - expressionType: SIMPLE
+    subject: hire_date
+    operator: TEMPORAL_RANGE
+    comparator: No filter
+    clause: WHERE
+    sqlExpression: null
+    isExtra: false
+    isNew: false
+    datasourceWarning: false
+    filterOptionName: filter_z8mxx3opa4_udiepoj1i1
+  - expressionType: SIMPLE
+    subject: is_active
+    operator: IN
+    operatorId: IN
+    comparator:
+    - Terminated
+    clause: WHERE
+    sqlExpression: null
+    isExtra: false
+    isNew: false
+    datasourceWarning: false
+    filterOptionName: filter_8gscuf6zpt_cmax9m6hzi8
+  row_limit: 100
+  sort_by_metric: true
+  color_scheme: supersetColors
+  show_labels_threshold: 5
+  threshold_for_other: 0
+  show_legend: true
+  legendType: scroll
+  legendOrientation: top
+  label_type: key_percent
+  number_format: SMART_NUMBER
+  date_format: smart_date
+  show_labels: true
+  labels_outside: true
+  label_line: false
+  show_total: false
+  outerRadius: 80
+  donut: true
+  innerRadius: 40
+  extra_form_data: {}
+  dashboards:
+  - 21
+query_context: '{"datasource": {"id": 90, "type": "table"}, "force": false, "queries":
+  [{"filters": [{"col": "hire_date", "op": "TEMPORAL_RANGE", "val": "No filter"},
+  {"col": "is_active", "op": "IN", "val": ["Terminated"]}], "extras": {"having": "",
+  "where": ""}, "applied_time_extras": {}, "columns": ["termination_type"], "metrics":
+  [{"aggregate": "COUNT", "column": {"column_name": "employee_id"}, "datasourceWarning":
+  false, "expressionType": "SIMPLE", "hasCustomLabel": true, "label": "Count", "optionName":
+  "metric_employee_id", "sqlExpression": null}], "orderby": [[{"aggregate": "COUNT",
+  "column": {"column_name": "employee_id"}, "datasourceWarning": false, "expressionType":
+  "SIMPLE", "hasCustomLabel": true, "label": "Count", "optionName": "metric_employee_id",
+  "sqlExpression": null}, false]], "annotation_layers": [], "row_limit": 100, "series_limit":
+  0, "group_others_when_limit_reached": false, "order_desc": true, "url_params": {},
+  "custom_params": {}, "custom_form_data": {}, "post_processing": [{"operation": "contribution",
+  "options": {"columns": ["Count"], "rename_columns": ["Count__contribution"]}}]}],
+  "form_data": {"datasource": "90__table", "viz_type": "pie", "slice_id": 269, "matrixify_enable_horizontal_layout":
+  false, "matrixify_show_column_headers": true, "matrixify_mode_columns": "metrics",
+  "matrixify_dimension_selection_mode_columns": "members", "matrixify_dimension_columns":
+  {"dimension": "", "values": []}, "matrixify_topn_value_columns": 10, "matrixify_topn_order_columns":
+  "desc", "matrixify_enable_vertical_layout": false, "matrixify_show_row_labels":
+  true, "matrixify_mode_rows": "dimensions", "matrixify_dimension_selection_mode_rows":
+  "members", "matrixify_dimension_rows": {"dimension": "", "values": []}, "matrixify_topn_value_rows":
+  10, "matrixify_topn_order_rows": "desc", "matrixify_row_height": 300, "matrixify_fit_columns_dynamically":
+  true, "matrixify_charts_per_row": 4, "matrixify_cell_title_template": "", "groupby":
+  ["termination_type"], "metric": {"aggregate": "COUNT", "column": {"column_name":
+  "employee_id"}, "datasourceWarning": false, "expressionType": "SIMPLE", "hasCustomLabel":
+  true, "label": "Count", "optionName": "metric_employee_id", "sqlExpression": null},
+  "adhoc_filters": [{"expressionType": "SIMPLE", "subject": "hire_date", "operator":
+  "TEMPORAL_RANGE", "comparator": "No filter", "clause": "WHERE", "sqlExpression":
+  null, "isExtra": false, "isNew": false, "datasourceWarning": false, "filterOptionName":
+  "filter_z8mxx3opa4_udiepoj1i1"}, {"expressionType": "SIMPLE", "subject": "is_active",
+  "operator": "IN", "operatorId": "IN", "comparator": ["Terminated"], "clause": "WHERE",
+  "sqlExpression": null, "isExtra": false, "isNew": false, "datasourceWarning": false,
+  "filterOptionName": "filter_8gscuf6zpt_cmax9m6hzi8"}], "row_limit": 100, "sort_by_metric":
+  true, "color_scheme": "supersetColors", "show_labels_threshold": 5, "threshold_for_other":
+  0, "show_legend": true, "legendType": "scroll", "legendOrientation": "top", "label_type":
+  "key_percent", "number_format": "SMART_NUMBER", "date_format": "smart_date", "show_labels":
+  true, "labels_outside": true, "label_line": false, "show_total": false, "outerRadius":
+  80, "donut": true, "innerRadius": 40, "extra_form_data": {}, "dashboards": [21],
+  "force": false, "result_format": "json", "result_type": "full"}, "result_format":
+  "json", "result_type": "full"}'
+cache_timeout: null
+uuid: 249809a5-23db-4853-829d-776a6ea602ab
+version: 1.0.0
+dataset_uuid: 603fc24a-f616-4da5-b329-e6a2e4d88feb
+tags: []

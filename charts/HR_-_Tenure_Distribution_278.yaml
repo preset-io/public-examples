@@ -1,0 +1,166 @@
+slice_name: HR - Tenure Distribution
+description: null
+certified_by: null
+certification_details: null
+viz_type: echarts_timeseries_bar
+params:
+  datasource: 90__table
+  viz_type: echarts_timeseries_bar
+  slice_id: 278
+  matrixify_enable_horizontal_layout: false
+  matrixify_show_column_headers: true
+  matrixify_mode_columns: metrics
+  matrixify_dimension_selection_mode_columns: members
+  matrixify_dimension_columns:
+    dimension: ''
+    values: []
+  matrixify_topn_value_columns: 10
+  matrixify_topn_order_columns: desc
+  matrixify_enable_vertical_layout: false
+  matrixify_show_row_labels: true
+  matrixify_mode_rows: dimensions
+  matrixify_dimension_selection_mode_rows: members
+  matrixify_dimension_rows:
+    dimension: ''
+    values: []
+  matrixify_topn_value_rows: 10
+  matrixify_topn_order_rows: desc
+  matrixify_row_height: 300
+  matrixify_fit_columns_dynamically: true
+  matrixify_charts_per_row: 4
+  matrixify_cell_title_template: ''
+  x_axis: tenure_bucket
+  xAxisForceCategorical: false
+  x_axis_sort_asc: true
+  metrics:
+  - aggregate: COUNT
+    column:
+      column_name: employee_id
+    datasourceWarning: false
+    expressionType: SIMPLE
+    hasCustomLabel: true
+    label: Employees
+    optionName: metric_employee_id
+    sqlExpression: null
+  groupby: []
+  adhoc_filters:
+  - clause: WHERE
+    comparator: No filter
+    datasourceWarning: false
+    expressionType: SIMPLE
+    filterOptionName: filter_1fyf8y0pdji_me3gtc4q3b
+    isExtra: false
+    isNew: false
+    operator: TEMPORAL_RANGE
+    sqlExpression: null
+    subject: hire_date
+  - clause: WHERE
+    comparator:
+    - Active
+    datasourceWarning: false
+    expressionType: SIMPLE
+    filterOptionName: filter_d62v874pg17_fzk31re0gk4
+    isExtra: false
+    isNew: false
+    operator: IN
+    operatorId: IN
+    sqlExpression: null
+    subject: is_active
+  group_others_when_limit_reached: false
+  order_desc: true
+  row_limit: 10000
+  truncate_metric: true
+  show_empty_columns: true
+  comparison_type: values
+  annotation_layers: []
+  forecastEnabled: false
+  forecastPeriods: 10
+  forecastInterval: 0.8
+  orientation: vertical
+  x_axis_title: ''
+  x_axis_title_margin: 0
+  y_axis_title: ''
+  y_axis_title_margin: 15
+  y_axis_title_position: Left
+  sort_series_type: sum
+  sort_series_ascending: false
+  color_scheme: supersetColors
+  show_value: false
+  minorTicks: false
+  zoomable: false
+  show_legend: true
+  legendType: scroll
+  legendOrientation: top
+  x_axis_time_format: smart_date
+  xAxisLabelRotation: 0
+  xAxisLabelInterval: auto
+  y_axis_format: SMART_NUMBER
+  logAxis: false
+  minorSplitLine: false
+  truncateYAxis: false
+  y_axis_bounds:
+  - null
+  - null
+  truncateXAxis: true
+  rich_tooltip: true
+  showTooltipTotal: true
+  showTooltipPercentage: false
+  tooltipSortByMetric: false
+  tooltipTimeFormat: smart_date
+  extra_form_data: {}
+  dashboards:
+  - 21
+query_context: '{"datasource": {"id": 90, "type": "table"}, "force": false, "queries":
+  [{"filters": [{"col": "hire_date", "op": "TEMPORAL_RANGE", "val": "No filter"},
+  {"col": "is_active", "op": "IN", "val": ["Active"]}], "extras": {"having": "", "where":
+  ""}, "applied_time_extras": {}, "columns": [{"columnType": "BASE_AXIS", "sqlExpression":
+  "tenure_bucket", "label": "tenure_bucket", "expressionType": "SQL", "isColumnReference":
+  true}], "metrics": [{"aggregate": "COUNT", "column": {"column_name": "employee_id"},
+  "datasourceWarning": false, "expressionType": "SIMPLE", "hasCustomLabel": true,
+  "label": "Employees", "optionName": "metric_employee_id", "sqlExpression": null}],
+  "orderby": [[{"aggregate": "COUNT", "column": {"column_name": "employee_id"}, "datasourceWarning":
+  false, "expressionType": "SIMPLE", "hasCustomLabel": true, "label": "Employees",
+  "optionName": "metric_employee_id", "sqlExpression": null}, false]], "annotation_layers":
+  [], "row_limit": 10000, "series_columns": [], "series_limit": 0, "group_others_when_limit_reached":
+  false, "order_desc": true, "url_params": {}, "custom_params": {}, "custom_form_data":
+  {}, "time_offsets": [], "post_processing": [{"operation": "pivot", "options": {"index":
+  ["tenure_bucket"], "columns": [], "aggregates": {"Employees": {"operator": "mean"}},
+  "drop_missing_columns": false}}, {"operation": "flatten"}]}], "form_data": {"datasource":
+  "90__table", "viz_type": "echarts_timeseries_bar", "slice_id": 278, "matrixify_enable_horizontal_layout":
+  false, "matrixify_show_column_headers": true, "matrixify_mode_columns": "metrics",
+  "matrixify_dimension_selection_mode_columns": "members", "matrixify_dimension_columns":
+  {"dimension": "", "values": []}, "matrixify_topn_value_columns": 10, "matrixify_topn_order_columns":
+  "desc", "matrixify_enable_vertical_layout": false, "matrixify_show_row_labels":
+  true, "matrixify_mode_rows": "dimensions", "matrixify_dimension_selection_mode_rows":
+  "members", "matrixify_dimension_rows": {"dimension": "", "values": []}, "matrixify_topn_value_rows":
+  10, "matrixify_topn_order_rows": "desc", "matrixify_row_height": 300, "matrixify_fit_columns_dynamically":
+  true, "matrixify_charts_per_row": 4, "matrixify_cell_title_template": "", "x_axis":
+  "tenure_bucket", "xAxisForceCategorical": false, "x_axis_sort_asc": true, "metrics":
+  [{"aggregate": "COUNT", "column": {"column_name": "employee_id"}, "datasourceWarning":
+  false, "expressionType": "SIMPLE", "hasCustomLabel": true, "label": "Employees",
+  "optionName": "metric_employee_id", "sqlExpression": null}], "groupby": [], "adhoc_filters":
+  [{"clause": "WHERE", "comparator": "No filter", "datasourceWarning": false, "expressionType":
+  "SIMPLE", "filterOptionName": "filter_1fyf8y0pdji_me3gtc4q3b", "isExtra": false,
+  "isNew": false, "operator": "TEMPORAL_RANGE", "sqlExpression": null, "subject":
+  "hire_date"}, {"clause": "WHERE", "comparator": ["Active"], "datasourceWarning":
+  false, "expressionType": "SIMPLE", "filterOptionName": "filter_d62v874pg17_fzk31re0gk4",
+  "isExtra": false, "isNew": false, "operator": "IN", "operatorId": "IN", "sqlExpression":
+  null, "subject": "is_active"}], "group_others_when_limit_reached": false, "order_desc":
+  true, "row_limit": 10000, "truncate_metric": true, "show_empty_columns": true, "comparison_type":
+  "values", "annotation_layers": [], "forecastEnabled": false, "forecastPeriods":
+  10, "forecastInterval": 0.8, "orientation": "vertical", "x_axis_title": "", "x_axis_title_margin":
+  0, "y_axis_title": "", "y_axis_title_margin": 15, "y_axis_title_position": "Left",
+  "sort_series_type": "sum", "sort_series_ascending": false, "color_scheme": "supersetColors",
+  "show_value": false, "minorTicks": false, "zoomable": false, "show_legend": true,
+  "legendType": "scroll", "legendOrientation": "top", "x_axis_time_format": "smart_date",
+  "xAxisLabelRotation": 0, "xAxisLabelInterval": "auto", "y_axis_format": "SMART_NUMBER",
+  "logAxis": false, "minorSplitLine": false, "truncateYAxis": false, "y_axis_bounds":
+  [null, null], "truncateXAxis": true, "rich_tooltip": true, "showTooltipTotal": true,
+  "showTooltipPercentage": false, "tooltipSortByMetric": false, "tooltipTimeFormat":
+  "smart_date", "extra_form_data": {}, "dashboards": [21], "force": false, "result_format":
+  "json", "result_type": "full"}, "result_format": "json", "result_type": "full"}'
+cache_timeout: null
+uuid: 49c20088-dbf0-4362-a442-03d8297a0e80
+version: 1.0.0
+dataset_uuid: 603fc24a-f616-4da5-b329-e6a2e4d88feb
+tags: []

@@ -1,0 +1,149 @@
+table_name: workaroo_leads
+main_dttm_col: created_at
+currency_code_column: null
+description: Sales leads (prospective customers) with source and qualification status.
+  One row per lead.
+default_endpoint: null
+offset: 0
+cache_timeout: null
+catalog: null
+schema: public
+sql: null
+params: null
+template_params: null
+filter_select_enabled: true
+fetch_values_predicate: null
+extra: null
+normalize_columns: false
+always_filter_main_dttm: false
+folders: null
+uuid: dfb3d33d-421d-4082-bd95-fc7de17dba37
+metrics:
+- metric_name: count
+  verbose_name: COUNT(*)
+  metric_type: count
+  expression: COUNT(*)
+  description: Number of rows.
+  d3format: null
+  currency: null
+  extra: null
+  warning_text: null
+  uuid: 0784752b-7ce4-4fd9-a897-332e2c0b6439
+columns:
+- column_name: created_at
+  verbose_name: null
+  is_dttm: true
+  is_active: true
+  type: TIMESTAMP WITHOUT TIME ZONE
+  advanced_data_type: null
+  groupby: true
+  filterable: true
+  expression: '"created_at" + make_interval(days => ((CURRENT_DATE - DATE ''2026-12-31'')
+    / 7 * 7))'
+  description: When the lead was created.
+  python_date_format: null
+  datetime_format: null
+  extra: null
+  uuid: af5d2e21-8e9c-44d6-905d-1ea7f43ad0d2
+- column_name: qualified_at
+  verbose_name: null
+  is_dttm: true
+  is_active: true
+  type: TIMESTAMP WITHOUT TIME ZONE
+  advanced_data_type: null
+  groupby: true
+  filterable: true
+  expression: '"qualified_at" + make_interval(days => ((CURRENT_DATE - DATE ''2026-12-31'')
+    / 7 * 7))'
+  description: When the lead was qualified.
+  python_date_format: null
+  datetime_format: null
+  extra: null
+  uuid: 792b1ffa-194f-4f27-b7db-9e7957f4e768
+- column_name: customer_id
+  verbose_name: null
+  is_dttm: false
+  is_active: true
+  type: DOUBLE PRECISION
+  advanced_data_type: null
+  groupby: true
+  filterable: true
+  expression: ''
+  description: Workaroo customer account ID (joins to workaroo_customers).
+  python_date_format: null
+  datetime_format: null
+  extra: null
+  uuid: 4121b82e-5781-44a8-9826-3ae6e0cf6280
+- column_name: source
+  verbose_name: null
+  is_dttm: false
+  is_active: true
+  type: TEXT
+  advanced_data_type: null
+  groupby: true
+  filterable: true
+  expression: ''
+  description: How the lead came in.
+  python_date_format: null
+  datetime_format: null
+  extra: null
+  uuid: effe24fb-13d1-4d23-a293-1130901206ef
+- column_name: company_name
+  verbose_name: null
+  is_dttm: false
+  is_active: true
+  type: TEXT
+  advanced_data_type: null
+  groupby: true
+  filterable: true
+  expression: ''
+  description: Prospect company name.
+  python_date_format: null
+  datetime_format: null
+  extra: null
+  uuid: 9a7498e6-70c0-486c-88fd-cedbb30968bd
+- column_name: status
+  verbose_name: null
+  is_dttm: false
+  is_active: true
+  type: TEXT
+  advanced_data_type: null
+  groupby: true
+  filterable: true
+  expression: ''
+  description: Lead status (new, contacted, qualified, disqualified).
+  python_date_format: null
+  datetime_format: null
+  extra: null
+  uuid: 82cbe929-b0cb-49a1-a958-131eabbb0932
+- column_name: contact_name
+  verbose_name: null
+  is_dttm: false
+  is_active: true
+  type: TEXT
+  advanced_data_type: null
+  groupby: true
+  filterable: true
+  expression: ''
+  description: Prospect contact name.
+  python_date_format: null
+  datetime_format: null
+  extra: null
+  uuid: 6b3fc836-a301-46f6-b6ae-3be0524e5181
+- column_name: lead_id
+  verbose_name: null
+  is_dttm: false
+  is_active: true
+  type: BIGINT
+  advanced_data_type: null
+  groupby: true
+  filterable: true
+  expression: ''
+  description: Lead ID (joins to workaroo_leads).
+  python_date_format: null
+  datetime_format: null
+  extra: null
+  uuid: 42977d1e-c104-4753-8b45-d22435137589
+version: 1.0.0
+database_uuid: a2dc77af-e654-49bb-b321-40f6b559a1ee
+data: https://raw.githubusercontent.com/preset-io/public-examples/master/data/workaroo_leads.csv.gz

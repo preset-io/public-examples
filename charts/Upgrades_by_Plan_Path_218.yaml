@@ -1,0 +1,55 @@
+slice_name: Upgrades by Plan Path
+description: null
+certified_by: null
+certification_details: null
+viz_type: ag-grid-table
+params:
+  viz_type: ag-grid-table
+  all_columns:
+  - previous_plan
+  - plan
+  metrics:
+  - aggregate: COUNT
+    column:
+      column_name: subscription_id
+    expressionType: SIMPLE
+    label: Upgrades
+    optionName: metric_subscription_id
+    sqlExpression: null
+    hasCustomLabel: true
+    datasourceWarning: false
+  groupby:
+  - previous_plan
+  - plan
+  query_mode: aggregate
+  adhoc_filters:
+  - clause: WHERE
+    expressionType: SIMPLE
+    subject: change_type
+    operator: ==
+    comparator: upgrade
+query_context: '{"datasource": {"id": 62, "type": "table"}, "force": false, "queries":
+  [{"filters": [{"col": "change_type", "op": "==", "val": "upgrade"}], "extras": {"having":
+  "", "where": ""}, "applied_time_extras": {}, "columns": ["previous_plan", "plan"],
+  "metrics": [{"aggregate": "COUNT", "column": {"column_name": "subscription_id"},
+  "datasourceWarning": false, "expressionType": "SIMPLE", "hasCustomLabel": true,
+  "label": "Upgrades", "optionName": "metric_subscription_id", "sqlExpression": null}],
+  "orderby": [[{"aggregate": "COUNT", "column": {"column_name": "subscription_id"},
+  "datasourceWarning": false, "expressionType": "SIMPLE", "hasCustomLabel": true,
+  "label": "Upgrades", "optionName": "metric_subscription_id", "sqlExpression": null},
+  false]], "annotation_layers": [], "series_limit": 0, "group_others_when_limit_reached":
+  false, "order_desc": true, "url_params": {}, "custom_params": {}, "custom_form_data":
+  {}, "post_processing": [], "time_offsets": []}], "form_data": {"adhoc_filters":
+  [{"clause": "WHERE", "comparator": "upgrade", "expressionType": "SIMPLE", "operator":
+  "==", "subject": "change_type"}], "all_columns": ["previous_plan", "plan"], "datasource":
+  "62__table", "groupby": ["previous_plan", "plan"], "metrics": [{"aggregate": "COUNT",
+  "column": {"column_name": "subscription_id"}, "datasourceWarning": false, "expressionType":
+  "SIMPLE", "hasCustomLabel": true, "label": "Upgrades", "optionName": "metric_subscription_id",
+  "sqlExpression": null}], "query_mode": "aggregate", "slice_id": 218, "viz_type":
+  "ag-grid-table", "force": false, "result_format": "json", "result_type": "full"},
+  "result_format": "json", "result_type": "full"}'
+cache_timeout: null
+uuid: 2f44a256-fa28-4e00-a661-8e4bf57f31c5
+version: 1.0.0
+dataset_uuid: 41f54c05-f4ce-47a8-8f56-66c75a0143f5
+tags: []

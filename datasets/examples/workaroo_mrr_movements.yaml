@@ -1,0 +1,134 @@
+table_name: workaroo_mrr_movements
+main_dttm_col: movement_date
+currency_code_column: null
+description: 'Changes in monthly recurring revenue (MRR) per customer: new business,
+  expansion and churn. One row per MRR change event.'
+default_endpoint: null
+offset: 0
+cache_timeout: null
+catalog: null
+schema: public
+sql: null
+params: null
+template_params: null
+filter_select_enabled: true
+fetch_values_predicate: null
+extra: null
+normalize_columns: false
+always_filter_main_dttm: false
+folders: null
+uuid: 477ba52e-aebe-4247-9117-5379ea596ddb
+metrics:
+- metric_name: count
+  verbose_name: COUNT(*)
+  metric_type: count
+  expression: COUNT(*)
+  description: Number of rows.
+  d3format: null
+  currency: null
+  extra: null
+  warning_text: null
+  uuid: 6a326413-931f-4027-b45b-570a9cf75de1
+columns:
+- column_name: movement_date
+  verbose_name: null
+  is_dttm: true
+  is_active: true
+  type: TIMESTAMP WITHOUT TIME ZONE
+  advanced_data_type: null
+  groupby: true
+  filterable: true
+  expression: '"movement_date" + make_interval(days => ((CURRENT_DATE - DATE ''2026-12-31'')
+    / 7 * 7))'
+  description: Date of the MRR change.
+  python_date_format: null
+  datetime_format: null
+  extra: null
+  uuid: 76a43f97-363e-4d05-8a8b-36be1f0b98f9
+- column_name: mrr_change
+  verbose_name: null
+  is_dttm: false
+  is_active: true
+  type: DOUBLE PRECISION
+  advanced_data_type: null
+  groupby: true
+  filterable: true
+  expression: ''
+  description: Change in MRR in US dollars (negative for churn).
+  python_date_format: null
+  datetime_format: null
+  extra: null
+  uuid: afd4669a-de37-47fb-a268-c2fa50ace204
+- column_name: previous_mrr
+  verbose_name: null
+  is_dttm: false
+  is_active: true
+  type: DOUBLE PRECISION
+  advanced_data_type: null
+  groupby: true
+  filterable: true
+  expression: ''
+  description: MRR before the change.
+  python_date_format: null
+  datetime_format: null
+  extra: null
+  uuid: c433469e-9877-4f3f-bbe8-8529bf32e9ba
+- column_name: customer_id
+  verbose_name: null
+  is_dttm: false
+  is_active: true
+  type: BIGINT
+  advanced_data_type: null
+  groupby: true
+  filterable: true
+  expression: ''
+  description: Workaroo customer account ID (joins to workaroo_customers).
+  python_date_format: null
+  datetime_format: null
+  extra: null
+  uuid: 4591c7ff-5123-47c3-9a46-680b289c0476
+- column_name: movement_type
+  verbose_name: null
+  is_dttm: false
+  is_active: true
+  type: TEXT
+  advanced_data_type: null
+  groupby: true
+  filterable: true
+  expression: ''
+  description: 'Type of MRR change: new, expansion or churn.'
+  python_date_format: null
+  datetime_format: null
+  extra: null
+  uuid: 76ac675b-8370-407d-9bc7-fbb41d9de77a
+- column_name: new_mrr
+  verbose_name: null
+  is_dttm: false
+  is_active: true
+  type: BIGINT
+  advanced_data_type: null
+  groupby: true
+  filterable: true
+  expression: ''
+  description: MRR after the change.
+  python_date_format: null
+  datetime_format: null
+  extra: null
+  uuid: 8c4eee9c-780c-4b3e-8ee6-93a438f690ab
+- column_name: movement_id
+  verbose_name: null
+  is_dttm: false
+  is_active: true
+  type: BIGINT
+  advanced_data_type: null
+  groupby: true
+  filterable: true
+  expression: ''
+  description: MRR movement ID.
+  python_date_format: null
+  datetime_format: null
+  extra: null
+  uuid: 3ce6705b-1379-4fdc-b4cf-1f299fad9ac6
+version: 1.0.0
+database_uuid: a2dc77af-e654-49bb-b321-40f6b559a1ee
+data: https://raw.githubusercontent.com/preset-io/public-examples/master/data/workaroo_mrr_movements.csv.gz

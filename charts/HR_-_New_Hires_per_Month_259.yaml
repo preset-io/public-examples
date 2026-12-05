@@ -1,0 +1,45 @@
+slice_name: HR - New Hires per Month
+description: null
+certified_by: null
+certification_details: null
+viz_type: echarts_timeseries_bar
+params:
+  viz_type: echarts_timeseries_bar
+  metrics:
+  - aggregate: SUM
+    column:
+      column_name: new_hires
+    expressionType: SIMPLE
+    label: New Hires
+    optionName: metric_new_hires
+    sqlExpression: null
+    hasCustomLabel: true
+    datasourceWarning: false
+  x_axis: month
+  time_grain_sqla: P1M
+query_context: '{"datasource": {"id": 93, "type": "table"}, "force": false, "queries":
+  [{"filters": [], "extras": {"time_grain_sqla": "P1M", "having": "", "where": ""},
+  "applied_time_extras": {}, "columns": [{"timeGrain": "P1M", "columnType": "BASE_AXIS",
+  "sqlExpression": "month", "label": "month", "expressionType": "SQL", "isColumnReference":
+  true}], "metrics": [{"aggregate": "SUM", "column": {"column_name": "new_hires"},
+  "datasourceWarning": false, "expressionType": "SIMPLE", "hasCustomLabel": true,
+  "label": "New Hires", "optionName": "metric_new_hires", "sqlExpression": null}],
+  "orderby": [[{"aggregate": "SUM", "column": {"column_name": "new_hires"}, "datasourceWarning":
+  false, "expressionType": "SIMPLE", "hasCustomLabel": true, "label": "New Hires",
+  "optionName": "metric_new_hires", "sqlExpression": null}, false]], "annotation_layers":
+  [], "series_limit": 0, "group_others_when_limit_reached": false, "order_desc": true,
+  "url_params": {}, "custom_params": {}, "custom_form_data": {}, "time_offsets": [],
+  "post_processing": [{"operation": "pivot", "options": {"index": ["month"], "columns":
+  [], "aggregates": {"New Hires": {"operator": "mean"}}, "drop_missing_columns": true}},
+  {"operation": "flatten"}]}], "form_data": {"datasource": "93__table", "metrics":
+  [{"aggregate": "SUM", "column": {"column_name": "new_hires"}, "datasourceWarning":
+  false, "expressionType": "SIMPLE", "hasCustomLabel": true, "label": "New Hires",
+  "optionName": "metric_new_hires", "sqlExpression": null}], "slice_id": 259, "time_grain_sqla":
+  "P1M", "viz_type": "echarts_timeseries_bar", "x_axis": "month", "force": false,
+  "result_format": "json", "result_type": "full"}, "result_format": "json", "result_type":
+  "full"}'
+cache_timeout: null
+uuid: cdc44a61-092e-49c3-92f1-77daaebb2586
+version: 1.0.0
+dataset_uuid: 2ed37a90-8afb-4667-83b5-95add6f4ea7f
+tags: []

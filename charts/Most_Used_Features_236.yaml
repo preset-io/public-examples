@@ -1,0 +1,150 @@
+slice_name: Most Used Features
+description: null
+certified_by: null
+certification_details: null
+viz_type: echarts_timeseries_bar
+params:
+  datasource: 67__table
+  viz_type: echarts_timeseries_bar
+  slice_id: 236
+  matrixify_enable_horizontal_layout: false
+  matrixify_show_column_headers: true
+  matrixify_mode_columns: metrics
+  matrixify_dimension_selection_mode_columns: members
+  matrixify_dimension_columns:
+    dimension: ''
+    values: []
+  matrixify_topn_value_columns: 10
+  matrixify_topn_order_columns: desc
+  matrixify_enable_vertical_layout: false
+  matrixify_show_row_labels: true
+  matrixify_mode_rows: dimensions
+  matrixify_dimension_selection_mode_rows: members
+  matrixify_dimension_rows:
+    dimension: ''
+    values: []
+  matrixify_topn_value_rows: 10
+  matrixify_topn_order_rows: desc
+  matrixify_row_height: 300
+  matrixify_fit_columns_dynamically: true
+  matrixify_charts_per_row: 4
+  matrixify_cell_title_template: ''
+  x_axis: feature_name
+  xAxisForceCategorical: false
+  x_axis_sort_asc: true
+  metrics:
+  - aggregate: SUM
+    column:
+      column_name: total_usage
+    datasourceWarning: false
+    expressionType: SIMPLE
+    hasCustomLabel: false
+    label: SUM(total_usage)
+    optionName: metric_total_usage
+    sqlExpression: null
+  groupby: []
+  adhoc_filters:
+  - clause: WHERE
+    subject: date
+    operator: TEMPORAL_RANGE
+    comparator: No filter
+    expressionType: SIMPLE
+  group_others_when_limit_reached: false
+  order_desc: true
+  row_limit: 10000
+  truncate_metric: true
+  show_empty_columns: true
+  comparison_type: values
+  annotation_layers: []
+  forecastEnabled: false
+  forecastPeriods: 10
+  forecastInterval: 0.8
+  orientation: horizontal
+  x_axis_title: ''
+  x_axis_title_margin: 0
+  y_axis_title: Total Actions
+  y_axis_title_margin: 30
+  y_axis_title_position: Left
+  sort_series_type: sum
+  sort_series_ascending: false
+  color_scheme: supersetColors
+  time_shift_color: true
+  show_value: true
+  only_total: true
+  percentage_threshold: 0
+  minorTicks: false
+  zoomable: false
+  show_legend: false
+  legendType: scroll
+  legendOrientation: top
+  x_axis_time_format: smart_date
+  xAxisLabelRotation: 0
+  xAxisLabelInterval: auto
+  y_axis_format: SMART_NUMBER
+  logAxis: false
+  minorSplitLine: false
+  truncateYAxis: false
+  y_axis_bounds:
+  - null
+  - null
+  truncateXAxis: true
+  force_max_interval: false
+  rich_tooltip: true
+  showTooltipTotal: true
+  showTooltipPercentage: false
+  tooltipSortByMetric: false
+  tooltipTimeFormat: smart_date
+  extra_form_data: {}
+  dashboards:
+  - 19
+query_context: '{"datasource": {"id": 67, "type": "table"}, "force": false, "queries":
+  [{"filters": [{"col": "date", "op": "TEMPORAL_RANGE", "val": "No filter"}], "extras":
+  {"having": "", "where": ""}, "applied_time_extras": {}, "columns": [{"columnType":
+  "BASE_AXIS", "sqlExpression": "feature_name", "label": "feature_name", "expressionType":
+  "SQL", "isColumnReference": true}], "metrics": [{"aggregate": "SUM", "column": {"column_name":
+  "total_usage"}, "datasourceWarning": false, "expressionType": "SIMPLE", "hasCustomLabel":
+  false, "label": "SUM(total_usage)", "optionName": "metric_total_usage", "sqlExpression":
+  null}], "orderby": [[{"aggregate": "SUM", "column": {"column_name": "total_usage"},
+  "datasourceWarning": false, "expressionType": "SIMPLE", "hasCustomLabel": false,
+  "label": "SUM(total_usage)", "optionName": "metric_total_usage", "sqlExpression":
+  null}, false]], "annotation_layers": [], "row_limit": 10000, "series_columns": [],
+  "series_limit": 0, "group_others_when_limit_reached": false, "order_desc": true,
+  "url_params": {}, "custom_params": {}, "custom_form_data": {}, "time_offsets": [],
+  "post_processing": [{"operation": "pivot", "options": {"index": ["feature_name"],
+  "columns": [], "aggregates": {"SUM(total_usage)": {"operator": "mean"}}, "drop_missing_columns":
+  false}}, {"operation": "flatten"}]}], "form_data": {"datasource": "67__table", "viz_type":
+  "echarts_timeseries_bar", "slice_id": 236, "matrixify_enable_horizontal_layout":
+  false, "matrixify_show_column_headers": true, "matrixify_mode_columns": "metrics",
+  "matrixify_dimension_selection_mode_columns": "members", "matrixify_dimension_columns":
+  {"dimension": "", "values": []}, "matrixify_topn_value_columns": 10, "matrixify_topn_order_columns":
+  "desc", "matrixify_enable_vertical_layout": false, "matrixify_show_row_labels":
+  true, "matrixify_mode_rows": "dimensions", "matrixify_dimension_selection_mode_rows":
+  "members", "matrixify_dimension_rows": {"dimension": "", "values": []}, "matrixify_topn_value_rows":
+  10, "matrixify_topn_order_rows": "desc", "matrixify_row_height": 300, "matrixify_fit_columns_dynamically":
+  true, "matrixify_charts_per_row": 4, "matrixify_cell_title_template": "", "x_axis":
+  "feature_name", "xAxisForceCategorical": false, "x_axis_sort_asc": true, "metrics":
+  [{"aggregate": "SUM", "column": {"column_name": "total_usage"}, "datasourceWarning":
+  false, "expressionType": "SIMPLE", "hasCustomLabel": false, "label": "SUM(total_usage)",
+  "optionName": "metric_total_usage", "sqlExpression": null}], "groupby": [], "adhoc_filters":
+  [{"clause": "WHERE", "subject": "date", "operator": "TEMPORAL_RANGE", "comparator":
+  "No filter", "expressionType": "SIMPLE"}], "group_others_when_limit_reached": false,
+  "order_desc": true, "row_limit": 10000, "truncate_metric": true, "show_empty_columns":
+  true, "comparison_type": "values", "annotation_layers": [], "forecastEnabled": false,
+  "forecastPeriods": 10, "forecastInterval": 0.8, "orientation": "horizontal", "x_axis_title":
+  "", "x_axis_title_margin": 0, "y_axis_title": "Total Actions", "y_axis_title_margin":
+  30, "y_axis_title_position": "Left", "sort_series_type": "sum", "sort_series_ascending":
+  false, "color_scheme": "supersetColors", "time_shift_color": true, "show_value":
+  true, "only_total": true, "percentage_threshold": 0, "minorTicks": false, "zoomable":
+  false, "show_legend": false, "legendType": "scroll", "legendOrientation": "top",
+  "x_axis_time_format": "smart_date", "xAxisLabelRotation": 0, "xAxisLabelInterval":
+  "auto", "y_axis_format": "SMART_NUMBER", "logAxis": false, "minorSplitLine": false,
+  "truncateYAxis": false, "y_axis_bounds": [null, null], "truncateXAxis": true, "force_max_interval":
+  false, "rich_tooltip": true, "showTooltipTotal": true, "showTooltipPercentage":
+  false, "tooltipSortByMetric": false, "tooltipTimeFormat": "smart_date", "extra_form_data":
+  {}, "dashboards": [19], "force": false, "result_format": "json", "result_type":
+  "full"}, "result_format": "json", "result_type": "full"}'
+cache_timeout: null
+uuid: 5d1e10e0-bce5-43e9-9394-b02b00a82789
+version: 1.0.0
+dataset_uuid: c3ac782b-bbd2-4a64-af53-bcb25968431d
+tags: []

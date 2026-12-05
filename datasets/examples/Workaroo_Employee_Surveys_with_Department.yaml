@@ -1,0 +1,279 @@
+table_name: Workaroo - Employee Surveys with Department
+main_dttm_col: survey_date
+currency_code_column: null
+description: Employee engagement survey responses joined with each employee's department,
+  level and office. Built on workaroo_employee_surveys and workaroo_employees.
+default_endpoint: null
+offset: 0
+cache_timeout: null
+catalog: preset_qa
+schema: public
+sql: "SELECT\n    s.survey_id,\n    s.employee_id,\n    s.survey_date,\n    s.overall_score,\n\
+  \    s.engagement_score,\n    s.satisfaction_score,\n    s.manager_score,\n    s.growth_score,\n\
+  \    s.would_recommend,\n    s.participated,\n    e.employee_name,\n    e.department,\n\
+  \    e.title,\n    e.level,\n    e.office,\n    e.region,\n    e.gender\nFROM workaroo_employee_surveys\
+  \ s\nJOIN workaroo_employees e ON s.employee_id = e.employee_id\nWHERE s.participated\
+  \ = true"
+params: null
+template_params: null
+filter_select_enabled: true
+fetch_values_predicate: null
+extra: null
+normalize_columns: false
+always_filter_main_dttm: false
+folders: null
+uuid: 98fef0d3-3ab3-4f43-83a4-1583d0db6343
+metrics:
+- metric_name: count
+  verbose_name: COUNT(*)
+  metric_type: count
+  expression: COUNT(*)
+  description: Number of rows.
+  d3format: null
+  currency: null
+  extra: null
+  warning_text: null
+  uuid: c0a16754-fc96-48fd-842b-7352dd1eb27d
+columns:
+- column_name: region
+  verbose_name: null
+  is_dttm: false
+  is_active: true
+  type: STRING
+  advanced_data_type: null
+  groupby: true
+  filterable: true
+  expression: null
+  description: Geographic region (APAC, EMEA, LATAM; empty for North America).
+  python_date_format: null
+  datetime_format: null
+  extra: null
+  uuid: 95f1d13d-69d2-4fed-9936-30fd01697dd0
+- column_name: employee_id
+  verbose_name: null
+  is_dttm: false
+  is_active: true
+  type: LONGINTEGER
+  advanced_data_type: null
+  groupby: true
+  filterable: true
+  expression: null
+  description: Workaroo employee ID (joins to workaroo_employees).
+  python_date_format: null
+  datetime_format: null
+  extra: null
+  uuid: a989d091-339e-41cb-a2e8-0391a31415cc
+- column_name: department
+  verbose_name: null
+  is_dttm: false
+  is_active: true
+  type: STRING
+  advanced_data_type: null
+  groupby: true
+  filterable: true
+  expression: null
+  description: Department.
+  python_date_format: null
+  datetime_format: null
+  extra: null
+  uuid: 901b9b6f-416d-45bb-877c-409634c21ca1
+- column_name: manager_score
+  verbose_name: null
+  is_dttm: false
+  is_active: true
+  type: FLOAT
+  advanced_data_type: null
+  groupby: true
+  filterable: true
+  expression: null
+  description: Score for the employee's manager (1-5).
+  python_date_format: null
+  datetime_format: null
+  extra: null
+  uuid: 6534e871-bb1f-4e69-8ebd-dd30943114f0
+- column_name: gender
+  verbose_name: null
+  is_dttm: false
+  is_active: true
+  type: STRING
+  advanced_data_type: null
+  groupby: true
+  filterable: true
+  expression: null
+  description: Employee gender.
+  python_date_format: null
+  datetime_format: null
+  extra: null
+  uuid: e5f54079-a41b-4fb7-a16f-86dd67e02ac2
+- column_name: level
+  verbose_name: null
+  is_dttm: false
+  is_active: true
+  type: STRING
+  advanced_data_type: null
+  groupby: true
+  filterable: true
+  expression: null
+  description: Job level (IC = individual contributor, M = manager, E = executive).
+  python_date_format: null
+  datetime_format: null
+  extra: null
+  uuid: 447d95f0-08f5-48c3-a583-2f55d448cd29
+- column_name: survey_date
+  verbose_name: null
+  is_dttm: true
+  is_active: true
+  type: DATETIME
+  advanced_data_type: null
+  groupby: true
+  filterable: true
+  expression: '"survey_date" + make_interval(days => ((CURRENT_DATE - DATE ''2026-12-31'')
+    / 7 * 7))'
+  description: Date the survey was run.
+  python_date_format: null
+  datetime_format: null
+  extra: null
+  uuid: 06dc42a5-e40d-44e7-bd9b-a9b6c5747687
+- column_name: office
+  verbose_name: null
+  is_dttm: false
+  is_active: true
+  type: STRING
+  advanced_data_type: null
+  groupby: true
+  filterable: true
+  expression: null
+  description: Office location.
+  python_date_format: null
+  datetime_format: null
+  extra: null
+  uuid: a7f6e277-e695-4e80-8b44-79d85d80d576
+- column_name: participated
+  verbose_name: null
+  is_dttm: false
+  is_active: true
+  type: BOOLEAN
+  advanced_data_type: null
+  groupby: true
+  filterable: true
+  expression: null
+  description: Whether the employee responded to the survey.
+  python_date_format: null
+  datetime_format: null
+  extra: null
+  uuid: 6a552f8a-562d-4a5e-8035-8256e3c1112f
+- column_name: survey_id
+  verbose_name: null
+  is_dttm: false
+  is_active: true
+  type: LONGINTEGER
+  advanced_data_type: null
+  groupby: true
+  filterable: true
+  expression: null
+  description: Survey response ID.
+  python_date_format: null
+  datetime_format: null
+  extra: null
+  uuid: b34b49ca-cd13-4558-bf73-901ade61acc3
+- column_name: title
+  verbose_name: null
+  is_dttm: false
+  is_active: true
+  type: STRING
+  advanced_data_type: null
+  groupby: true
+  filterable: true
+  expression: null
+  description: Job title.
+  python_date_format: null
+  datetime_format: null
+  extra: null
+  uuid: 385426b0-5612-4ee1-a6f5-39954cea89f7
+- column_name: growth_score
+  verbose_name: null
+  is_dttm: false
+  is_active: true
+  type: FLOAT
+  advanced_data_type: null
+  groupby: true
+  filterable: true
+  expression: null
+  description: Score for career growth opportunities (1-5).
+  python_date_format: null
+  datetime_format: null
+  extra: null
+  uuid: 873960a5-e159-446c-9536-75b199e2aaff
+- column_name: engagement_score
+  verbose_name: null
+  is_dttm: false
+  is_active: true
+  type: FLOAT
+  advanced_data_type: null
+  groupby: true
+  filterable: true
+  expression: null
+  description: Engagement score.
+  python_date_format: null
+  datetime_format: null
+  extra: null
+  uuid: a9c2958e-592f-4c91-a2d9-d98826f2085f
+- column_name: satisfaction_score
+  verbose_name: null
+  is_dttm: false
+  is_active: true
+  type: FLOAT
+  advanced_data_type: null
+  groupby: true
+  filterable: true
+  expression: null
+  description: Satisfaction score (1-5).
+  python_date_format: null
+  datetime_format: null
+  extra: null
+  uuid: 6b41e742-24ca-4dd9-8c7d-b7f490cfcdd4
+- column_name: employee_name
+  verbose_name: null
+  is_dttm: false
+  is_active: true
+  type: STRING
+  advanced_data_type: null
+  groupby: true
+  filterable: true
+  expression: null
+  description: Employee's full name.
+  python_date_format: null
+  datetime_format: null
+  extra: null
+  uuid: 8267f31c-b8fe-49dd-ae6a-76af2c16a79d
+- column_name: overall_score
+  verbose_name: null
+  is_dttm: false
+  is_active: true
+  type: FLOAT
+  advanced_data_type: null
+  groupby: true
+  filterable: true
+  expression: null
+  description: Overall score.
+  python_date_format: null
+  datetime_format: null
+  extra: null
+  uuid: 34796ee1-4745-4c7a-8a62-475136b58753
+- column_name: would_recommend
+  verbose_name: null
+  is_dttm: false
+  is_active: true
+  type: FLOAT
+  advanced_data_type: null
+  groupby: true
+  filterable: true
+  expression: null
+  description: How likely the employee is to recommend Workaroo as a place to work
+    (0-10); used for eNPS.
+  python_date_format: null
+  datetime_format: null
+  extra: null
+  uuid: 586c1867-d4db-422d-b7a9-a9c77b73285d
+version: 1.0.0
+database_uuid: a2dc77af-e654-49bb-b321-40f6b559a1ee

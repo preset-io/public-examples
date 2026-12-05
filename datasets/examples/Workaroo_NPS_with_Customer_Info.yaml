@@ -1,0 +1,210 @@
+table_name: Workaroo - NPS with Customer Info
+main_dttm_col: sent_at
+currency_code_column: null
+description: NPS survey responses classified as promoter, passive or detractor and
+  joined with customer info. Built on workaroo_nps_surveys and workaroo_customers.
+default_endpoint: null
+offset: 0
+cache_timeout: null
+catalog: preset_qa
+schema: public
+sql: "SELECT \n    n.survey_id,\n    n.customer_id,\n    n.user_id,\n    n.sent_at,\n\
+  \    n.responded_at,\n    n.score,\n    n.feedback_text,\n    c.customer_name,\n\
+  \    c.current_plan,\n    c.region,\n    c.industry_name,\n    CASE \n        WHEN\
+  \ n.score >= 9 THEN 'Promoter'\n        WHEN n.score >= 7 THEN 'Passive'\n     \
+  \   WHEN n.score IS NOT NULL AND n.score::text != 'NULL' THEN 'Detractor'\n    \
+  \    ELSE NULL\n    END AS nps_category\nFROM workaroo_nps_surveys n\nJOIN workaroo_customers\
+  \ c ON n.customer_id = c.customer_id"
+params: null
+template_params: null
+filter_select_enabled: true
+fetch_values_predicate: null
+extra: null
+normalize_columns: false
+always_filter_main_dttm: false
+folders: null
+uuid: d75e23d0-d639-4d9a-8e84-f49c2cdadd18
+metrics:
+- metric_name: count
+  verbose_name: COUNT(*)
+  metric_type: count
+  expression: COUNT(*)
+  description: Number of rows.
+  d3format: null
+  currency: null
+  extra: null
+  warning_text: null
+  uuid: 7cd7ace7-407b-4356-a89b-03bc61aaac7d
+columns:
+- column_name: responded_at
+  verbose_name: null
+  is_dttm: true
+  is_active: true
+  type: DATETIME
+  advanced_data_type: null
+  groupby: true
+  filterable: true
+  expression: '"responded_at" + make_interval(days => ((CURRENT_DATE - DATE ''2026-12-31'')
+    / 7 * 7))'
+  description: When the user responded (empty if no response).
+  python_date_format: null
+  datetime_format: null
+  extra: null
+  uuid: 00de485a-093f-4e02-a47b-b783c990bba0
+- column_name: customer_name
+  verbose_name: null
+  is_dttm: false
+  is_active: true
+  type: STRING
+  advanced_data_type: null
+  groupby: true
+  filterable: true
+  expression: null
+  description: Customer company name.
+  python_date_format: null
+  datetime_format: null
+  extra: null
+  uuid: 035e1615-3105-45a1-af9c-f4ce3951a20b
+- column_name: nps_category
+  verbose_name: null
+  is_dttm: false
+  is_active: true
+  type: STRING
+  advanced_data_type: null
+  groupby: true
+  filterable: true
+  expression: null
+  description: Promoter (9-10), passive (7-8) or detractor (0-6).
+  python_date_format: null
+  datetime_format: null
+  extra: null
+  uuid: 95543c59-1b8f-47d7-a50c-ba428f6ccf02
+- column_name: survey_id
+  verbose_name: null
+  is_dttm: false
+  is_active: true
+  type: LONGINTEGER
+  advanced_data_type: null
+  groupby: true
+  filterable: true
+  expression: null
+  description: Survey response ID.
+  python_date_format: null
+  datetime_format: null
+  extra: null
+  uuid: b3881bd4-0549-4540-b8f3-dd2dcaf4ab53
+- column_name: user_id
+  verbose_name: null
+  is_dttm: false
+  is_active: true
+  type: LONGINTEGER
+  advanced_data_type: null
+  groupby: true
+  filterable: true
+  expression: null
+  description: Workaroo user ID (joins to workaroo_users).
+  python_date_format: null
+  datetime_format: null
+  extra: null
+  uuid: 7a88730c-084e-4388-9328-8885b24742af
+- column_name: customer_id
+  verbose_name: null
+  is_dttm: false
+  is_active: true
+  type: LONGINTEGER
+  advanced_data_type: null
+  groupby: true
+  filterable: true
+  expression: null
+  description: Workaroo customer account ID (joins to workaroo_customers).
+  python_date_format: null
+  datetime_format: null
+  extra: null
+  uuid: ee1d1f12-58fd-4fa5-b6d1-3a1c47e0dbc8
+- column_name: region
+  verbose_name: null
+  is_dttm: false
+  is_active: true
+  type: STRING
+  advanced_data_type: null
+  groupby: true
+  filterable: true
+  expression: null
+  description: Geographic region (APAC, EMEA, LATAM; empty for North America).
+  python_date_format: null
+  datetime_format: null
+  extra: null
+  uuid: bc1684b2-2017-4ef8-8c27-ac38af57b651
+- column_name: sent_at
+  verbose_name: null
+  is_dttm: true
+  is_active: true
+  type: DATETIME
+  advanced_data_type: null
+  groupby: true
+  filterable: true
+  expression: '"sent_at" + make_interval(days => ((CURRENT_DATE - DATE ''2026-12-31'')
+    / 7 * 7))'
+  description: Date the survey was sent.
+  python_date_format: null
+  datetime_format: null
+  extra: null
+  uuid: 37cd4968-b0fd-4632-8c81-9de74888345b
+- column_name: score
+  verbose_name: null
+  is_dttm: false
+  is_active: true
+  type: FLOAT
+  advanced_data_type: null
+  groupby: true
+  filterable: true
+  expression: null
+  description: NPS score from 0 to 10 (empty if no response).
+  python_date_format: null
+  datetime_format: null
+  extra: null
+  uuid: 6eb8eab3-7be0-4a92-b699-7e6f4eb6f2e6
+- column_name: industry_name
+  verbose_name: null
+  is_dttm: false
+  is_active: true
+  type: STRING
+  advanced_data_type: null
+  groupby: true
+  filterable: true
+  expression: null
+  description: Customer's industry.
+  python_date_format: null
+  datetime_format: null
+  extra: null
+  uuid: 8447737d-7a6c-4f7e-a821-747e14c97366
+- column_name: feedback_text
+  verbose_name: null
+  is_dttm: false
+  is_active: true
+  type: STRING
+  advanced_data_type: null
+  groupby: true
+  filterable: true
+  expression: null
+  description: Optional written feedback.
+  python_date_format: null
+  datetime_format: null
+  extra: null
+  uuid: 821aab9f-945e-48e7-b4ec-ac86a8ff4d57
+- column_name: current_plan
+  verbose_name: null
+  is_dttm: false
+  is_active: true
+  type: STRING
+  advanced_data_type: null
+  groupby: true
+  filterable: true
+  expression: null
+  description: Customer's current plan (free, pro, enterprise, or churned).
+  python_date_format: null
+  datetime_format: null
+  extra: null
+  uuid: 3fb2cb38-9cdf-4f8d-a52e-6ddcc9cac378
+version: 1.0.0
+database_uuid: a2dc77af-e654-49bb-b321-40f6b559a1ee

@@ -1,0 +1,103 @@
+slice_name: Active Customers (This Month)
+description: null
+certified_by: null
+certification_details: null
+viz_type: big_number
+params:
+  datasource: 65__table
+  viz_type: big_number
+  slice_id: 133
+  matrixify_enable_horizontal_layout: false
+  matrixify_show_column_headers: true
+  matrixify_mode_columns: metrics
+  matrixify_dimension_selection_mode_columns: members
+  matrixify_dimension_columns:
+    dimension: ''
+    values: []
+  matrixify_topn_value_columns: 10
+  matrixify_topn_order_columns: desc
+  matrixify_enable_vertical_layout: false
+  matrixify_show_row_labels: true
+  matrixify_mode_rows: dimensions
+  matrixify_dimension_selection_mode_rows: members
+  matrixify_dimension_rows:
+    dimension: ''
+    values: []
+  matrixify_topn_value_rows: 10
+  matrixify_topn_order_rows: desc
+  matrixify_row_height: 300
+  matrixify_fit_columns_dynamically: true
+  matrixify_charts_per_row: 4
+  matrixify_cell_title_template: ''
+  x_axis: date
+  time_grain_sqla: P1M
+  aggregation: LAST_VALUE
+  metric: Active Customers
+  adhoc_filters:
+  - clause: WHERE
+    comparator: Last year
+    datasourceWarning: false
+    expressionType: SIMPLE
+    filterOptionName: filter_190rsz47ej2_9km1bo88il4
+    isExtra: false
+    isNew: false
+    operator: TEMPORAL_RANGE
+    sqlExpression: null
+    subject: date
+  compare_lag: 1
+  show_timestamp: false
+  show_trend_line: true
+  start_y_axis_at_zero: true
+  color_picker:
+    a: 1
+    b: 151
+    g: 80
+    r: 138
+  header_font_size: 0.4
+  subheader_font_size: 0.15
+  subtitle: Active This Month
+  subtitle_font_size: 0.15
+  show_metric_name: false
+  metric_name_font_size: 0.15
+  y_axis_format: SMART_NUMBER
+  time_format: smart_date
+  force_timestamp_formatting: false
+  rolling_type: None
+  extra_form_data: {}
+  dashboards:
+  - 11
+query_context: '{"datasource": {"id": 65, "type": "table"}, "force": false, "queries":
+  [{"filters": [{"col": "date", "op": "TEMPORAL_RANGE", "val": "Last year"}], "extras":
+  {"time_grain_sqla": "P1M", "having": "", "where": ""}, "applied_time_extras": {},
+  "columns": [{"timeGrain": "P1M", "columnType": "BASE_AXIS", "sqlExpression": "date",
+  "label": "date", "expressionType": "SQL", "isColumnReference": true}], "metrics":
+  ["Active Customers"], "annotation_layers": [], "series_limit": 0, "group_others_when_limit_reached":
+  false, "order_desc": true, "url_params": {}, "custom_params": {}, "custom_form_data":
+  {}, "post_processing": [{"operation": "pivot", "options": {"index": ["date"], "columns":
+  [], "aggregates": {"Active Customers": {"operator": "mean"}}, "drop_missing_columns":
+  true}}, {"operation": "flatten"}]}], "form_data": {"datasource": "65__table", "viz_type":
+  "big_number", "slice_id": 133, "matrixify_enable_horizontal_layout": false, "matrixify_show_column_headers":
+  true, "matrixify_mode_columns": "metrics", "matrixify_dimension_selection_mode_columns":
+  "members", "matrixify_dimension_columns": {"dimension": "", "values": []}, "matrixify_topn_value_columns":
+  10, "matrixify_topn_order_columns": "desc", "matrixify_enable_vertical_layout":
+  false, "matrixify_show_row_labels": true, "matrixify_mode_rows": "dimensions", "matrixify_dimension_selection_mode_rows":
+  "members", "matrixify_dimension_rows": {"dimension": "", "values": []}, "matrixify_topn_value_rows":
+  10, "matrixify_topn_order_rows": "desc", "matrixify_row_height": 300, "matrixify_fit_columns_dynamically":
+  true, "matrixify_charts_per_row": 4, "matrixify_cell_title_template": "", "x_axis":
+  "date", "time_grain_sqla": "P1M", "aggregation": "LAST_VALUE", "metric": "Active
+  Customers", "adhoc_filters": [{"clause": "WHERE", "comparator": "Last year", "datasourceWarning":
+  false, "expressionType": "SIMPLE", "filterOptionName": "filter_190rsz47ej2_9km1bo88il4",
+  "isExtra": false, "isNew": false, "operator": "TEMPORAL_RANGE", "sqlExpression":
+  null, "subject": "date"}], "compare_lag": 1, "show_timestamp": false, "show_trend_line":
+  true, "start_y_axis_at_zero": true, "color_picker": {"a": 1, "b": 151, "g": 80,
+  "r": 138}, "header_font_size": 0.4, "subheader_font_size": 0.15, "subtitle": "Active
+  This Month", "subtitle_font_size": 0.15, "show_metric_name": false, "metric_name_font_size":
+  0.15, "y_axis_format": "SMART_NUMBER", "time_format": "smart_date", "force_timestamp_formatting":
+  false, "rolling_type": "None", "extra_form_data": {}, "dashboards": [11], "force":
+  false, "result_format": "json", "result_type": "full"}, "result_format": "json",
+  "result_type": "full"}'
+cache_timeout: null
+uuid: b0447b0e-c683-45aa-9003-70e1324d3a0e
+version: 1.0.0
+dataset_uuid: a6a3d4b8-af27-495b-bfde-7e818493e288
+tags: []

@@ -1,0 +1,75 @@
+slice_name: Top Landing Pages
+description: null
+certified_by: null
+certification_details: null
+viz_type: ag-grid-table
+params:
+  viz_type: ag-grid-table
+  all_columns:
+  - landing_page
+  metrics:
+  - aggregate: COUNT
+    column:
+      column_name: signup_id
+    expressionType: SIMPLE
+    label: Signups
+    optionName: metric_signup_id
+    sqlExpression: null
+    hasCustomLabel: true
+    datasourceWarning: false
+  groupby:
+  - landing_page
+  query_mode: aggregate
+query_context: '{"datasource": {"id": 61, "type": "table"}, "force": false, "queries":
+  [{"filters": [{"col": "signed_up_at", "op": "TEMPORAL_RANGE", "val": "No filter"}],
+  "extras": {"having": "", "where": ""}, "applied_time_extras": {}, "columns": ["landing_page"],
+  "metrics": [{"aggregate": "COUNT", "column": {"column_name": "signup_id"}, "datasourceWarning":
+  false, "expressionType": "SIMPLE", "hasCustomLabel": true, "label": "Signups", "optionName":
+  "metric_signup_id", "sqlExpression": null}], "orderby": [[{"aggregate": "COUNT",
+  "column": {"column_name": "signup_id"}, "datasourceWarning": false, "expressionType":
+  "SIMPLE", "hasCustomLabel": true, "label": "Signups", "optionName": "metric_signup_id",
+  "sqlExpression": null}, false]], "annotation_layers": [], "row_limit": 1000, "series_limit":
+  0, "group_others_when_limit_reached": false, "order_desc": true, "url_params": {},
+  "custom_params": {}, "custom_form_data": {}, "post_processing": [], "time_offsets":
+  []}], "form_data": {"datasource": "61__table", "viz_type": "ag-grid-table", "slice_id":
+  154, "matrixify_enable_horizontal_layout": false, "matrixify_show_column_headers":
+  true, "matrixify_mode_columns": "metrics", "matrixify_dimension_selection_mode_columns":
+  "members", "matrixify_dimension_columns": {"dimension": "", "values": []}, "matrixify_topn_value_columns":
+  10, "matrixify_topn_order_columns": "desc", "matrixify_enable_vertical_layout":
+  false, "matrixify_show_row_labels": true, "matrixify_mode_rows": "dimensions", "matrixify_dimension_selection_mode_rows":
+  "members", "matrixify_dimension_rows": {"dimension": "", "values": []}, "matrixify_topn_value_rows":
+  10, "matrixify_topn_order_rows": "desc", "matrixify_row_height": 300, "matrixify_fit_columns_dynamically":
+  true, "matrixify_charts_per_row": 4, "matrixify_cell_title_template": "", "query_mode":
+  "aggregate", "groupby": ["landing_page"], "temporal_columns_lookup": {"signed_up_at":
+  true, "converted_at": true}, "metrics": [{"aggregate": "COUNT", "column": {"column_name":
+  "signup_id"}, "datasourceWarning": false, "expressionType": "SIMPLE", "hasCustomLabel":
+  true, "label": "Signups", "optionName": "metric_signup_id", "sqlExpression": null}],
+  "all_columns": [], "percent_metrics": [], "adhoc_filters": [{"clause": "WHERE",
+  "subject": "signed_up_at", "operator": "TEMPORAL_RANGE", "comparator": "No filter",
+  "expressionType": "SIMPLE"}], "order_by_cols": [], "row_limit": 1000, "order_desc":
+  true, "show_totals": false, "table_timestamp_format": "smart_date", "include_search":
+  true, "allow_render_html": true, "show_raw_record_totals": false, "show_cell_bars":
+  true, "align_pn": false, "color_pn": true, "comparison_color_enabled": false, "comparison_color_scheme":
+  "Green", "table_state": {"columnState": [{"colId": "landing_page", "width": 334,
+  "hide": false, "pinned": null, "sort": null, "sortIndex": null, "aggFunc": null,
+  "rowGroup": false, "rowGroupIndex": null, "pivot": false, "pivotIndex": null, "flex":
+  1}, {"colId": "Signups", "width": 334, "hide": false, "pinned": null, "sort": null,
+  "sortIndex": null, "aggFunc": "Metric total", "rowGroup": false, "rowGroupIndex":
+  null, "pivot": false, "pivotIndex": null, "flex": 1}], "sortModel": [], "filterModel":
+  {}, "metricSqlExpressions": {"count": "COUNT(*)", "%count": "COUNT(*)", "signup_id":
+  "signup_id", "SIGNUP_ID": "signup_id", "user_id": "user_id", "USER_ID": "user_id",
+  "customer_id": "customer_id", "CUSTOMER_ID": "customer_id", "source": "source",
+  "SOURCE": "source", "medium": "medium", "MEDIUM": "medium", "campaign": "campaign",
+  "CAMPAIGN": "campaign", "signed_up_at": "signed_up_at", "SIGNED_UP_AT": "signed_up_at",
+  "days_to_conversion": "days_to_conversion", "DAYS_TO_CONVERSION": "days_to_conversion",
+  "converted_at": "converted_at", "CONVERTED_AT": "converted_at", "landing_page":
+  "landing_page", "LANDING_PAGE": "landing_page", "converted_to_paid": "converted_to_paid",
+  "CONVERTED_TO_PAID": "converted_to_paid"}, "pagination": {"page": 0, "pageSize":
+  100}}, "comparison_type": "values", "extra_form_data": {}, "dashboards": [15], "force":
+  false, "result_format": "json", "result_type": "full"}, "result_format": "json",
+  "result_type": "full"}'
+cache_timeout: null
+uuid: 35d82f3f-fe7f-4db0-9bbf-e7ac7a3059e0
+version: 1.0.0
+dataset_uuid: efaf498a-79c0-481c-979c-568be1a29614
+tags: []

@@ -1,0 +1,108 @@
+slice_name: Recent Invoices
+description: null
+certified_by: null
+certification_details: null
+viz_type: ag-grid-table
+params:
+  datasource: 55__table
+  viz_type: ag-grid-table
+  slice_id: 225
+  matrixify_enable_horizontal_layout: false
+  matrixify_show_column_headers: true
+  matrixify_mode_columns: metrics
+  matrixify_dimension_selection_mode_columns: members
+  matrixify_dimension_columns:
+    dimension: ''
+    values: []
+  matrixify_topn_value_columns: 10
+  matrixify_topn_order_columns: desc
+  matrixify_enable_vertical_layout: false
+  matrixify_show_row_labels: true
+  matrixify_mode_rows: dimensions
+  matrixify_dimension_selection_mode_rows: members
+  matrixify_dimension_rows:
+    dimension: ''
+    values: []
+  matrixify_topn_value_rows: 10
+  matrixify_topn_order_rows: desc
+  matrixify_row_height: 300
+  matrixify_fit_columns_dynamically: true
+  matrixify_charts_per_row: 4
+  matrixify_cell_title_template: ''
+  query_mode: raw
+  groupby: []
+  temporal_columns_lookup:
+    invoice_date: true
+    due_date: true
+    paid_at: true
+  all_columns:
+  - invoice_id
+  - customer_id
+  - invoice_date
+  - amount
+  - status
+  percent_metrics: []
+  adhoc_filters:
+  - clause: WHERE
+    subject: invoice_date
+    operator: TEMPORAL_RANGE
+    comparator: No filter
+    expressionType: SIMPLE
+  order_by_cols: []
+  row_limit: 1000
+  show_totals: false
+  table_timestamp_format: '%Y-%m-%d'
+  include_search: true
+  allow_render_html: true
+  show_raw_record_totals: false
+  column_config:
+    amount:
+      showCellBars: true
+    customer_id:
+      showCellBars: false
+    invoice_id:
+      showCellBars: false
+  show_cell_bars: false
+  align_pn: false
+  color_pn: true
+  comparison_color_enabled: false
+  comparison_color_scheme: Green
+  conditional_formatting: []
+  comparison_type: values
+  extra_form_data: {}
+  dashboards:
+  - 18
+query_context: '{"datasource": {"id": 55, "type": "table"}, "force": false, "queries":
+  [{"filters": [{"col": "invoice_date", "op": "TEMPORAL_RANGE", "val": "No filter"}],
+  "extras": {"having": "", "where": ""}, "applied_time_extras": {}, "columns": ["invoice_id",
+  "customer_id", "invoice_date", "amount", "status"], "orderby": [], "annotation_layers":
+  [], "row_limit": 1000, "series_limit": 0, "group_others_when_limit_reached": false,
+  "order_desc": true, "url_params": {}, "custom_params": {}, "custom_form_data": {},
+  "post_processing": [], "time_offsets": []}], "form_data": {"datasource": "55__table",
+  "viz_type": "ag-grid-table", "slice_id": 225, "matrixify_enable_horizontal_layout":
+  false, "matrixify_show_column_headers": true, "matrixify_mode_columns": "metrics",
+  "matrixify_dimension_selection_mode_columns": "members", "matrixify_dimension_columns":
+  {"dimension": "", "values": []}, "matrixify_topn_value_columns": 10, "matrixify_topn_order_columns":
+  "desc", "matrixify_enable_vertical_layout": false, "matrixify_show_row_labels":
+  true, "matrixify_mode_rows": "dimensions", "matrixify_dimension_selection_mode_rows":
+  "members", "matrixify_dimension_rows": {"dimension": "", "values": []}, "matrixify_topn_value_rows":
+  10, "matrixify_topn_order_rows": "desc", "matrixify_row_height": 300, "matrixify_fit_columns_dynamically":
+  true, "matrixify_charts_per_row": 4, "matrixify_cell_title_template": "", "query_mode":
+  "raw", "groupby": [], "temporal_columns_lookup": {"invoice_date": true, "due_date":
+  true, "paid_at": true}, "all_columns": ["invoice_id", "customer_id", "invoice_date",
+  "amount", "status"], "percent_metrics": [], "adhoc_filters": [{"clause": "WHERE",
+  "subject": "invoice_date", "operator": "TEMPORAL_RANGE", "comparator": "No filter",
+  "expressionType": "SIMPLE"}], "order_by_cols": [], "row_limit": 1000, "show_totals":
+  false, "table_timestamp_format": "%Y-%m-%d", "include_search": true, "allow_render_html":
+  true, "show_raw_record_totals": false, "column_config": {"amount": {"showCellBars":
+  true}, "customer_id": {"showCellBars": false}, "invoice_id": {"showCellBars": false}},
+  "show_cell_bars": false, "align_pn": false, "color_pn": true, "comparison_color_enabled":
+  false, "comparison_color_scheme": "Green", "conditional_formatting": [], "comparison_type":
+  "values", "extra_form_data": {}, "dashboards": [18], "force": false, "result_format":
+  "json", "result_type": "full", "include_time": false}, "result_format": "json",
+  "result_type": "full"}'
+cache_timeout: null
+uuid: 28db2257-ca32-402d-9ed2-4573e287dfbe
+version: 1.0.0
+dataset_uuid: e5b3e5a2-dad0-41f2-8083-b19ad87da18a
+tags: []

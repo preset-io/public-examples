@@ -1,0 +1,110 @@
+table_name: Workaroo - Win Rate Over Time
+main_dttm_col: close_month
+currency_code_column: null
+description: Monthly closed deals won and lost and the resulting win rate. Built on
+  workaroo_opportunities.
+default_endpoint: null
+offset: 0
+cache_timeout: null
+catalog: preset_qa
+schema: public
+sql: "SELECT \n    DATE_TRUNC('month', actual_close_date)::date AS close_month,\n\
+  \    COUNT(CASE WHEN stage = 'closed_won' THEN 1 END)::numeric / NULLIF(COUNT(*),\
+  \ 0) AS win_rate,\n    COUNT(*) AS total_closed,\n    COUNT(CASE WHEN stage = 'closed_won'\
+  \ THEN 1 END) AS deals_won,\n    COUNT(CASE WHEN stage = 'closed_lost' THEN 1 END)\
+  \ AS deals_lost\nFROM workaroo_opportunities\nWHERE stage IN ('closed_won', 'closed_lost')\n\
+  AND actual_close_date IS NOT NULL\nGROUP BY 1\nORDER BY 1"
+params: null
+template_params: null
+filter_select_enabled: true
+fetch_values_predicate: null
+extra: null
+normalize_columns: false
+always_filter_main_dttm: false
+folders: null
+uuid: 402677f9-ea24-4341-b5ca-07ac0507a703
+metrics:
+- metric_name: count
+  verbose_name: COUNT(*)
+  metric_type: count
+  expression: COUNT(*)
+  description: Number of rows.
+  d3format: null
+  currency: null
+  extra: null
+  warning_text: null
+  uuid: 6bc03076-881c-4c51-8b8c-6ce207111fbe
+columns:
+- column_name: win_rate
+  verbose_name: null
+  is_dttm: false
+  is_active: true
+  type: DECIMAL
+  advanced_data_type: null
+  groupby: true
+  filterable: true
+  expression: null
+  description: Deals won divided by deals closed (0-1).
+  python_date_format: null
+  datetime_format: null
+  extra: null
+  uuid: 607c035b-81fe-4a2b-80fe-ed387d2c9107
+- column_name: deals_won
+  verbose_name: null
+  is_dttm: false
+  is_active: true
+  type: LONGINTEGER
+  advanced_data_type: null
+  groupby: true
+  filterable: true
+  expression: null
+  description: Deals won.
+  python_date_format: null
+  datetime_format: null
+  extra: null
+  uuid: a06d669b-0a59-43e5-b895-6cc5c712dd95
+- column_name: deals_lost
+  verbose_name: null
+  is_dttm: false
+  is_active: true
+  type: LONGINTEGER
+  advanced_data_type: null
+  groupby: true
+  filterable: true
+  expression: null
+  description: Deals lost.
+  python_date_format: null
+  datetime_format: null
+  extra: null
+  uuid: fdd2626d-5b93-4731-bd60-97968c619246
+- column_name: close_month
+  verbose_name: null
+  is_dttm: true
+  is_active: true
+  type: DATE
+  advanced_data_type: null
+  groupby: true
+  filterable: true
+  expression: date_trunc('month', "close_month" + make_interval(days => ((CURRENT_DATE
+    - DATE '2026-12-31') / 7 * 7)))
+  description: Month the deals closed.
+  python_date_format: null
+  datetime_format: null
+  extra: null
+  uuid: 786e132a-39d8-4d9f-91cf-83e4992289c9
+- column_name: total_closed
+  verbose_name: null
+  is_dttm: false
+  is_active: true
+  type: LONGINTEGER
+  advanced_data_type: null
+  groupby: true
+  filterable: true
+  expression: null
+  description: Deals closed (won plus lost).
+  python_date_format: null
+  datetime_format: null
+  extra: null
+  uuid: df477285-ce6b-4661-afec-fa5d7571a2c9
+version: 1.0.0
+database_uuid: a2dc77af-e654-49bb-b321-40f6b559a1ee

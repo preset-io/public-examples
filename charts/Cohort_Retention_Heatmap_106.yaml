@@ -1,0 +1,447 @@
+slice_name: Cohort Retention Heatmap
+description: null
+certified_by: null
+certification_details: null
+viz_type: ag-grid-pivot-table
+params:
+  datasource: 73__table
+  viz_type: ag-grid-pivot-table
+  slice_id: 106
+  matrixify_enable_horizontal_layout: false
+  matrixify_show_column_headers: true
+  matrixify_mode_columns: metrics
+  matrixify_dimension_selection_mode_columns: members
+  matrixify_dimension_columns:
+    dimension: ''
+    values: []
+  matrixify_topn_value_columns: 10
+  matrixify_topn_order_columns: desc
+  matrixify_enable_vertical_layout: false
+  matrixify_show_row_labels: true
+  matrixify_mode_rows: dimensions
+  matrixify_dimension_selection_mode_rows: members
+  matrixify_dimension_rows:
+    dimension: ''
+    values: []
+  matrixify_topn_value_rows: 10
+  matrixify_topn_order_rows: desc
+  matrixify_row_height: 300
+  matrixify_fit_columns_dynamically: true
+  matrixify_charts_per_row: 4
+  matrixify_cell_title_template: ''
+  groupby:
+  - cohort_month
+  - months_since_signup
+  time_grain_sqla: P1M
+  temporal_columns_lookup:
+    cohort_month: true
+  metrics:
+  - aggregate: AVG
+    column:
+      advanced_data_type: null
+      certification_details: null
+      certified_by: null
+      column_name: retention_rate
+      description: null
+      expression: null
+      filterable: true
+      groupby: true
+      id: 960
+      is_certified: false
+      is_dttm: false
+      python_date_format: null
+      type: FLOAT
+      type_generic: 0
+      uuid: 57ac0584-8de7-4a82-b8c0-6f3a0c24b492
+      verbose_name: null
+      warning_markdown: null
+    datasourceWarning: false
+    expressionType: SIMPLE
+    hasCustomLabel: false
+    label: AVG(retention_rate)
+    optionName: metric_ng79j7nevqp_m6n4qlacapf
+    sqlExpression: null
+  adhoc_filters:
+  - clause: WHERE
+    comparator: No filter
+    expressionType: SIMPLE
+    operator: TEMPORAL_RANGE
+    subject: cohort_month
+  row_limit: 10000
+  order_desc: true
+  rowTotals: false
+  colTotals: false
+  colSubTotals: false
+  valueFormat: SMART_NUMBER
+  date_format: smart_date
+  conditional_formatting:
+  - column: AVG(retention_rate)
+    colorScheme: colorSuccess
+    useGradient: true
+    operator: None
+  allow_render_html: true
+  expand_pivot_groups: false
+  pivot_table_state:
+    columnOrder:
+      orderedColIds:
+      - cohort_month
+      - months_since_signup
+      - AVG(retention_rate)
+      - ag-Grid-AutoColumn
+      - pivot_months_since_signup_0_AVG(retention_rate)
+      - pivot_months_since_signup_1_AVG(retention_rate)
+      - pivot_months_since_signup_2_AVG(retention_rate)
+      - pivot_months_since_signup_3_AVG(retention_rate)
+      - pivot_months_since_signup_4_AVG(retention_rate)
+      - pivot_months_since_signup_5_AVG(retention_rate)
+      - pivot_months_since_signup_6_AVG(retention_rate)
+      - pivot_months_since_signup_7_AVG(retention_rate)
+      - pivot_months_since_signup_8_AVG(retention_rate)
+      - pivot_months_since_signup_9_AVG(retention_rate)
+      - pivot_months_since_signup_10_AVG(retention_rate)
+      - pivot_months_since_signup_11_AVG(retention_rate)
+      - pivot_months_since_signup_12_AVG(retention_rate)
+      - pivot_months_since_signup_13_AVG(retention_rate)
+      - pivot_months_since_signup_14_AVG(retention_rate)
+      - pivot_months_since_signup_15_AVG(retention_rate)
+      - pivot_months_since_signup_16_AVG(retention_rate)
+      - pivot_months_since_signup_17_AVG(retention_rate)
+      - pivot_months_since_signup_18_AVG(retention_rate)
+      - pivot_months_since_signup_19_AVG(retention_rate)
+      - pivot_months_since_signup_20_AVG(retention_rate)
+      - pivot_months_since_signup_21_AVG(retention_rate)
+      - pivot_months_since_signup_22_AVG(retention_rate)
+      - pivot_months_since_signup_23_AVG(retention_rate)
+      - pivot_months_since_signup_24_AVG(retention_rate)
+      - pivot_months_since_signup_25_AVG(retention_rate)
+      - pivot_months_since_signup_26_AVG(retention_rate)
+      - pivot_months_since_signup_27_AVG(retention_rate)
+      - pivot_months_since_signup_28_AVG(retention_rate)
+      - pivot_months_since_signup_29_AVG(retention_rate)
+      - pivot_months_since_signup_30_AVG(retention_rate)
+      - pivot_months_since_signup_31_AVG(retention_rate)
+      - pivot_months_since_signup_32_AVG(retention_rate)
+      - pivot_months_since_signup_33_AVG(retention_rate)
+      - pivot_months_since_signup_34_AVG(retention_rate)
+      - pivot_months_since_signup_35_AVG(retention_rate)
+      - pivot_months_since_signup_36_AVG(retention_rate)
+      - pivot_months_since_signup_37_AVG(retention_rate)
+      - pivot_months_since_signup_38_AVG(retention_rate)
+      - pivot_months_since_signup_39_AVG(retention_rate)
+      - pivot_months_since_signup_40_AVG(retention_rate)
+      - pivot_months_since_signup_41_AVG(retention_rate)
+      - pivot_months_since_signup_42_AVG(retention_rate)
+      - pivot_months_since_signup_43_AVG(retention_rate)
+      - pivot_months_since_signup_44_AVG(retention_rate)
+      - pivot_months_since_signup_45_AVG(retention_rate)
+      - pivot_months_since_signup_46_AVG(retention_rate)
+      - pivot_months_since_signup_47_AVG(retention_rate)
+    columnSizing:
+      columnSizingModel:
+      - colId: cohort_month
+        flex: 1
+        width: 200
+      - colId: months_since_signup
+        flex: 1
+        width: 200
+      - colId: AVG(retention_rate)
+        flex: 1
+        width: 200
+      - colId: ag-Grid-AutoColumn
+        flex: 1
+        width: 100
+      - colId: pivot_months_since_signup_0_AVG(retention_rate)
+        width: 100
+      - colId: pivot_months_since_signup_1_AVG(retention_rate)
+        width: 100
+      - colId: pivot_months_since_signup_2_AVG(retention_rate)
+        flex: 1
+        width: 100
+      - colId: pivot_months_since_signup_3_AVG(retention_rate)
+        flex: 1
+        width: 100
+      - colId: pivot_months_since_signup_4_AVG(retention_rate)
+        flex: 1
+        width: 100
+      - colId: pivot_months_since_signup_5_AVG(retention_rate)
+        flex: 1
+        width: 100
+      - colId: pivot_months_since_signup_6_AVG(retention_rate)
+        flex: 1
+        width: 100
+      - colId: pivot_months_since_signup_7_AVG(retention_rate)
+        flex: 1
+        width: 100
+      - colId: pivot_months_since_signup_8_AVG(retention_rate)
+        flex: 1
+        width: 100
+      - colId: pivot_months_since_signup_9_AVG(retention_rate)
+        flex: 1
+        width: 100
+      - colId: pivot_months_since_signup_10_AVG(retention_rate)
+        width: 100
+      - colId: pivot_months_since_signup_11_AVG(retention_rate)
+        width: 100
+      - colId: pivot_months_since_signup_12_AVG(retention_rate)
+        width: 100
+      - colId: pivot_months_since_signup_13_AVG(retention_rate)
+        flex: 1
+        width: 100
+      - colId: pivot_months_since_signup_14_AVG(retention_rate)
+        flex: 1
+        width: 100
+      - colId: pivot_months_since_signup_15_AVG(retention_rate)
+        flex: 1
+        width: 100
+      - colId: pivot_months_since_signup_16_AVG(retention_rate)
+        flex: 1
+        width: 100
+      - colId: pivot_months_since_signup_17_AVG(retention_rate)
+        flex: 1
+        width: 100
+      - colId: pivot_months_since_signup_18_AVG(retention_rate)
+        flex: 1
+        width: 100
+      - colId: pivot_months_since_signup_19_AVG(retention_rate)
+        flex: 1
+        width: 100
+      - colId: pivot_months_since_signup_20_AVG(retention_rate)
+        flex: 1
+        width: 100
+      - colId: pivot_months_since_signup_21_AVG(retention_rate)
+        flex: 1
+        width: 100
+      - colId: pivot_months_since_signup_22_AVG(retention_rate)
+        flex: 1
+        width: 100
+      - colId: pivot_months_since_signup_23_AVG(retention_rate)
+        flex: 1
+        width: 100
+      - colId: pivot_months_since_signup_24_AVG(retention_rate)
+        flex: 1
+        width: 100
+      - colId: pivot_months_since_signup_25_AVG(retention_rate)
+        flex: 1
+        width: 100
+      - colId: pivot_months_since_signup_26_AVG(retention_rate)
+        flex: 1
+        width: 100
+      - colId: pivot_months_since_signup_27_AVG(retention_rate)
+        flex: 1
+        width: 100
+      - colId: pivot_months_since_signup_28_AVG(retention_rate)
+        flex: 1
+        width: 100
+      - colId: pivot_months_since_signup_29_AVG(retention_rate)
+        flex: 1
+        width: 100
+      - colId: pivot_months_since_signup_30_AVG(retention_rate)
+        flex: 1
+        width: 100
+      - colId: pivot_months_since_signup_31_AVG(retention_rate)
+        flex: 1
+        width: 100
+      - colId: pivot_months_since_signup_32_AVG(retention_rate)
+        flex: 1
+        width: 100
+      - colId: pivot_months_since_signup_33_AVG(retention_rate)
+        flex: 1
+        width: 100
+      - colId: pivot_months_since_signup_34_AVG(retention_rate)
+        flex: 1
+        width: 100
+      - colId: pivot_months_since_signup_35_AVG(retention_rate)
+        flex: 1
+        width: 100
+      - colId: pivot_months_since_signup_36_AVG(retention_rate)
+        flex: 1
+        width: 100
+      - colId: pivot_months_since_signup_37_AVG(retention_rate)
+        flex: 1
+        width: 100
+      - colId: pivot_months_since_signup_38_AVG(retention_rate)
+        flex: 1
+        width: 100
+      - colId: pivot_months_since_signup_39_AVG(retention_rate)
+        flex: 1
+        width: 100
+      - colId: pivot_months_since_signup_40_AVG(retention_rate)
+        flex: 1
+        width: 100
+      - colId: pivot_months_since_signup_41_AVG(retention_rate)
+        flex: 1
+        width: 100
+      - colId: pivot_months_since_signup_42_AVG(retention_rate)
+        flex: 1
+        width: 100
+      - colId: pivot_months_since_signup_43_AVG(retention_rate)
+        flex: 1
+        width: 100
+      - colId: pivot_months_since_signup_44_AVG(retention_rate)
+        flex: 1
+        width: 100
+      - colId: pivot_months_since_signup_45_AVG(retention_rate)
+        flex: 1
+        width: 100
+      - colId: pivot_months_since_signup_46_AVG(retention_rate)
+        flex: 1
+        width: 100
+      - colId: pivot_months_since_signup_47_AVG(retention_rate)
+        flex: 1
+        width: 100
+    sort:
+      sortModel:
+      - colId: pivot_months_since_signup_5_AVG(retention_rate)
+        sort: desc
+    pagination:
+      page: 0
+      pageSize: 100
+    pivot:
+      pivotMode: true
+      pivotColIds:
+      - months_since_signup
+    rowGroup:
+      groupColIds:
+      - cohort_month
+    aggregation:
+      aggregationModel:
+      - colId: AVG(retention_rate)
+        aggFunc: sum
+    rowGroupExpansion:
+      expandedRowGroupIds: []
+    partialColumnState: true
+  extra_form_data: {}
+  dashboards:
+  - 11
+query_context: '{"datasource": {"id": 73, "type": "table"}, "force": false, "queries":
+  [{"filters": [{"col": "cohort_month", "op": "TEMPORAL_RANGE", "val": "No filter"}],
+  "extras": {"time_grain_sqla": "P1M", "having": "", "where": ""}, "applied_time_extras":
+  {}, "columns": [{"timeGrain": "P1M", "columnType": "BASE_AXIS", "sqlExpression":
+  "cohort_month", "label": "cohort_month", "expressionType": "SQL"}, "months_since_signup"],
+  "metrics": [{"aggregate": "AVG", "column": {"advanced_data_type": null, "certification_details":
+  null, "certified_by": null, "column_name": "retention_rate", "description": null,
+  "expression": null, "filterable": true, "groupby": true, "id": 960, "is_certified":
+  false, "is_dttm": false, "python_date_format": null, "type": "FLOAT", "type_generic":
+  0, "uuid": "57ac0584-8de7-4a82-b8c0-6f3a0c24b492", "verbose_name": null, "warning_markdown":
+  null}, "datasourceWarning": false, "expressionType": "SIMPLE", "hasCustomLabel":
+  false, "label": "AVG(retention_rate)", "optionName": "metric_ng79j7nevqp_m6n4qlacapf",
+  "sqlExpression": null}], "orderby": [[{"aggregate": "AVG", "column": {"advanced_data_type":
+  null, "certification_details": null, "certified_by": null, "column_name": "retention_rate",
+  "description": null, "expression": null, "filterable": true, "groupby": true, "id":
+  960, "is_certified": false, "is_dttm": false, "python_date_format": null, "type":
+  "FLOAT", "type_generic": 0, "uuid": "57ac0584-8de7-4a82-b8c0-6f3a0c24b492", "verbose_name":
+  null, "warning_markdown": null}, "datasourceWarning": false, "expressionType": "SIMPLE",
+  "hasCustomLabel": false, "label": "AVG(retention_rate)", "optionName": "metric_ng79j7nevqp_m6n4qlacapf",
+  "sqlExpression": null}, false]], "annotation_layers": [], "row_limit": 10000, "series_limit":
+  0, "group_others_when_limit_reached": false, "order_desc": true, "url_params": {},
+  "custom_params": {}, "custom_form_data": {}}], "form_data": {"datasource": "73__table",
+  "viz_type": "ag-grid-pivot-table", "slice_id": 106, "matrixify_enable_horizontal_layout":
+  false, "matrixify_show_column_headers": true, "matrixify_mode_columns": "metrics",
+  "matrixify_dimension_selection_mode_columns": "members", "matrixify_dimension_columns":
+  {"dimension": "", "values": []}, "matrixify_topn_value_columns": 10, "matrixify_topn_order_columns":
+  "desc", "matrixify_enable_vertical_layout": false, "matrixify_show_row_labels":
+  true, "matrixify_mode_rows": "dimensions", "matrixify_dimension_selection_mode_rows":
+  "members", "matrixify_dimension_rows": {"dimension": "", "values": []}, "matrixify_topn_value_rows":
+  10, "matrixify_topn_order_rows": "desc", "matrixify_row_height": 300, "matrixify_fit_columns_dynamically":
+  true, "matrixify_charts_per_row": 4, "matrixify_cell_title_template": "", "groupby":
+  ["cohort_month", "months_since_signup"], "time_grain_sqla": "P1M", "temporal_columns_lookup":
+  {"cohort_month": true}, "metrics": [{"aggregate": "AVG", "column": {"advanced_data_type":
+  null, "certification_details": null, "certified_by": null, "column_name": "retention_rate",
+  "description": null, "expression": null, "filterable": true, "groupby": true, "id":
+  960, "is_certified": false, "is_dttm": false, "python_date_format": null, "type":
+  "FLOAT", "type_generic": 0, "uuid": "57ac0584-8de7-4a82-b8c0-6f3a0c24b492", "verbose_name":
+  null, "warning_markdown": null}, "datasourceWarning": false, "expressionType": "SIMPLE",
+  "hasCustomLabel": false, "label": "AVG(retention_rate)", "optionName": "metric_ng79j7nevqp_m6n4qlacapf",
+  "sqlExpression": null}], "adhoc_filters": [{"clause": "WHERE", "comparator": "No
+  filter", "expressionType": "SIMPLE", "operator": "TEMPORAL_RANGE", "subject": "cohort_month"}],
+  "row_limit": 10000, "order_desc": true, "rowTotals": false, "colTotals": false,
+  "colSubTotals": false, "valueFormat": "SMART_NUMBER", "date_format": "smart_date",
+  "conditional_formatting": [{"column": "AVG(retention_rate)", "colorScheme": "colorSuccess",
+  "useGradient": true, "operator": "None"}], "allow_render_html": true, "expand_pivot_groups":
+  false, "pivot_table_state": {"columnOrder": {"orderedColIds": ["cohort_month", "months_since_signup",
+  "AVG(retention_rate)", "ag-Grid-AutoColumn", "pivot_months_since_signup_0_AVG(retention_rate)",
+  "pivot_months_since_signup_1_AVG(retention_rate)", "pivot_months_since_signup_2_AVG(retention_rate)",
+  "pivot_months_since_signup_3_AVG(retention_rate)", "pivot_months_since_signup_4_AVG(retention_rate)",
+  "pivot_months_since_signup_5_AVG(retention_rate)", "pivot_months_since_signup_6_AVG(retention_rate)",
+  "pivot_months_since_signup_7_AVG(retention_rate)", "pivot_months_since_signup_8_AVG(retention_rate)",
+  "pivot_months_since_signup_9_AVG(retention_rate)", "pivot_months_since_signup_10_AVG(retention_rate)",
+  "pivot_months_since_signup_11_AVG(retention_rate)", "pivot_months_since_signup_12_AVG(retention_rate)",
+  "pivot_months_since_signup_13_AVG(retention_rate)", "pivot_months_since_signup_14_AVG(retention_rate)",
+  "pivot_months_since_signup_15_AVG(retention_rate)", "pivot_months_since_signup_16_AVG(retention_rate)",
+  "pivot_months_since_signup_17_AVG(retention_rate)", "pivot_months_since_signup_18_AVG(retention_rate)",
+  "pivot_months_since_signup_19_AVG(retention_rate)", "pivot_months_since_signup_20_AVG(retention_rate)",
+  "pivot_months_since_signup_21_AVG(retention_rate)", "pivot_months_since_signup_22_AVG(retention_rate)",
+  "pivot_months_since_signup_23_AVG(retention_rate)", "pivot_months_since_signup_24_AVG(retention_rate)",
+  "pivot_months_since_signup_25_AVG(retention_rate)", "pivot_months_since_signup_26_AVG(retention_rate)",
+  "pivot_months_since_signup_27_AVG(retention_rate)", "pivot_months_since_signup_28_AVG(retention_rate)",
+  "pivot_months_since_signup_29_AVG(retention_rate)", "pivot_months_since_signup_30_AVG(retention_rate)",
+  "pivot_months_since_signup_31_AVG(retention_rate)", "pivot_months_since_signup_32_AVG(retention_rate)",
+  "pivot_months_since_signup_33_AVG(retention_rate)", "pivot_months_since_signup_34_AVG(retention_rate)",
+  "pivot_months_since_signup_35_AVG(retention_rate)", "pivot_months_since_signup_36_AVG(retention_rate)",
+  "pivot_months_since_signup_37_AVG(retention_rate)", "pivot_months_since_signup_38_AVG(retention_rate)",
+  "pivot_months_since_signup_39_AVG(retention_rate)", "pivot_months_since_signup_40_AVG(retention_rate)",
+  "pivot_months_since_signup_41_AVG(retention_rate)", "pivot_months_since_signup_42_AVG(retention_rate)",
+  "pivot_months_since_signup_43_AVG(retention_rate)", "pivot_months_since_signup_44_AVG(retention_rate)",
+  "pivot_months_since_signup_45_AVG(retention_rate)", "pivot_months_since_signup_46_AVG(retention_rate)",
+  "pivot_months_since_signup_47_AVG(retention_rate)"]}, "columnSizing": {"columnSizingModel":
+  [{"colId": "cohort_month", "flex": 1, "width": 200}, {"colId": "months_since_signup",
+  "flex": 1, "width": 200}, {"colId": "AVG(retention_rate)", "flex": 1, "width": 200},
+  {"colId": "ag-Grid-AutoColumn", "flex": 1, "width": 100}, {"colId": "pivot_months_since_signup_0_AVG(retention_rate)",
+  "width": 100}, {"colId": "pivot_months_since_signup_1_AVG(retention_rate)", "width":
+  100}, {"colId": "pivot_months_since_signup_2_AVG(retention_rate)", "flex": 1, "width":
+  100}, {"colId": "pivot_months_since_signup_3_AVG(retention_rate)", "flex": 1, "width":
+  100}, {"colId": "pivot_months_since_signup_4_AVG(retention_rate)", "flex": 1, "width":
+  100}, {"colId": "pivot_months_since_signup_5_AVG(retention_rate)", "flex": 1, "width":
+  100}, {"colId": "pivot_months_since_signup_6_AVG(retention_rate)", "flex": 1, "width":
+  100}, {"colId": "pivot_months_since_signup_7_AVG(retention_rate)", "flex": 1, "width":
+  100}, {"colId": "pivot_months_since_signup_8_AVG(retention_rate)", "flex": 1, "width":
+  100}, {"colId": "pivot_months_since_signup_9_AVG(retention_rate)", "flex": 1, "width":
+  100}, {"colId": "pivot_months_since_signup_10_AVG(retention_rate)", "width": 100},
+  {"colId": "pivot_months_since_signup_11_AVG(retention_rate)", "width": 100}, {"colId":
+  "pivot_months_since_signup_12_AVG(retention_rate)", "width": 100}, {"colId": "pivot_months_since_signup_13_AVG(retention_rate)",
+  "flex": 1, "width": 100}, {"colId": "pivot_months_since_signup_14_AVG(retention_rate)",
+  "flex": 1, "width": 100}, {"colId": "pivot_months_since_signup_15_AVG(retention_rate)",
+  "flex": 1, "width": 100}, {"colId": "pivot_months_since_signup_16_AVG(retention_rate)",
+  "flex": 1, "width": 100}, {"colId": "pivot_months_since_signup_17_AVG(retention_rate)",
+  "flex": 1, "width": 100}, {"colId": "pivot_months_since_signup_18_AVG(retention_rate)",
+  "flex": 1, "width": 100}, {"colId": "pivot_months_since_signup_19_AVG(retention_rate)",
+  "flex": 1, "width": 100}, {"colId": "pivot_months_since_signup_20_AVG(retention_rate)",
+  "flex": 1, "width": 100}, {"colId": "pivot_months_since_signup_21_AVG(retention_rate)",
+  "flex": 1, "width": 100}, {"colId": "pivot_months_since_signup_22_AVG(retention_rate)",
+  "flex": 1, "width": 100}, {"colId": "pivot_months_since_signup_23_AVG(retention_rate)",
+  "flex": 1, "width": 100}, {"colId": "pivot_months_since_signup_24_AVG(retention_rate)",
+  "flex": 1, "width": 100}, {"colId": "pivot_months_since_signup_25_AVG(retention_rate)",
+  "flex": 1, "width": 100}, {"colId": "pivot_months_since_signup_26_AVG(retention_rate)",
+  "flex": 1, "width": 100}, {"colId": "pivot_months_since_signup_27_AVG(retention_rate)",
+  "flex": 1, "width": 100}, {"colId": "pivot_months_since_signup_28_AVG(retention_rate)",
+  "flex": 1, "width": 100}, {"colId": "pivot_months_since_signup_29_AVG(retention_rate)",
+  "flex": 1, "width": 100}, {"colId": "pivot_months_since_signup_30_AVG(retention_rate)",
+  "flex": 1, "width": 100}, {"colId": "pivot_months_since_signup_31_AVG(retention_rate)",
+  "flex": 1, "width": 100}, {"colId": "pivot_months_since_signup_32_AVG(retention_rate)",
+  "flex": 1, "width": 100}, {"colId": "pivot_months_since_signup_33_AVG(retention_rate)",
+  "flex": 1, "width": 100}, {"colId": "pivot_months_since_signup_34_AVG(retention_rate)",
+  "flex": 1, "width": 100}, {"colId": "pivot_months_since_signup_35_AVG(retention_rate)",
+  "flex": 1, "width": 100}, {"colId": "pivot_months_since_signup_36_AVG(retention_rate)",
+  "flex": 1, "width": 100}, {"colId": "pivot_months_since_signup_37_AVG(retention_rate)",
+  "flex": 1, "width": 100}, {"colId": "pivot_months_since_signup_38_AVG(retention_rate)",
+  "flex": 1, "width": 100}, {"colId": "pivot_months_since_signup_39_AVG(retention_rate)",
+  "flex": 1, "width": 100}, {"colId": "pivot_months_since_signup_40_AVG(retention_rate)",
+  "flex": 1, "width": 100}, {"colId": "pivot_months_since_signup_41_AVG(retention_rate)",
+  "flex": 1, "width": 100}, {"colId": "pivot_months_since_signup_42_AVG(retention_rate)",
+  "flex": 1, "width": 100}, {"colId": "pivot_months_since_signup_43_AVG(retention_rate)",
+  "flex": 1, "width": 100}, {"colId": "pivot_months_since_signup_44_AVG(retention_rate)",
+  "flex": 1, "width": 100}, {"colId": "pivot_months_since_signup_45_AVG(retention_rate)",
+  "flex": 1, "width": 100}, {"colId": "pivot_months_since_signup_46_AVG(retention_rate)",
+  "flex": 1, "width": 100}, {"colId": "pivot_months_since_signup_47_AVG(retention_rate)",
+  "flex": 1, "width": 100}]}, "sort": {"sortModel": [{"colId": "pivot_months_since_signup_5_AVG(retention_rate)",
+  "sort": "desc"}]}, "pagination": {"page": 0, "pageSize": 100}, "pivot": {"pivotMode":
+  true, "pivotColIds": ["months_since_signup"]}, "rowGroup": {"groupColIds": ["cohort_month"]},
+  "aggregation": {"aggregationModel": [{"colId": "AVG(retention_rate)", "aggFunc":
+  "sum"}]}, "rowGroupExpansion": {"expandedRowGroupIds": []}, "partialColumnState":
+  true}, "extra_form_data": {}, "dashboards": [11], "force": false, "result_format":
+  "json", "result_type": "full"}, "result_format": "json", "result_type": "full"}'
+cache_timeout: null
+uuid: 61572f66-b3bd-48f1-8f19-030b8020e22f
+version: 1.0.0
+dataset_uuid: 40d49a0c-9ae0-4afe-8733-a6014ae7e061
+tags: []

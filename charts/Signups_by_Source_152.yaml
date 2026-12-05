@@ -1,0 +1,91 @@
+slice_name: Signups by Source
+description: null
+certified_by: null
+certification_details: null
+viz_type: pie
+params:
+  datasource: 61__table
+  viz_type: pie
+  slice_id: 152
+  matrixify_enable_horizontal_layout: false
+  matrixify_show_column_headers: true
+  matrixify_mode_columns: metrics
+  matrixify_dimension_selection_mode_columns: members
+  matrixify_dimension_columns:
+    dimension: ''
+    values: []
+  matrixify_topn_value_columns: 10
+  matrixify_topn_order_columns: desc
+  matrixify_enable_vertical_layout: false
+  matrixify_show_row_labels: true
+  matrixify_mode_rows: dimensions
+  matrixify_dimension_selection_mode_rows: members
+  matrixify_dimension_rows:
+    dimension: ''
+    values: []
+  matrixify_topn_value_rows: 10
+  matrixify_topn_order_rows: desc
+  matrixify_row_height: 300
+  matrixify_fit_columns_dynamically: true
+  matrixify_charts_per_row: 4
+  matrixify_cell_title_template: ''
+  groupby:
+  - source
+  metric: count
+  adhoc_filters:
+  - clause: WHERE
+    subject: signed_up_at
+    operator: TEMPORAL_RANGE
+    comparator: No filter
+    expressionType: SIMPLE
+  row_limit: 100
+  sort_by_metric: true
+  color_scheme: supersetColors
+  show_labels_threshold: 5
+  threshold_for_other: 0
+  show_legend: true
+  legendType: scroll
+  legendOrientation: top
+  label_type: key_percent
+  number_format: SMART_NUMBER
+  date_format: smart_date
+  show_labels: true
+  labels_outside: true
+  label_line: false
+  show_total: false
+  outerRadius: 80
+  donut: true
+  innerRadius: 40
+  extra_form_data: {}
+  dashboards:
+  - 15
+query_context: '{"datasource": {"id": 61, "type": "table"}, "force": false, "queries":
+  [{"filters": [{"col": "signed_up_at", "op": "TEMPORAL_RANGE", "val": "No filter"}],
+  "extras": {"having": "", "where": ""}, "applied_time_extras": {}, "columns": ["source"],
+  "metrics": ["count"], "orderby": [["count", false]], "annotation_layers": [], "row_limit":
+  100, "series_limit": 0, "group_others_when_limit_reached": false, "order_desc":
+  true, "url_params": {}, "custom_params": {}, "custom_form_data": {}, "post_processing":
+  [{"operation": "contribution", "options": {"columns": ["count"], "rename_columns":
+  ["count__contribution"]}}]}], "form_data": {"datasource": "61__table", "viz_type":
+  "pie", "slice_id": 152, "matrixify_enable_horizontal_layout": false, "matrixify_show_column_headers":
+  true, "matrixify_mode_columns": "metrics", "matrixify_dimension_selection_mode_columns":
+  "members", "matrixify_dimension_columns": {"dimension": "", "values": []}, "matrixify_topn_value_columns":
+  10, "matrixify_topn_order_columns": "desc", "matrixify_enable_vertical_layout":
+  false, "matrixify_show_row_labels": true, "matrixify_mode_rows": "dimensions", "matrixify_dimension_selection_mode_rows":
+  "members", "matrixify_dimension_rows": {"dimension": "", "values": []}, "matrixify_topn_value_rows":
+  10, "matrixify_topn_order_rows": "desc", "matrixify_row_height": 300, "matrixify_fit_columns_dynamically":
+  true, "matrixify_charts_per_row": 4, "matrixify_cell_title_template": "", "groupby":
+  ["source"], "metric": "count", "adhoc_filters": [{"clause": "WHERE", "subject":
+  "signed_up_at", "operator": "TEMPORAL_RANGE", "comparator": "No filter", "expressionType":
+  "SIMPLE"}], "row_limit": 100, "sort_by_metric": true, "color_scheme": "supersetColors",
+  "show_labels_threshold": 5, "threshold_for_other": 0, "show_legend": true, "legendType":
+  "scroll", "legendOrientation": "top", "label_type": "key_percent", "number_format":
+  "SMART_NUMBER", "date_format": "smart_date", "show_labels": true, "labels_outside":
+  true, "label_line": false, "show_total": false, "outerRadius": 80, "donut": true,
+  "innerRadius": 40, "extra_form_data": {}, "dashboards": [15], "force": false, "result_format":
+  "json", "result_type": "full"}, "result_format": "json", "result_type": "full"}'
+cache_timeout: null
+uuid: 6ad2f067-1f07-419f-939d-9071ee46083f
+version: 1.0.0
+dataset_uuid: efaf498a-79c0-481c-979c-568be1a29614
+tags: []

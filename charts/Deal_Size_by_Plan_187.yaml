@@ -1,0 +1,128 @@
+slice_name: Deal Size by Plan
+description: null
+certified_by: null
+certification_details: null
+viz_type: box_plot
+params:
+  datasource: 59__table
+  viz_type: box_plot
+  slice_id: 187
+  matrixify_enable_horizontal_layout: false
+  matrixify_show_column_headers: true
+  matrixify_mode_columns: metrics
+  matrixify_dimension_selection_mode_columns: members
+  matrixify_dimension_columns:
+    dimension: ''
+    values: []
+  matrixify_topn_value_columns: 10
+  matrixify_topn_order_columns: desc
+  matrixify_enable_vertical_layout: false
+  matrixify_show_row_labels: true
+  matrixify_mode_rows: dimensions
+  matrixify_dimension_selection_mode_rows: members
+  matrixify_dimension_rows:
+    dimension: ''
+    values: []
+  matrixify_topn_value_rows: 10
+  matrixify_topn_order_rows: desc
+  matrixify_row_height: 300
+  matrixify_fit_columns_dynamically: true
+  matrixify_charts_per_row: 4
+  matrixify_cell_title_template: ''
+  columns:
+  - created_at
+  temporal_columns_lookup:
+    expected_close_date: true
+    actual_close_date: true
+    created_at: true
+  groupby:
+  - plan
+  metrics:
+  - aggregate: AVG
+    column:
+      column_name: amount
+    datasourceWarning: false
+    expressionType: SIMPLE
+    hasCustomLabel: false
+    label: AVG(amount)
+    optionName: metric_amount
+    sqlExpression: null
+  adhoc_filters:
+  - expressionType: SIMPLE
+    subject: created_at
+    operator: TEMPORAL_RANGE
+    comparator: No filter
+    clause: WHERE
+    sqlExpression: null
+    isExtra: false
+    isNew: false
+    datasourceWarning: false
+    filterOptionName: filter_3h62wlyt32_6nhqmp0p2qn
+  - expressionType: SIMPLE
+    subject: closed_won
+    operator: IN
+    operatorId: IN
+    comparator:
+    - true
+    clause: WHERE
+    sqlExpression: null
+    isExtra: false
+    isNew: false
+    datasourceWarning: false
+    filterOptionName: filter_zs24gtvusn_qy4riervu1
+  row_limit: 10000
+  whiskerOptions: Tukey
+  x_axis_title: ''
+  x_axis_title_margin: 0
+  y_axis_title: ''
+  y_axis_title_margin: 0
+  y_axis_title_position: Left
+  color_scheme: supersetColors
+  x_ticks_layout: auto
+  number_format: SMART_NUMBER
+  date_format: smart_date
+  zoomable: false
+  extra_form_data: {}
+  dashboards:
+  - 17
+query_context: '{"datasource": {"id": 59, "type": "table"}, "force": false, "queries":
+  [{"filters": [{"col": "created_at", "op": "TEMPORAL_RANGE", "val": "No filter"},
+  {"col": "closed_won", "op": "IN", "val": [true]}], "extras": {"having": "", "where":
+  ""}, "applied_time_extras": {}, "columns": ["created_at", "plan"], "metrics": [{"aggregate":
+  "AVG", "column": {"column_name": "amount"}, "datasourceWarning": false, "expressionType":
+  "SIMPLE", "hasCustomLabel": false, "label": "AVG(amount)", "optionName": "metric_amount",
+  "sqlExpression": null}], "annotation_layers": [], "row_limit": 10000, "series_columns":
+  ["plan"], "series_limit": 0, "group_others_when_limit_reached": false, "order_desc":
+  true, "url_params": {}, "custom_params": {}, "custom_form_data": {}, "post_processing":
+  [{"operation": "boxplot", "options": {"whisker_type": "tukey", "groupby": ["plan"],
+  "metrics": ["AVG(amount)"]}}]}], "form_data": {"datasource": "59__table", "viz_type":
+  "box_plot", "slice_id": 187, "matrixify_enable_horizontal_layout": false, "matrixify_show_column_headers":
+  true, "matrixify_mode_columns": "metrics", "matrixify_dimension_selection_mode_columns":
+  "members", "matrixify_dimension_columns": {"dimension": "", "values": []}, "matrixify_topn_value_columns":
+  10, "matrixify_topn_order_columns": "desc", "matrixify_enable_vertical_layout":
+  false, "matrixify_show_row_labels": true, "matrixify_mode_rows": "dimensions", "matrixify_dimension_selection_mode_rows":
+  "members", "matrixify_dimension_rows": {"dimension": "", "values": []}, "matrixify_topn_value_rows":
+  10, "matrixify_topn_order_rows": "desc", "matrixify_row_height": 300, "matrixify_fit_columns_dynamically":
+  true, "matrixify_charts_per_row": 4, "matrixify_cell_title_template": "", "columns":
+  ["created_at"], "temporal_columns_lookup": {"expected_close_date": true, "actual_close_date":
+  true, "created_at": true}, "groupby": ["plan"], "metrics": [{"aggregate": "AVG",
+  "column": {"column_name": "amount"}, "datasourceWarning": false, "expressionType":
+  "SIMPLE", "hasCustomLabel": false, "label": "AVG(amount)", "optionName": "metric_amount",
+  "sqlExpression": null}], "adhoc_filters": [{"expressionType": "SIMPLE", "subject":
+  "created_at", "operator": "TEMPORAL_RANGE", "comparator": "No filter", "clause":
+  "WHERE", "sqlExpression": null, "isExtra": false, "isNew": false, "datasourceWarning":
+  false, "filterOptionName": "filter_3h62wlyt32_6nhqmp0p2qn"}, {"expressionType":
+  "SIMPLE", "subject": "closed_won", "operator": "IN", "operatorId": "IN", "comparator":
+  [true], "clause": "WHERE", "sqlExpression": null, "isExtra": false, "isNew": false,
+  "datasourceWarning": false, "filterOptionName": "filter_zs24gtvusn_qy4riervu1"}],
+  "row_limit": 10000, "whiskerOptions": "Tukey", "x_axis_title": "", "x_axis_title_margin":
+  0, "y_axis_title": "", "y_axis_title_margin": 0, "y_axis_title_position": "Left",
+  "color_scheme": "supersetColors", "x_ticks_layout": "auto", "number_format": "SMART_NUMBER",
+  "date_format": "smart_date", "zoomable": false, "extra_form_data": {}, "dashboards":
+  [17], "force": false, "result_format": "json", "result_type": "full"}, "result_format":
+  "json", "result_type": "full"}'
+cache_timeout: null
+uuid: f0b64a66-7b73-46db-a4c7-51ac1c70f40b
+version: 1.0.0
+dataset_uuid: 31d6572c-55c5-487c-afe6-01deddc15601
+tags: []

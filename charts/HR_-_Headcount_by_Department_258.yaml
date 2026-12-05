@@ -1,0 +1,50 @@
+slice_name: HR - Headcount by Department
+description: null
+certified_by: null
+certification_details: null
+viz_type: echarts_timeseries_bar
+params:
+  viz_type: echarts_timeseries_bar
+  metrics:
+  - aggregate: COUNT
+    column:
+      column_name: employee_id
+    expressionType: SIMPLE
+    label: Employees
+    optionName: metric_employee_id
+    sqlExpression: null
+    hasCustomLabel: true
+    datasourceWarning: false
+  x_axis: department
+  x_axis_sort_series_type: name
+  x_axis_sort_series_ascending: true
+  time_grain_sqla: null
+  granularity_sqla: null
+  orientation: horizontal
+query_context: '{"datasource": {"id": 90, "type": "table"}, "force": false, "queries":
+  [{"granularity": null, "filters": [], "extras": {"time_grain_sqla": null, "having":
+  "", "where": ""}, "applied_time_extras": {}, "columns": [{"timeGrain": null, "columnType":
+  "BASE_AXIS", "sqlExpression": "department", "label": "department", "expressionType":
+  "SQL", "isColumnReference": true}], "metrics": [{"aggregate": "COUNT", "column":
+  {"column_name": "employee_id"}, "datasourceWarning": false, "expressionType": "SIMPLE",
+  "hasCustomLabel": true, "label": "Employees", "optionName": "metric_employee_id",
+  "sqlExpression": null}], "orderby": [[{"aggregate": "COUNT", "column": {"column_name":
+  "employee_id"}, "datasourceWarning": false, "expressionType": "SIMPLE", "hasCustomLabel":
+  true, "label": "Employees", "optionName": "metric_employee_id", "sqlExpression":
+  null}, false]], "annotation_layers": [], "series_limit": 0, "group_others_when_limit_reached":
+  false, "order_desc": true, "url_params": {}, "custom_params": {}, "custom_form_data":
+  {}, "time_offsets": [], "post_processing": [{"operation": "pivot", "options": {"index":
+  ["department"], "columns": [], "aggregates": {"Employees": {"operator": "mean"}},
+  "drop_missing_columns": true}}, {"operation": "flatten"}]}], "form_data": {"datasource":
+  "90__table", "granularity_sqla": null, "metrics": [{"aggregate": "COUNT", "column":
+  {"column_name": "employee_id"}, "datasourceWarning": false, "expressionType": "SIMPLE",
+  "hasCustomLabel": true, "label": "Employees", "optionName": "metric_employee_id",
+  "sqlExpression": null}], "orientation": "horizontal", "slice_id": 258, "time_grain_sqla":
+  null, "viz_type": "echarts_timeseries_bar", "x_axis": "department", "x_axis_sort_series_ascending":
+  true, "x_axis_sort_series_type": "name", "force": false, "result_format": "json",
+  "result_type": "full"}, "result_format": "json", "result_type": "full"}'
+cache_timeout: null
+uuid: e6ebf7d5-ab50-4271-afd7-f6f1458feafe
+version: 1.0.0
+dataset_uuid: 603fc24a-f616-4da5-b329-e6a2e4d88feb
+tags: []

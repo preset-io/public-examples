@@ -1,0 +1,184 @@
+table_name: Workaroo - DAU MAU Stickiness
+main_dttm_col: date
+currency_code_column: null
+description: Monthly daily-active and monthly-active users and the DAU/MAU stickiness
+  ratio. Built on workaroo_daily_user_activity.
+default_endpoint: null
+offset: 0
+cache_timeout: null
+catalog: preset_qa
+schema: public
+sql: "WITH daily_stats AS (\n    SELECT \n        ua.date,\n        TO_CHAR(ua.date::date,\
+  \ 'YYYY-MM') AS month,\n        COUNT(DISTINCT ua.user_id) AS dau,\n        c.current_plan,\n\
+  \        c.region,\n        c.industry_name,\n        c.employee_count_range\n \
+  \   FROM workaroo_daily_user_activity ua\n    JOIN workaroo_users u ON ua.user_id\
+  \ = u.user_id\n    JOIN workaroo_customers c ON u.customer_id = c.customer_id\n\
+  \    GROUP BY ua.date, c.current_plan, c.region, c.industry_name, c.employee_count_range\n\
+  ),\nmonthly_stats AS (\n    SELECT \n        TO_CHAR(ua.date::date, 'YYYY-MM') AS\
+  \ month,\n        COUNT(DISTINCT ua.user_id) AS mau,\n        c.current_plan,\n\
+  \        c.region,\n        c.industry_name,\n        c.employee_count_range\n \
+  \   FROM workaroo_daily_user_activity ua\n    JOIN workaroo_users u ON ua.user_id\
+  \ = u.user_id\n    JOIN workaroo_customers c ON u.customer_id = c.customer_id\n\
+  \    GROUP BY TO_CHAR(ua.date::date, 'YYYY-MM'), c.current_plan, c.region, c.industry_name,\
+  \ c.employee_count_range\n)\nSELECT \n    d.date,\n    d.month,\n    d.dau,\n  \
+  \  m.mau,\n    d.current_plan,\n    d.region,\n    d.industry_name,\n    d.employee_count_range,\n\
+  \    ROUND(d.dau::numeric / NULLIF(m.mau, 0), 3) AS stickiness_ratio\nFROM daily_stats\
+  \ d\nJOIN monthly_stats m ON d.month = m.month\n    AND d.current_plan = m.current_plan\n\
+  \    AND d.region = m.region\n    AND d.industry_name = m.industry_name\n    AND\
+  \ d.employee_count_range = m.employee_count_range\nORDER BY d.date"
+params: null
+template_params: null
+filter_select_enabled: true
+fetch_values_predicate: null
+extra: null
+normalize_columns: false
+always_filter_main_dttm: false
+folders: null
+uuid: 9aa111de-65b5-43f2-83b0-39f117dfd8c6
+metrics:
+- metric_name: count
+  verbose_name: COUNT(*)
+  metric_type: count
+  expression: COUNT(*)
+  description: Number of rows.
+  d3format: null
+  currency: null
+  extra:
+    warning_markdown: ''
+  warning_text: null
+  uuid: d8ccf4b7-684b-4b4d-97bf-a2c19dad47c5
+columns:
+- column_name: date
+  verbose_name: null
+  is_dttm: true
+  is_active: true
+  type: DATETIME
+  advanced_data_type: null
+  groupby: true
+  filterable: true
+  expression: '"date" + make_interval(days => ((CURRENT_DATE - DATE ''2026-12-31'')
+    / 7 * 7))'
+  description: Activity date.
+  python_date_format: null
+  datetime_format: null
+  extra:
+    warning_markdown: null
+  uuid: f0caad09-4291-47e7-ab2c-edea87e106df
+- column_name: month
+  verbose_name: null
+  is_dttm: false
+  is_active: true
+  type: STRING
+  advanced_data_type: null
+  groupby: true
+  filterable: true
+  expression: ''
+  description: Month.
+  python_date_format: null
+  datetime_format: null
+  extra:
+    warning_markdown: null
+  uuid: 8fa7abdb-b035-4772-917c-4041b3368e96
+- column_name: mau
+  verbose_name: null
+  is_dttm: false
+  is_active: true
+  type: LONGINTEGER
+  advanced_data_type: null
+  groupby: true
+  filterable: true
+  expression: ''
+  description: Monthly active users.
+  python_date_format: null
+  datetime_format: null
+  extra:
+    warning_markdown: null
+  uuid: db17a675-8384-48b4-b739-049ede2ddc31
+- column_name: stickiness_ratio
+  verbose_name: null
+  is_dttm: false
+  is_active: true
+  type: DECIMAL
+  advanced_data_type: null
+  groupby: true
+  filterable: true
+  expression: ''
+  description: DAU divided by MAU (0-1); higher means users come back more often.
+  python_date_format: null
+  datetime_format: null
+  extra:
+    warning_markdown: null
+  uuid: d73bb26e-8fb4-47b2-bceb-84b0c577ccd2
+- column_name: dau
+  verbose_name: null
+  is_dttm: false
+  is_active: true
+  type: LONGINTEGER
+  advanced_data_type: null
+  groupby: true
+  filterable: true
+  expression: ''
+  description: Average daily active users in the month.
+  python_date_format: null
+  datetime_format: null
+  extra:
+    warning_markdown: null
+  uuid: 35bb9c56-6ee4-4dda-8878-97d924bb0ad4
+- column_name: industry_name
+  verbose_name: null
+  is_dttm: false
+  is_active: true
+  type: STRING
+  advanced_data_type: null
+  groupby: true
+  filterable: true
+  expression: null
+  description: Customer's industry.
+  python_date_format: null
+  datetime_format: null
+  extra: null
+  uuid: 9cc85107-ddac-454f-95a9-86660191c335
+- column_name: region
+  verbose_name: null
+  is_dttm: false
+  is_active: true
+  type: STRING
+  advanced_data_type: null
+  groupby: true
+  filterable: true
+  expression: null
+  description: Geographic region (APAC, EMEA, LATAM; empty for North America).
+  python_date_format: null
+  datetime_format: null
+  extra: null
+  uuid: faf6225f-5193-4c50-bdd9-af54c31a670a
+- column_name: current_plan
+  verbose_name: null
+  is_dttm: false
+  is_active: true
+  type: STRING
+  advanced_data_type: null
+  groupby: true
+  filterable: true
+  expression: null
+  description: Customer's current plan (free, pro, enterprise, or churned).
+  python_date_format: null
+  datetime_format: null
+  extra: null
+  uuid: 7b403c15-b3ad-4345-9c53-9b0564b7c5d1
+- column_name: employee_count_range
+  verbose_name: null
+  is_dttm: false
+  is_active: true
+  type: STRING
+  advanced_data_type: null
+  groupby: true
+  filterable: true
+  expression: null
+  description: Customer company size band by number of employees.
+  python_date_format: null
+  datetime_format: null
+  extra: null
+  uuid: 569966ca-9741-4b64-bd94-32ddbd1f5f0d
+version: 1.0.0
+database_uuid: a2dc77af-e654-49bb-b321-40f6b559a1ee

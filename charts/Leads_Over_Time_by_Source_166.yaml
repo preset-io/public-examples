@@ -1,0 +1,50 @@
+slice_name: Leads Over Time by Source
+description: null
+certified_by: null
+certification_details: null
+viz_type: echarts_area
+params:
+  viz_type: echarts_area
+  metrics:
+  - aggregate: COUNT
+    column:
+      column_name: lead_id
+    expressionType: SIMPLE
+    label: COUNT(lead_id)
+    optionName: metric_lead_id
+    sqlExpression: null
+    hasCustomLabel: false
+    datasourceWarning: false
+  x_axis: created_at
+  time_grain_sqla: P1M
+  groupby:
+  - source
+  stack: Stack
+query_context: '{"datasource": {"id": 0, "type": "table"}, "force": false, "queries":
+  [{"extras": {"having": "", "where": "", "time_grain_sqla": "P1M"}, "applied_time_extras":
+  {}, "annotation_layers": [], "series_limit": 0, "group_others_when_limit_reached":
+  false, "order_desc": true, "url_params": {}, "custom_params": {}, "custom_form_data":
+  {}, "time_offsets": [], "filters": [{"col": "created_at", "op": "TEMPORAL_RANGE",
+  "val": "No filter"}], "row_limit": 10000, "series_columns": ["source"], "metrics":
+  [{"aggregate": "COUNT", "column": {"column_name": "lead_id"}, "expressionType":
+  "SIMPLE", "label": "COUNT(lead_id)", "optionName": "metric_lead_id", "sqlExpression":
+  null, "hasCustomLabel": false, "datasourceWarning": false}], "orderby": [[{"aggregate":
+  "COUNT", "column": {"column_name": "lead_id"}, "expressionType": "SIMPLE", "label":
+  "COUNT(lead_id)", "optionName": "metric_lead_id", "sqlExpression": null, "hasCustomLabel":
+  false, "datasourceWarning": false}, false]], "columns": [{"timeGrain": "P1M", "columnType":
+  "BASE_AXIS", "sqlExpression": "created_at", "label": "created_at", "expressionType":
+  "SQL", "isColumnReference": true}, "source"], "post_processing": [{"operation":
+  "pivot", "options": {"index": ["created_at"], "columns": ["source"], "aggregates":
+  {"COUNT(lead_id)": {"operator": "mean"}}, "drop_missing_columns": false}}, {"operation":
+  "rename", "options": {"columns": {"COUNT(lead_id)": null}, "level": 0, "inplace":
+  true}}, {"operation": "flatten"}]}], "form_data": {"viz_type": "echarts_area", "metrics":
+  [{"aggregate": "COUNT", "column": {"column_name": "lead_id"}, "expressionType":
+  "SIMPLE", "label": "COUNT(lead_id)", "optionName": "metric_lead_id", "sqlExpression":
+  null, "hasCustomLabel": false, "datasourceWarning": false}], "x_axis": "created_at",
+  "time_grain_sqla": "P1M", "groupby": ["source"], "stack": "Stack"}, "result_format":
+  "json", "result_type": "full"}'
+cache_timeout: null
+uuid: efbee6ba-2ae4-4e92-80bf-f4c21fe12de9
+version: 1.0.0
+dataset_uuid: dfb3d33d-421d-4082-bd95-fc7de17dba37
+tags: []

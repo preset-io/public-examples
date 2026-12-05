@@ -1,0 +1,222 @@
+slice_name: Churned Customers Table
+description: null
+certified_by: null
+certification_details: null
+viz_type: ag-grid-table
+params:
+  datasource: 53__table
+  viz_type: ag-grid-table
+  slice_id: 213
+  matrixify_enable_horizontal_layout: false
+  matrixify_show_column_headers: true
+  matrixify_mode_columns: metrics
+  matrixify_dimension_selection_mode_columns: members
+  matrixify_dimension_columns:
+    dimension: ''
+    values: []
+  matrixify_topn_value_columns: 10
+  matrixify_topn_order_columns: desc
+  matrixify_enable_vertical_layout: false
+  matrixify_show_row_labels: true
+  matrixify_mode_rows: dimensions
+  matrixify_dimension_selection_mode_rows: members
+  matrixify_dimension_rows:
+    dimension: ''
+    values: []
+  matrixify_topn_value_rows: 10
+  matrixify_topn_order_rows: desc
+  matrixify_row_height: 300
+  matrixify_fit_columns_dynamically: true
+  matrixify_charts_per_row: 4
+  matrixify_cell_title_template: ''
+  query_mode: raw
+  groupby: []
+  temporal_columns_lookup:
+    created_at: true
+    churned_at: true
+  all_columns:
+  - customer_name
+  - industry_name
+  - churned_at
+  - churn_reason
+  percent_metrics: []
+  adhoc_filters:
+  - clause: WHERE
+    comparator: churned
+    expressionType: SIMPLE
+    operator: ==
+    subject: current_plan
+  - clause: WHERE
+    subject: created_at
+    operator: TEMPORAL_RANGE
+    comparator: No filter
+    expressionType: SIMPLE
+  order_by_cols: []
+  row_limit: 1000
+  show_totals: false
+  table_timestamp_format: '%Y-%m-%d'
+  include_search: true
+  allow_render_html: true
+  show_raw_record_totals: false
+  show_cell_bars: true
+  align_pn: false
+  color_pn: true
+  comparison_color_enabled: false
+  comparison_color_scheme: Green
+  conditional_formatting: []
+  table_state:
+    columnState:
+    - colId: customer_name
+      width: 119
+      hide: false
+      pinned: null
+      sort: null
+      sortIndex: null
+      aggFunc: null
+      rowGroup: false
+      rowGroupIndex: null
+      pivot: false
+      pivotIndex: null
+      flex: 1
+    - colId: industry_name
+      width: 120
+      hide: false
+      pinned: null
+      sort: null
+      sortIndex: null
+      aggFunc: null
+      rowGroup: false
+      rowGroupIndex: null
+      pivot: false
+      pivotIndex: null
+      flex: 1
+    - colId: churned_at
+      width: 119
+      hide: false
+      pinned: null
+      sort: desc
+      sortIndex: 0
+      aggFunc: null
+      rowGroup: false
+      rowGroupIndex: null
+      pivot: false
+      pivotIndex: null
+      flex: 1
+    - colId: churn_reason
+      width: 119
+      hide: false
+      pinned: null
+      sort: null
+      sortIndex: null
+      aggFunc: null
+      rowGroup: false
+      rowGroupIndex: null
+      pivot: false
+      pivotIndex: null
+      flex: 1
+    sortModel:
+    - colId: churned_at
+      sort: desc
+      sortIndex: 0
+    filterModel: {}
+    metricSqlExpressions:
+      count: COUNT(*)
+      '%count': COUNT(*)
+      company_size: "CASE employee_count_range\n  WHEN '1-10' THEN 'Startup (1-10)'\n\
+        \  WHEN '11-50' THEN 'Small Business (11-50)'\n  WHEN '51-200' THEN 'Mid-Market\
+        \ (51-200)'\n  WHEN '201-1000' THEN 'Large (201-1000)'\n  WHEN '1000+' THEN\
+        \ 'Enterprise (1000+)'\nEND"
+      churn_reason: churn_reason
+      CHURN_REASON: churn_reason
+      current_plan: current_plan
+      CURRENT_PLAN: current_plan
+      latitude: latitude
+      LATITUDE: latitude
+      longitude: longitude
+      LONGITUDE: longitude
+      created_at: created_at
+      CREATED_AT: created_at
+      churned_at: churned_at
+      CHURNED_AT: churned_at
+      customer_id: customer_id
+      CUSTOMER_ID: customer_id
+      customer_name: customer_name
+      CUSTOMER_NAME: customer_name
+      industry_name: industry_name
+      INDUSTRY_NAME: industry_name
+      industry_category: industry_category
+      INDUSTRY_CATEGORY: industry_category
+      employee_count_range: employee_count_range
+      EMPLOYEE_COUNT_RANGE: employee_count_range
+      country_code: country_code
+      COUNTRY_CODE: country_code
+      country_name: country_name
+      COUNTRY_NAME: country_name
+      region: region
+      REGION: region
+    pagination:
+      page: 0
+      pageSize: 100
+  comparison_type: values
+  extra_form_data: {}
+  dashboards:
+  - 18
+query_context: '{"datasource": {"id": 53, "type": "table"}, "force": false, "queries":
+  [{"filters": [{"col": "current_plan", "op": "==", "val": "churned"}, {"col": "created_at",
+  "op": "TEMPORAL_RANGE", "val": "No filter"}], "extras": {"having": "", "where":
+  ""}, "applied_time_extras": {}, "columns": ["customer_name", "industry_name", "churned_at",
+  "churn_reason"], "orderby": [], "annotation_layers": [], "row_limit": 1000, "series_limit":
+  0, "group_others_when_limit_reached": false, "order_desc": true, "url_params": {},
+  "custom_params": {}, "custom_form_data": {}, "post_processing": [], "time_offsets":
+  []}], "form_data": {"datasource": "53__table", "viz_type": "ag-grid-table", "slice_id":
+  213, "matrixify_enable_horizontal_layout": false, "matrixify_show_column_headers":
+  true, "matrixify_mode_columns": "metrics", "matrixify_dimension_selection_mode_columns":
+  "members", "matrixify_dimension_columns": {"dimension": "", "values": []}, "matrixify_topn_value_columns":
+  10, "matrixify_topn_order_columns": "desc", "matrixify_enable_vertical_layout":
+  false, "matrixify_show_row_labels": true, "matrixify_mode_rows": "dimensions", "matrixify_dimension_selection_mode_rows":
+  "members", "matrixify_dimension_rows": {"dimension": "", "values": []}, "matrixify_topn_value_rows":
+  10, "matrixify_topn_order_rows": "desc", "matrixify_row_height": 300, "matrixify_fit_columns_dynamically":
+  true, "matrixify_charts_per_row": 4, "matrixify_cell_title_template": "", "query_mode":
+  "raw", "groupby": [], "temporal_columns_lookup": {"created_at": true, "churned_at":
+  true}, "all_columns": ["customer_name", "industry_name", "churned_at", "churn_reason"],
+  "percent_metrics": [], "adhoc_filters": [{"clause": "WHERE", "comparator": "churned",
+  "expressionType": "SIMPLE", "operator": "==", "subject": "current_plan"}, {"clause":
+  "WHERE", "subject": "created_at", "operator": "TEMPORAL_RANGE", "comparator": "No
+  filter", "expressionType": "SIMPLE"}], "order_by_cols": [], "row_limit": 1000, "show_totals":
+  false, "table_timestamp_format": "%Y-%m-%d", "include_search": true, "allow_render_html":
+  true, "show_raw_record_totals": false, "show_cell_bars": true, "align_pn": false,
+  "color_pn": true, "comparison_color_enabled": false, "comparison_color_scheme":
+  "Green", "conditional_formatting": [], "table_state": {"columnState": [{"colId":
+  "customer_name", "width": 119, "hide": false, "pinned": null, "sort": null, "sortIndex":
+  null, "aggFunc": null, "rowGroup": false, "rowGroupIndex": null, "pivot": false,
+  "pivotIndex": null, "flex": 1}, {"colId": "industry_name", "width": 120, "hide":
+  false, "pinned": null, "sort": null, "sortIndex": null, "aggFunc": null, "rowGroup":
+  false, "rowGroupIndex": null, "pivot": false, "pivotIndex": null, "flex": 1}, {"colId":
+  "churned_at", "width": 119, "hide": false, "pinned": null, "sort": "desc", "sortIndex":
+  0, "aggFunc": null, "rowGroup": false, "rowGroupIndex": null, "pivot": false, "pivotIndex":
+  null, "flex": 1}, {"colId": "churn_reason", "width": 119, "hide": false, "pinned":
+  null, "sort": null, "sortIndex": null, "aggFunc": null, "rowGroup": false, "rowGroupIndex":
+  null, "pivot": false, "pivotIndex": null, "flex": 1}], "sortModel": [{"colId": "churned_at",
+  "sort": "desc", "sortIndex": 0}], "filterModel": {}, "metricSqlExpressions": {"count":
+  "COUNT(*)", "%count": "COUNT(*)", "company_size": "CASE employee_count_range\n  WHEN
+  ''1-10'' THEN ''Startup (1-10)''\n  WHEN ''11-50'' THEN ''Small Business (11-50)''\n  WHEN
+  ''51-200'' THEN ''Mid-Market (51-200)''\n  WHEN ''201-1000'' THEN ''Large (201-1000)''\n  WHEN
+  ''1000+'' THEN ''Enterprise (1000+)''\nEND", "churn_reason": "churn_reason", "CHURN_REASON":
+  "churn_reason", "current_plan": "current_plan", "CURRENT_PLAN": "current_plan",
+  "latitude": "latitude", "LATITUDE": "latitude", "longitude": "longitude", "LONGITUDE":
+  "longitude", "created_at": "created_at", "CREATED_AT": "created_at", "churned_at":
+  "churned_at", "CHURNED_AT": "churned_at", "customer_id": "customer_id", "CUSTOMER_ID":
+  "customer_id", "customer_name": "customer_name", "CUSTOMER_NAME": "customer_name",
+  "industry_name": "industry_name", "INDUSTRY_NAME": "industry_name", "industry_category":
+  "industry_category", "INDUSTRY_CATEGORY": "industry_category", "employee_count_range":
+  "employee_count_range", "EMPLOYEE_COUNT_RANGE": "employee_count_range", "country_code":
+  "country_code", "COUNTRY_CODE": "country_code", "country_name": "country_name",
+  "COUNTRY_NAME": "country_name", "region": "region", "REGION": "region"}, "pagination":
+  {"page": 0, "pageSize": 100}}, "comparison_type": "values", "extra_form_data": {},
+  "dashboards": [18], "force": false, "result_format": "json", "result_type": "full",
+  "include_time": false}, "result_format": "json", "result_type": "full"}'
+cache_timeout: null
+uuid: 5983f61a-d863-4eba-a9c1-28959ba9e226
+version: 1.0.0
+dataset_uuid: 2739226a-114e-45da-a0b2-28501f0bc42f
+tags: []

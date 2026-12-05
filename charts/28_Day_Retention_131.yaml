@@ -1,0 +1,143 @@
+slice_name: 28 Day Retention
+description: null
+certified_by: null
+certification_details: null
+viz_type: big_number
+params:
+  datasource: 82__table
+  viz_type: big_number
+  slice_id: 131
+  matrixify_enable_horizontal_layout: false
+  matrixify_show_column_headers: true
+  matrixify_mode_columns: metrics
+  matrixify_dimension_selection_mode_columns: members
+  matrixify_dimension_columns:
+    dimension: ''
+    values: []
+  matrixify_topn_value_columns: 10
+  matrixify_topn_order_columns: desc
+  matrixify_enable_vertical_layout: false
+  matrixify_show_row_labels: true
+  matrixify_mode_rows: dimensions
+  matrixify_dimension_selection_mode_rows: members
+  matrixify_dimension_rows:
+    dimension: ''
+    values: []
+  matrixify_topn_value_rows: 10
+  matrixify_topn_order_rows: desc
+  matrixify_row_height: 300
+  matrixify_fit_columns_dynamically: true
+  matrixify_charts_per_row: 4
+  matrixify_cell_title_template: ''
+  x_axis: cohort_month
+  time_grain_sqla: P1M
+  aggregation: LAST_VALUE
+  metric:
+    aggregate: AVG
+    column:
+      advanced_data_type: null
+      changed_on: '2026-02-28T00:44:50.444266'
+      column_name: retention_28d
+      created_on: '2026-02-28T00:44:50.444265'
+      description: null
+      expression: null
+      extra: null
+      filterable: true
+      groupby: true
+      id: 1405
+      is_active: true
+      is_dttm: false
+      python_date_format: null
+      type: column
+      type_generic: 0
+      uuid: 682084b5-c5ad-4eb1-96f3-269ae8b1ef64
+      verbose_name: null
+    datasourceWarning: false
+    expressionType: SIMPLE
+    hasCustomLabel: false
+    label: AVG(retention_28d)
+    optionName: metric_vgsd0zgf2c9_jtojmf0eyk
+    sqlExpression: null
+  adhoc_filters:
+  - clause: WHERE
+    comparator: ' : 30 days ago'
+    datasourceWarning: false
+    expressionType: SIMPLE
+    filterOptionName: filter_rtgwp2y63y_bushw75zx6g
+    isExtra: false
+    isNew: false
+    operator: TEMPORAL_RANGE
+    sqlExpression: null
+    subject: cohort_month
+  compare_lag: 1
+  compare_suffix: ''
+  show_timestamp: false
+  show_trend_line: true
+  start_y_axis_at_zero: true
+  color_picker:
+    r: 99
+    g: 164
+    b: 214
+    a: 1
+  header_font_size: 0.4
+  subheader_font_size: 0.15
+  subtitle: 28 Day Retention
+  subtitle_font_size: 0.15
+  show_metric_name: false
+  y_axis_format: .1%
+  time_format: smart_date
+  force_timestamp_formatting: false
+  rolling_type: None
+  extra_form_data: {}
+  dashboards:
+  - 11
+query_context: '{"datasource": {"id": 82, "type": "table"}, "force": false, "queries":
+  [{"filters": [{"col": "cohort_month", "op": "TEMPORAL_RANGE", "val": " : 30 days
+  ago"}], "extras": {"time_grain_sqla": "P1M", "having": "", "where": ""}, "applied_time_extras":
+  {}, "columns": [{"timeGrain": "P1M", "columnType": "BASE_AXIS", "sqlExpression":
+  "cohort_month", "label": "cohort_month", "expressionType": "SQL", "isColumnReference":
+  true}], "metrics": [{"aggregate": "AVG", "column": {"advanced_data_type": null,
+  "changed_on": "2026-02-28T00:44:50.444266", "column_name": "retention_28d", "created_on":
+  "2026-02-28T00:44:50.444265", "description": null, "expression": null, "extra":
+  null, "filterable": true, "groupby": true, "id": 1405, "is_active": true, "is_dttm":
+  false, "python_date_format": null, "type": "column", "type_generic": 0, "uuid":
+  "682084b5-c5ad-4eb1-96f3-269ae8b1ef64", "verbose_name": null}, "datasourceWarning":
+  false, "expressionType": "SIMPLE", "hasCustomLabel": false, "label": "AVG(retention_28d)",
+  "optionName": "metric_vgsd0zgf2c9_jtojmf0eyk", "sqlExpression": null}], "annotation_layers":
+  [], "series_limit": 0, "group_others_when_limit_reached": false, "order_desc": true,
+  "url_params": {}, "custom_params": {}, "custom_form_data": {}, "post_processing":
+  [{"operation": "pivot", "options": {"index": ["cohort_month"], "columns": [], "aggregates":
+  {"AVG(retention_28d)": {"operator": "mean"}}, "drop_missing_columns": true}}, {"operation":
+  "flatten"}]}], "form_data": {"datasource": "82__table", "viz_type": "big_number",
+  "slice_id": 131, "matrixify_enable_horizontal_layout": false, "matrixify_show_column_headers":
+  true, "matrixify_mode_columns": "metrics", "matrixify_dimension_selection_mode_columns":
+  "members", "matrixify_dimension_columns": {"dimension": "", "values": []}, "matrixify_topn_value_columns":
+  10, "matrixify_topn_order_columns": "desc", "matrixify_enable_vertical_layout":
+  false, "matrixify_show_row_labels": true, "matrixify_mode_rows": "dimensions", "matrixify_dimension_selection_mode_rows":
+  "members", "matrixify_dimension_rows": {"dimension": "", "values": []}, "matrixify_topn_value_rows":
+  10, "matrixify_topn_order_rows": "desc", "matrixify_row_height": 300, "matrixify_fit_columns_dynamically":
+  true, "matrixify_charts_per_row": 4, "matrixify_cell_title_template": "", "x_axis":
+  "cohort_month", "time_grain_sqla": "P1M", "aggregation": "LAST_VALUE", "metric":
+  {"aggregate": "AVG", "column": {"advanced_data_type": null, "changed_on": "2026-02-28T00:44:50.444266",
+  "column_name": "retention_28d", "created_on": "2026-02-28T00:44:50.444265", "description":
+  null, "expression": null, "extra": null, "filterable": true, "groupby": true, "id":
+  1405, "is_active": true, "is_dttm": false, "python_date_format": null, "type": "column",
+  "type_generic": 0, "uuid": "682084b5-c5ad-4eb1-96f3-269ae8b1ef64", "verbose_name":
+  null}, "datasourceWarning": false, "expressionType": "SIMPLE", "hasCustomLabel":
+  false, "label": "AVG(retention_28d)", "optionName": "metric_vgsd0zgf2c9_jtojmf0eyk",
+  "sqlExpression": null}, "adhoc_filters": [{"clause": "WHERE", "comparator": " :
+  30 days ago", "datasourceWarning": false, "expressionType": "SIMPLE", "filterOptionName":
+  "filter_rtgwp2y63y_bushw75zx6g", "isExtra": false, "isNew": false, "operator": "TEMPORAL_RANGE",
+  "sqlExpression": null, "subject": "cohort_month"}], "compare_lag": 1, "compare_suffix":
+  "", "show_timestamp": false, "show_trend_line": true, "start_y_axis_at_zero": true,
+  "color_picker": {"r": 99, "g": 164, "b": 214, "a": 1}, "header_font_size": 0.4,
+  "subheader_font_size": 0.15, "subtitle": "28 Day Retention", "subtitle_font_size":
+  0.15, "show_metric_name": false, "y_axis_format": ".1%", "time_format": "smart_date",
+  "force_timestamp_formatting": false, "rolling_type": "None", "extra_form_data":
+  {}, "dashboards": [11], "force": false, "result_format": "json", "result_type":
+  "full"}, "result_format": "json", "result_type": "full"}'
+cache_timeout: null
+uuid: 2f24007a-3834-47c3-b15b-6d58595aa4db
+version: 1.0.0
+dataset_uuid: fdad9ab7-d5f5-406f-b056-c882c1f4411f
+tags: []

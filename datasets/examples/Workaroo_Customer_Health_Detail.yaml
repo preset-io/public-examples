@@ -1,0 +1,238 @@
+table_name: Workaroo - Customer Health Detail
+main_dttm_col: calculated_at
+currency_code_column: null
+description: Latest health score details joined with customer and subscription info,
+  for Customer Success drill-downs. Built on workaroo_health_scores, workaroo_customers
+  and workaroo_subscriptions.
+default_endpoint: null
+offset: 0
+cache_timeout: null
+catalog: preset_qa
+schema: public
+sql: "SELECT \n    h.score_id,\n    h.customer_id,\n    h.calculated_at,\n    h.overall_score,\n\
+  \    h.usage_score,\n    h.engagement_score,\n    h.support_score,\n    h.health_tier,\n\
+  \    c.customer_name,\n    c.current_plan,\n    c.region,\n    c.industry_name,\n\
+  \    c.employee_count_range,\n    COALESCE(s.mrr::numeric, 0) AS mrr\nFROM workaroo_health_scores\
+  \ h\nJOIN workaroo_customers c ON h.customer_id = c.customer_id\nLEFT JOIN workaroo_subscriptions\
+  \ s \n    ON c.customer_id = s.customer_id \n    AND (s.ended_at IS NULL OR s.ended_at::text\
+  \ = 'NULL')\n    AND s.plan NOT IN ('free', 'churned')"
+params: null
+template_params: null
+filter_select_enabled: true
+fetch_values_predicate: null
+extra: null
+normalize_columns: false
+always_filter_main_dttm: false
+folders: null
+uuid: d68c9272-2ff8-4b61-8561-c4b1779414b2
+metrics:
+- metric_name: count
+  verbose_name: COUNT(*)
+  metric_type: count
+  expression: COUNT(*)
+  description: Number of rows.
+  d3format: null
+  currency: null
+  extra: null
+  warning_text: null
+  uuid: 71b38157-b75a-4b7d-a760-eefcd770e968
+columns:
+- column_name: current_plan
+  verbose_name: null
+  is_dttm: false
+  is_active: true
+  type: STRING
+  advanced_data_type: null
+  groupby: true
+  filterable: true
+  expression: null
+  description: Customer's current plan (free, pro, enterprise, or churned).
+  python_date_format: null
+  datetime_format: null
+  extra: null
+  uuid: 71efc60a-a0cb-4dab-940c-d26766eff500
+- column_name: support_score
+  verbose_name: null
+  is_dttm: false
+  is_active: true
+  type: LONGINTEGER
+  advanced_data_type: null
+  groupby: true
+  filterable: true
+  expression: null
+  description: Support experience component of health (0-100).
+  python_date_format: null
+  datetime_format: null
+  extra: null
+  uuid: 55126016-382d-4240-9730-0d16598e872c
+- column_name: industry_name
+  verbose_name: null
+  is_dttm: false
+  is_active: true
+  type: STRING
+  advanced_data_type: null
+  groupby: true
+  filterable: true
+  expression: null
+  description: Customer's industry.
+  python_date_format: null
+  datetime_format: null
+  extra: null
+  uuid: 8249e814-c5b0-48ed-9f05-ac080f864598
+- column_name: engagement_score
+  verbose_name: null
+  is_dttm: false
+  is_active: true
+  type: LONGINTEGER
+  advanced_data_type: null
+  groupby: true
+  filterable: true
+  expression: null
+  description: Engagement score.
+  python_date_format: null
+  datetime_format: null
+  extra: null
+  uuid: 66c56f90-9c63-44a6-930c-b2f02ca5750d
+- column_name: calculated_at
+  verbose_name: null
+  is_dttm: true
+  is_active: true
+  type: DATETIME
+  advanced_data_type: null
+  groupby: true
+  filterable: true
+  expression: '"calculated_at" + make_interval(days => ((CURRENT_DATE - DATE ''2026-12-31'')
+    / 7 * 7))'
+  description: Date the health score was calculated.
+  python_date_format: null
+  datetime_format: null
+  extra: null
+  uuid: 04cbfd09-de36-44a9-8e27-e50ef941ae56
+- column_name: employee_count_range
+  verbose_name: null
+  is_dttm: false
+  is_active: true
+  type: STRING
+  advanced_data_type: null
+  groupby: true
+  filterable: true
+  expression: null
+  description: Customer company size band by number of employees.
+  python_date_format: null
+  datetime_format: null
+  extra: null
+  uuid: 906d87b8-1ee9-4577-b0af-ac33e6076c8c
+- column_name: overall_score
+  verbose_name: null
+  is_dttm: false
+  is_active: true
+  type: LONGINTEGER
+  advanced_data_type: null
+  groupby: true
+  filterable: true
+  expression: null
+  description: Overall score.
+  python_date_format: null
+  datetime_format: null
+  extra: null
+  uuid: 15ae0398-3e64-4011-899d-51c54d128c25
+- column_name: region
+  verbose_name: null
+  is_dttm: false
+  is_active: true
+  type: STRING
+  advanced_data_type: null
+  groupby: true
+  filterable: true
+  expression: null
+  description: Geographic region (APAC, EMEA, LATAM; empty for North America).
+  python_date_format: null
+  datetime_format: null
+  extra: null
+  uuid: dbdf41fa-8d93-4fdc-a66b-5e037f2c0b2f
+- column_name: customer_name
+  verbose_name: null
+  is_dttm: false
+  is_active: true
+  type: STRING
+  advanced_data_type: null
+  groupby: true
+  filterable: true
+  expression: null
+  description: Customer company name.
+  python_date_format: null
+  datetime_format: null
+  extra: null
+  uuid: 9385c495-3052-45ce-bae8-1f73d188b58e
+- column_name: mrr
+  verbose_name: null
+  is_dttm: false
+  is_active: true
+  type: DECIMAL
+  advanced_data_type: null
+  groupby: true
+  filterable: true
+  expression: null
+  description: Monthly recurring revenue in US dollars.
+  python_date_format: null
+  datetime_format: null
+  extra: null
+  uuid: 5786d3c6-539d-415d-8cac-f6369c8650e2
+- column_name: score_id
+  verbose_name: null
+  is_dttm: false
+  is_active: true
+  type: LONGINTEGER
+  advanced_data_type: null
+  groupby: true
+  filterable: true
+  expression: null
+  description: Health score record ID.
+  python_date_format: null
+  datetime_format: null
+  extra: null
+  uuid: 8b7a5b17-6db3-4218-ac53-a3471114931b
+- column_name: health_tier
+  verbose_name: null
+  is_dttm: false
+  is_active: true
+  type: STRING
+  advanced_data_type: null
+  groupby: true
+  filterable: true
+  expression: null
+  description: 'Health tier: healthy, neutral or at_risk.'
+  python_date_format: null
+  datetime_format: null
+  extra: null
+  uuid: 3197e118-5866-42e2-9149-3382e46977ec
+- column_name: usage_score
+  verbose_name: null
+  is_dttm: false
+  is_active: true
+  type: LONGINTEGER
+  advanced_data_type: null
+  groupby: true
+  filterable: true
+  expression: null
+  description: Product usage component of health (0-100).
+  python_date_format: null
+  datetime_format: null
+  extra: null
+  uuid: 6647c425-5c23-497b-b1ba-b4db22316e5f
+- column_name: customer_id
+  verbose_name: null
+  is_dttm: false
+  is_active: true
+  type: LONGINTEGER
+  advanced_data_type: null
+  groupby: true
+  filterable: true
+  expression: null
+  description: Workaroo customer account ID (joins to workaroo_customers).
+  python_date_format: null
+  datetime_format: null
+  extra: null
+  uuid: 7ddb16c9-d147-45ff-8329-f23e8788554b
+version: 1.0.0
+database_uuid: a2dc77af-e654-49bb-b321-40f6b559a1ee

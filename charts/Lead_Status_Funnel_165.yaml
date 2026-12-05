@@ -1,0 +1,121 @@
+slice_name: Lead Status Funnel
+description: null
+certified_by: null
+certification_details: null
+viz_type: funnel
+params:
+  datasource: 84__table
+  viz_type: funnel
+  slice_id: 165
+  matrixify_enable_horizontal_layout: false
+  matrixify_show_column_headers: true
+  matrixify_mode_columns: metrics
+  matrixify_dimension_selection_mode_columns: members
+  matrixify_dimension_columns:
+    dimension: ''
+    values: []
+  matrixify_topn_value_columns: 10
+  matrixify_topn_order_columns: desc
+  matrixify_enable_vertical_layout: false
+  matrixify_show_row_labels: true
+  matrixify_mode_rows: dimensions
+  matrixify_dimension_selection_mode_rows: members
+  matrixify_dimension_rows:
+    dimension: ''
+    values: []
+  matrixify_topn_value_rows: 10
+  matrixify_topn_order_rows: desc
+  matrixify_row_height: 300
+  matrixify_fit_columns_dynamically: true
+  matrixify_charts_per_row: 4
+  matrixify_cell_title_template: ''
+  groupby:
+  - stage
+  metric:
+    expressionType: SIMPLE
+    column:
+      advanced_data_type: null
+      changed_on: '2026-03-06T00:41:31.854335'
+      column_name: leads
+      created_on: '2026-03-06T00:41:31.854332'
+      description: null
+      expression: null
+      extra: null
+      filterable: true
+      groupby: true
+      id: 1437
+      is_active: true
+      is_dttm: false
+      python_date_format: null
+      type: LONGINTEGER
+      type_generic: 0
+      uuid: 0b68dc5b-35e8-4138-9bdf-46f1e0904c54
+      verbose_name: null
+    aggregate: SUM
+    sqlExpression: null
+    datasourceWarning: false
+    hasCustomLabel: false
+    label: SUM(leads)
+    optionName: metric_rdtdib0lll9_om7qzvw9no
+  adhoc_filters: []
+  row_limit: 10
+  sort_by_metric: true
+  percent_calculation_type: first_step
+  color_scheme: supersetColors
+  show_legend: true
+  legendOrientation: top
+  label_type: 0
+  tooltip_label_type: 5
+  number_format: SMART_NUMBER
+  show_labels: true
+  show_tooltip_labels: true
+  extra_form_data: {}
+  dashboards:
+  - 15
+query_context: '{"datasource": {"id": 84, "type": "table"}, "force": false, "queries":
+  [{"filters": [], "extras": {"having": "", "where": ""}, "applied_time_extras": {},
+  "columns": ["stage"], "metrics": [{"expressionType": "SIMPLE", "column": {"advanced_data_type":
+  null, "changed_on": "2026-03-06T00:41:31.854335", "column_name": "leads", "created_on":
+  "2026-03-06T00:41:31.854332", "description": null, "expression": null, "extra":
+  null, "filterable": true, "groupby": true, "id": 1437, "is_active": true, "is_dttm":
+  false, "python_date_format": null, "type": "LONGINTEGER", "type_generic": 0, "uuid":
+  "0b68dc5b-35e8-4138-9bdf-46f1e0904c54", "verbose_name": null}, "aggregate": "SUM",
+  "sqlExpression": null, "datasourceWarning": false, "hasCustomLabel": false, "label":
+  "SUM(leads)", "optionName": "metric_rdtdib0lll9_om7qzvw9no"}], "orderby": [[{"expressionType":
+  "SIMPLE", "column": {"advanced_data_type": null, "changed_on": "2026-03-06T00:41:31.854335",
+  "column_name": "leads", "created_on": "2026-03-06T00:41:31.854332", "description":
+  null, "expression": null, "extra": null, "filterable": true, "groupby": true, "id":
+  1437, "is_active": true, "is_dttm": false, "python_date_format": null, "type": "LONGINTEGER",
+  "type_generic": 0, "uuid": "0b68dc5b-35e8-4138-9bdf-46f1e0904c54", "verbose_name":
+  null}, "aggregate": "SUM", "sqlExpression": null, "datasourceWarning": false, "hasCustomLabel":
+  false, "label": "SUM(leads)", "optionName": "metric_rdtdib0lll9_om7qzvw9no"}, false]],
+  "annotation_layers": [], "row_limit": 10, "series_limit": 0, "group_others_when_limit_reached":
+  false, "order_desc": true, "url_params": {}, "custom_params": {}, "custom_form_data":
+  {}}], "form_data": {"datasource": "84__table", "viz_type": "funnel", "slice_id":
+  165, "matrixify_enable_horizontal_layout": false, "matrixify_show_column_headers":
+  true, "matrixify_mode_columns": "metrics", "matrixify_dimension_selection_mode_columns":
+  "members", "matrixify_dimension_columns": {"dimension": "", "values": []}, "matrixify_topn_value_columns":
+  10, "matrixify_topn_order_columns": "desc", "matrixify_enable_vertical_layout":
+  false, "matrixify_show_row_labels": true, "matrixify_mode_rows": "dimensions", "matrixify_dimension_selection_mode_rows":
+  "members", "matrixify_dimension_rows": {"dimension": "", "values": []}, "matrixify_topn_value_rows":
+  10, "matrixify_topn_order_rows": "desc", "matrixify_row_height": 300, "matrixify_fit_columns_dynamically":
+  true, "matrixify_charts_per_row": 4, "matrixify_cell_title_template": "", "groupby":
+  ["stage"], "metric": {"expressionType": "SIMPLE", "column": {"advanced_data_type":
+  null, "changed_on": "2026-03-06T00:41:31.854335", "column_name": "leads", "created_on":
+  "2026-03-06T00:41:31.854332", "description": null, "expression": null, "extra":
+  null, "filterable": true, "groupby": true, "id": 1437, "is_active": true, "is_dttm":
+  false, "python_date_format": null, "type": "LONGINTEGER", "type_generic": 0, "uuid":
+  "0b68dc5b-35e8-4138-9bdf-46f1e0904c54", "verbose_name": null}, "aggregate": "SUM",
+  "sqlExpression": null, "datasourceWarning": false, "hasCustomLabel": false, "label":
+  "SUM(leads)", "optionName": "metric_rdtdib0lll9_om7qzvw9no"}, "adhoc_filters": [],
+  "row_limit": 10, "sort_by_metric": true, "percent_calculation_type": "first_step",
+  "color_scheme": "supersetColors", "show_legend": true, "legendOrientation": "top",
+  "label_type": 0, "tooltip_label_type": 5, "number_format": "SMART_NUMBER", "show_labels":
+  true, "show_tooltip_labels": true, "extra_form_data": {}, "dashboards": [15], "force":
+  false, "result_format": "json", "result_type": "full"}, "result_format": "json",
+  "result_type": "full"}'
+cache_timeout: null
+uuid: 6dd299ba-9f6e-4f3b-9a75-722c38fdffd1
+version: 1.0.0
+dataset_uuid: 08886614-d23b-468f-853c-715d2b844d70
+tags: []

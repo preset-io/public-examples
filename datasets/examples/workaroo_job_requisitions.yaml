@@ -1,0 +1,280 @@
+table_name: workaroo_job_requisitions
+main_dttm_col: opened_date
+currency_code_column: null
+description: Workaroo's internal job openings (recruiting) with hiring-funnel counts
+  from applications to accepted offers. One row per requisition.
+default_endpoint: null
+offset: 0
+cache_timeout: null
+catalog: preset_qa
+schema: public
+sql: ''
+params: null
+template_params: null
+filter_select_enabled: true
+fetch_values_predicate: null
+extra: null
+normalize_columns: false
+always_filter_main_dttm: false
+folders: []
+uuid: 4a2a8079-1279-49bd-b29c-88211af153c4
+metrics:
+- metric_name: avg_time_to_fill_days
+  verbose_name: Avg Time To Fill (Days)
+  metric_type: null
+  expression: AVG(EXTRACT(EPOCH FROM (filled_date::timestamp - opened_date::timestamp))
+    / 86400)
+  description: null
+  d3format: null
+  currency: null
+  extra: {}
+  warning_text: null
+  uuid: 8a7e474b-f0a4-4a67-a3a7-c3d3607999a1
+- metric_name: offer_acceptance_rate
+  verbose_name: Offer Acceptance Rate
+  metric_type: null
+  expression: SUM(offers_accepted)::numeric / NULLIF(SUM(offers_made), 0)
+  description: null
+  d3format: null
+  currency: null
+  extra: {}
+  warning_text: null
+  uuid: 5a9cc7cb-f3e2-4b2b-b019-62fcd6651196
+- metric_name: avg_applications_per_req
+  verbose_name: Avg Applications per Req
+  metric_type: null
+  expression: AVG(applications_received)
+  description: null
+  d3format: null
+  currency: null
+  extra: {}
+  warning_text: null
+  uuid: aaab46dd-de0e-4dd8-9999-c3e50a90eccc
+- metric_name: count
+  verbose_name: Total Requisitions
+  metric_type: count
+  expression: COUNT(*)
+  description: Number of rows.
+  d3format: null
+  currency: null
+  extra:
+    warning_markdown: ''
+  warning_text: null
+  uuid: 9e34873b-3d0f-4752-a47d-76c1d7d39804
+columns:
+- column_name: opened_date
+  verbose_name: null
+  is_dttm: true
+  is_active: true
+  type: TIMESTAMP WITHOUT TIME ZONE
+  advanced_data_type: null
+  groupby: true
+  filterable: true
+  expression: '"opened_date" + make_interval(days => ((CURRENT_DATE - DATE ''2026-12-31'')
+    / 7 * 7))'
+  description: Date the job opening was posted.
+  python_date_format: null
+  datetime_format: null
+  extra:
+    warning_markdown: null
+  uuid: a88be8c0-0b34-4796-b1dc-322d19319bab
+- column_name: filled_date
+  verbose_name: null
+  is_dttm: true
+  is_active: true
+  type: TIMESTAMP WITHOUT TIME ZONE
+  advanced_data_type: null
+  groupby: true
+  filterable: true
+  expression: '"filled_date" + make_interval(days => ((CURRENT_DATE - DATE ''2026-12-31'')
+    / 7 * 7))'
+  description: Date the job was filled.
+  python_date_format: null
+  datetime_format: null
+  extra:
+    warning_markdown: null
+  uuid: f4c951ee-8a38-4182-9e3f-6c5276ab8b60
+- column_name: closed_date
+  verbose_name: null
+  is_dttm: true
+  is_active: true
+  type: TIMESTAMP WITHOUT TIME ZONE
+  advanced_data_type: null
+  groupby: true
+  filterable: true
+  expression: '"closed_date" + make_interval(days => ((CURRENT_DATE - DATE ''2026-12-31'')
+    / 7 * 7))'
+  description: Date the requisition was closed.
+  python_date_format: null
+  datetime_format: null
+  extra:
+    warning_markdown: null
+  uuid: b8c2247f-77f4-4f31-a47a-cef4785f6c77
+- column_name: hiring_manager_id
+  verbose_name: null
+  is_dttm: false
+  is_active: true
+  type: DOUBLE PRECISION
+  advanced_data_type: null
+  groupby: true
+  filterable: true
+  expression: ''
+  description: Employee ID of the hiring manager.
+  python_date_format: null
+  datetime_format: null
+  extra:
+    warning_markdown: null
+  uuid: 34e31887-4494-4c46-960f-5e4446185c00
+- column_name: offers_accepted
+  verbose_name: null
+  is_dttm: false
+  is_active: true
+  type: BIGINT
+  advanced_data_type: null
+  groupby: true
+  filterable: true
+  expression: ''
+  description: Offers accepted.
+  python_date_format: null
+  datetime_format: null
+  extra:
+    warning_markdown: null
+  uuid: 8458a1bb-11f8-49d0-b7c3-7ed0bb01018d
+- column_name: status
+  verbose_name: null
+  is_dttm: false
+  is_active: true
+  type: TEXT
+  advanced_data_type: null
+  groupby: true
+  filterable: true
+  expression: ''
+  description: Requisition status (open, filled, cancelled).
+  python_date_format: null
+  datetime_format: null
+  extra:
+    warning_markdown: null
+  uuid: 9838b777-bc6d-4d09-9002-650baf836f88
+- column_name: title
+  verbose_name: null
+  is_dttm: false
+  is_active: true
+  type: TEXT
+  advanced_data_type: null
+  groupby: true
+  filterable: true
+  expression: ''
+  description: Job title being hired for.
+  python_date_format: null
+  datetime_format: null
+  extra:
+    warning_markdown: null
+  uuid: 505628cc-e6d1-4f02-bdc7-0f8a286bc2e1
+- column_name: offers_made
+  verbose_name: null
+  is_dttm: false
+  is_active: true
+  type: BIGINT
+  advanced_data_type: null
+  groupby: true
+  filterable: true
+  expression: ''
+  description: Offers extended.
+  python_date_format: null
+  datetime_format: null
+  extra:
+    warning_markdown: null
+  uuid: d4a0b799-3e38-4d9a-8dab-1f6501a7c194
+- column_name: screens_completed
+  verbose_name: null
+  is_dttm: false
+  is_active: true
+  type: BIGINT
+  advanced_data_type: null
+  groupby: true
+  filterable: true
+  expression: ''
+  description: Phone screens completed.
+  python_date_format: null
+  datetime_format: null
+  extra:
+    warning_markdown: null
+  uuid: 76cd777e-e616-45ee-a704-2230ff972d4d
+- column_name: department
+  verbose_name: null
+  is_dttm: false
+  is_active: true
+  type: TEXT
+  advanced_data_type: null
+  groupby: true
+  filterable: true
+  expression: ''
+  description: Department.
+  python_date_format: null
+  datetime_format: null
+  extra:
+    warning_markdown: null
+  uuid: e62a5abf-98b5-4c1f-bfb3-b0b628e96807
+- column_name: applications_received
+  verbose_name: null
+  is_dttm: false
+  is_active: true
+  type: BIGINT
+  advanced_data_type: null
+  groupby: true
+  filterable: true
+  expression: ''
+  description: Applications received.
+  python_date_format: null
+  datetime_format: null
+  extra:
+    warning_markdown: null
+  uuid: 189453cc-8502-4e6e-8f63-2475243cf13d
+- column_name: requisition_id
+  verbose_name: null
+  is_dttm: false
+  is_active: true
+  type: BIGINT
+  advanced_data_type: null
+  groupby: true
+  filterable: true
+  expression: ''
+  description: Job requisition ID.
+  python_date_format: null
+  datetime_format: null
+  extra:
+    warning_markdown: null
+  uuid: b063954c-5d98-469f-8275-1691327dbfd5
+- column_name: interviews_completed
+  verbose_name: null
+  is_dttm: false
+  is_active: true
+  type: BIGINT
+  advanced_data_type: null
+  groupby: true
+  filterable: true
+  expression: ''
+  description: Interviews completed.
+  python_date_format: null
+  datetime_format: null
+  extra:
+    warning_markdown: null
+  uuid: e1cfec47-20cb-4b6b-a2bf-d94347bb53e7
+- column_name: source
+  verbose_name: null
+  is_dttm: false
+  is_active: true
+  type: TEXT
+  advanced_data_type: null
+  groupby: true
+  filterable: true
+  expression: ''
+  description: Where the hire was sourced (referral, LinkedIn, agency, etc.).
+  python_date_format: null
+  datetime_format: null
+  extra:
+    warning_markdown: null
+  uuid: 2912c594-e2f4-4215-b79e-cea95741a524
+version: 1.0.0
+database_uuid: a2dc77af-e654-49bb-b321-40f6b559a1ee
+data: https://raw.githubusercontent.com/preset-io/public-examples/master/data/workaroo_job_requisitions.csv.gz

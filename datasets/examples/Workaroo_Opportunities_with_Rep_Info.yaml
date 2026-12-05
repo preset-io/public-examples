@@ -1,0 +1,294 @@
+table_name: Workaroo - Opportunities with Rep Info
+main_dttm_col: created_at
+currency_code_column: null
+description: Sales opportunities joined with the owning rep's name, team and region.
+  Built on workaroo_opportunities and workaroo_sales_reps.
+default_endpoint: null
+offset: 0
+cache_timeout: null
+catalog: preset_qa
+schema: public
+sql: "SELECT \n    o.opportunity_id,\n    o.lead_id,\n    o.customer_id,\n    o.rep_id,\n\
+  \    o.stage,\n    o.amount,\n    o.seats,\n    o.plan,\n    o.created_at,\n   \
+  \ o.expected_close_date,\n    o.actual_close_date,\n    o.closed_won,\n    o.loss_reason,\n\
+  \    o.competitor,\n    o.days_in_pipeline,\n    r.rep_name,\n    r.team AS rep_team,\n\
+  \    r.region AS rep_region\nFROM workaroo_opportunities o\nLEFT JOIN workaroo_sales_reps\
+  \ r ON o.rep_id = r.rep_id"
+params: null
+template_params: null
+filter_select_enabled: true
+fetch_values_predicate: null
+extra: null
+normalize_columns: false
+always_filter_main_dttm: false
+folders: null
+uuid: 2d3c4c3c-71b3-4735-b07d-9f1fac273db8
+metrics:
+- metric_name: count
+  verbose_name: COUNT(*)
+  metric_type: count
+  expression: COUNT(*)
+  description: Number of rows.
+  d3format: null
+  currency: null
+  extra: null
+  warning_text: null
+  uuid: 7eb33532-2ea2-4178-b406-5d1eb1d1045d
+columns:
+- column_name: actual_close_date
+  verbose_name: null
+  is_dttm: true
+  is_active: true
+  type: DATETIME
+  advanced_data_type: null
+  groupby: true
+  filterable: true
+  expression: '"actual_close_date" + make_interval(days => ((CURRENT_DATE - DATE ''2026-12-31'')
+    / 7 * 7))'
+  description: Date the deal actually closed (empty if open).
+  python_date_format: null
+  datetime_format: null
+  extra: null
+  uuid: 50788b74-bebf-4001-a946-51000f3a46ba
+- column_name: rep_region
+  verbose_name: null
+  is_dttm: false
+  is_active: true
+  type: STRING
+  advanced_data_type: null
+  groupby: true
+  filterable: true
+  expression: ''
+  description: Sales rep's region.
+  python_date_format: null
+  datetime_format: null
+  extra: null
+  uuid: adc830b1-abdc-4175-8800-7fc110945d84
+- column_name: rep_id
+  verbose_name: null
+  is_dttm: false
+  is_active: true
+  type: LONGINTEGER
+  advanced_data_type: null
+  groupby: true
+  filterable: true
+  expression: ''
+  description: Sales rep ID (joins to workaroo_sales_reps).
+  python_date_format: null
+  datetime_format: null
+  extra: null
+  uuid: 3d5305b0-0a91-4b4c-819d-a987cb019ef6
+- column_name: plan
+  verbose_name: null
+  is_dttm: false
+  is_active: true
+  type: STRING
+  advanced_data_type: null
+  groupby: true
+  filterable: true
+  expression: ''
+  description: Plan (pro or enterprise for deals; also churned for subscriptions).
+  python_date_format: null
+  datetime_format: null
+  extra: null
+  uuid: 82ebb1ef-b32a-46cc-ba00-8407ec4a5bb3
+- column_name: lead_id
+  verbose_name: null
+  is_dttm: false
+  is_active: true
+  type: FLOAT
+  advanced_data_type: null
+  groupby: true
+  filterable: true
+  expression: ''
+  description: Lead ID (joins to workaroo_leads).
+  python_date_format: null
+  datetime_format: null
+  extra: null
+  uuid: d649b377-86e5-40b2-ae57-01e12861418e
+- column_name: seats
+  verbose_name: null
+  is_dttm: false
+  is_active: true
+  type: LONGINTEGER
+  advanced_data_type: null
+  groupby: true
+  filterable: true
+  expression: ''
+  description: Number of seats in the deal.
+  python_date_format: null
+  datetime_format: null
+  extra: null
+  uuid: 27b157fe-546d-4711-a9ae-00896b2613c4
+- column_name: created_at
+  verbose_name: null
+  is_dttm: true
+  is_active: true
+  type: DATETIME
+  advanced_data_type: null
+  groupby: true
+  filterable: true
+  expression: '"created_at" + make_interval(days => ((CURRENT_DATE - DATE ''2026-12-31'')
+    / 7 * 7))'
+  description: When the record was created.
+  python_date_format: null
+  datetime_format: null
+  extra: null
+  uuid: 535d43fc-38d0-4642-8021-69c18b1769c9
+- column_name: expected_close_date
+  verbose_name: null
+  is_dttm: true
+  is_active: true
+  type: DATETIME
+  advanced_data_type: null
+  groupby: true
+  filterable: true
+  expression: '"expected_close_date" + make_interval(days => ((CURRENT_DATE - DATE
+    ''2026-12-31'') / 7 * 7))'
+  description: Expected close date.
+  python_date_format: null
+  datetime_format: null
+  extra: null
+  uuid: 903288ed-2dd0-4ed7-a467-a8ba2198efe1
+- column_name: loss_reason
+  verbose_name: null
+  is_dttm: false
+  is_active: true
+  type: STRING
+  advanced_data_type: null
+  groupby: true
+  filterable: true
+  expression: ''
+  description: Why the deal was lost.
+  python_date_format: null
+  datetime_format: null
+  extra: null
+  uuid: f42766a9-460e-4ac4-9919-74d7e01728e9
+- column_name: rep_team
+  verbose_name: null
+  is_dttm: false
+  is_active: true
+  type: STRING
+  advanced_data_type: null
+  groupby: true
+  filterable: true
+  expression: ''
+  description: Sales rep's team.
+  python_date_format: null
+  datetime_format: null
+  extra: null
+  uuid: 62c13349-9b48-4adb-b1e0-7818726ead6a
+- column_name: closed_won
+  verbose_name: null
+  is_dttm: false
+  is_active: true
+  type: BOOLEAN
+  advanced_data_type: null
+  groupby: true
+  filterable: true
+  expression: ''
+  description: True if won, false if lost, empty if still open.
+  python_date_format: null
+  datetime_format: null
+  extra: null
+  uuid: 2e758549-2205-49f7-b4b8-6a864e1df12f
+- column_name: customer_id
+  verbose_name: null
+  is_dttm: false
+  is_active: true
+  type: FLOAT
+  advanced_data_type: null
+  groupby: true
+  filterable: true
+  expression: ''
+  description: Workaroo customer account ID (joins to workaroo_customers).
+  python_date_format: null
+  datetime_format: null
+  extra: null
+  uuid: 5d930e26-2255-4375-b1a1-339b3fa789d3
+- column_name: days_in_pipeline
+  verbose_name: null
+  is_dttm: false
+  is_active: true
+  type: LONGINTEGER
+  advanced_data_type: null
+  groupby: true
+  filterable: true
+  expression: ''
+  description: Days from opportunity creation to close (or to date if open).
+  python_date_format: null
+  datetime_format: null
+  extra: null
+  uuid: 3ba18d7d-9764-4f34-9569-c5ba63ea1907
+- column_name: competitor
+  verbose_name: null
+  is_dttm: false
+  is_active: true
+  type: STRING
+  advanced_data_type: null
+  groupby: true
+  filterable: true
+  expression: ''
+  description: Competitor involved in the deal, if any.
+  python_date_format: null
+  datetime_format: null
+  extra: null
+  uuid: ee823af2-2257-43e5-bc04-fb8a1b664f54
+- column_name: opportunity_id
+  verbose_name: null
+  is_dttm: false
+  is_active: true
+  type: LONGINTEGER
+  advanced_data_type: null
+  groupby: true
+  filterable: true
+  expression: ''
+  description: Opportunity ID (joins to workaroo_opportunities).
+  python_date_format: null
+  datetime_format: null
+  extra: null
+  uuid: e9d7e5b7-4ea9-448e-a812-2261397ed1b7
+- column_name: rep_name
+  verbose_name: null
+  is_dttm: false
+  is_active: true
+  type: STRING
+  advanced_data_type: null
+  groupby: true
+  filterable: true
+  expression: ''
+  description: Sales rep's name.
+  python_date_format: null
+  datetime_format: null
+  extra: null
+  uuid: 2d9b49aa-c33b-4191-abc7-f1fd57be586e
+- column_name: amount
+  verbose_name: null
+  is_dttm: false
+  is_active: true
+  type: LONGINTEGER
+  advanced_data_type: null
+  groupby: true
+  filterable: true
+  expression: ''
+  description: Amount in US dollars.
+  python_date_format: null
+  datetime_format: null
+  extra: null
+  uuid: ac9f6485-2eee-4bfb-aec7-875595118864
+- column_name: stage
+  verbose_name: null
+  is_dttm: false
+  is_active: true
+  type: STRING
+  advanced_data_type: null
+  groupby: true
+  filterable: true
+  expression: ''
+  description: Funnel or pipeline stage.
+  python_date_format: null
+  datetime_format: null
+  extra: null
+  uuid: a2c465e1-baaa-4b44-8ff5-2cf29386a958
+version: 1.0.0
+database_uuid: a2dc77af-e654-49bb-b321-40f6b559a1ee

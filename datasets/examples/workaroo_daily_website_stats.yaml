@@ -1,0 +1,218 @@
+table_name: workaroo_daily_website_stats
+main_dttm_col: date
+currency_code_column: null
+description: 'Daily marketing website traffic: visits by channel, unique visitors,
+  page views, bounce rate and website signups. One row per day.'
+default_endpoint: null
+offset: 0
+cache_timeout: null
+catalog: null
+schema: public
+sql: null
+params: null
+template_params: null
+filter_select_enabled: true
+fetch_values_predicate: null
+extra: null
+normalize_columns: false
+always_filter_main_dttm: false
+folders: null
+uuid: 3b575d9a-6be7-4ae5-a4e5-98b17f5d45d8
+metrics:
+- metric_name: count
+  verbose_name: COUNT(*)
+  metric_type: count
+  expression: COUNT(*)
+  description: Number of rows.
+  d3format: null
+  currency: null
+  extra: null
+  warning_text: null
+  uuid: a6131d6e-dbda-42ec-85f8-8b818b280ad1
+columns:
+- column_name: date
+  verbose_name: null
+  is_dttm: true
+  is_active: true
+  type: TIMESTAMP WITHOUT TIME ZONE
+  advanced_data_type: null
+  groupby: true
+  filterable: true
+  expression: '"date" + make_interval(days => ((CURRENT_DATE - DATE ''2026-12-31'')
+    / 7 * 7))'
+  description: Activity date.
+  python_date_format: null
+  datetime_format: null
+  extra: null
+  uuid: b136153f-c427-4346-9955-e395f279d66e
+- column_name: bounce_rate
+  verbose_name: null
+  is_dttm: false
+  is_active: true
+  type: DOUBLE PRECISION
+  advanced_data_type: null
+  groupby: true
+  filterable: true
+  expression: ''
+  description: Share of visits that left after one page (0-1).
+  python_date_format: null
+  datetime_format: null
+  extra: null
+  uuid: e9b90a77-f86f-4bf3-883e-3ace522313c4
+- column_name: visits_referral
+  verbose_name: null
+  is_dttm: false
+  is_active: true
+  type: BIGINT
+  advanced_data_type: null
+  groupby: true
+  filterable: true
+  expression: ''
+  description: Visits from referral links.
+  python_date_format: null
+  datetime_format: null
+  extra: null
+  uuid: 90d8e159-a2c6-4252-96af-309d30b04eb8
+- column_name: page_views
+  verbose_name: null
+  is_dttm: false
+  is_active: true
+  type: BIGINT
+  advanced_data_type: null
+  groupby: true
+  filterable: true
+  expression: ''
+  description: Total page views.
+  python_date_format: null
+  datetime_format: null
+  extra: null
+  uuid: 0e236156-ae31-4a88-99c0-2e91bf0b741a
+- column_name: avg_session_duration_seconds
+  verbose_name: null
+  is_dttm: false
+  is_active: true
+  type: BIGINT
+  advanced_data_type: null
+  groupby: true
+  filterable: true
+  expression: ''
+  description: Average session length in seconds.
+  python_date_format: null
+  datetime_format: null
+  extra: null
+  uuid: 66f14c0c-08d4-4d28-baea-5fd4907d9f2d
+- column_name: unique_visitors
+  verbose_name: null
+  is_dttm: false
+  is_active: true
+  type: BIGINT
+  advanced_data_type: null
+  groupby: true
+  filterable: true
+  expression: ''
+  description: Unique website visitors.
+  python_date_format: null
+  datetime_format: null
+  extra: null
+  uuid: c9f40b6a-4363-44be-9955-30f7026c1588
+- column_name: visits_direct
+  verbose_name: null
+  is_dttm: false
+  is_active: true
+  type: BIGINT
+  advanced_data_type: null
+  groupby: true
+  filterable: true
+  expression: ''
+  description: Direct visits.
+  python_date_format: null
+  datetime_format: null
+  extra: null
+  uuid: 0fe70978-a086-4aba-8215-6bcb8784eda8
+- column_name: signups
+  verbose_name: null
+  is_dttm: false
+  is_active: true
+  type: BIGINT
+  advanced_data_type: null
+  groupby: true
+  filterable: true
+  expression: ''
+  description: Product signups from the website that day.
+  python_date_format: null
+  datetime_format: null
+  extra: null
+  uuid: cd5f6cd9-3f5b-4c05-aec4-f4868190b6a4
+- column_name: visits_organic
+  verbose_name: null
+  is_dttm: false
+  is_active: true
+  type: BIGINT
+  advanced_data_type: null
+  groupby: true
+  filterable: true
+  expression: ''
+  description: Visits from organic search.
+  python_date_format: null
+  datetime_format: null
+  extra: null
+  uuid: 9ebf26bc-df01-4716-99f4-eec165a41866
+- column_name: visits_paid_search
+  verbose_name: null
+  is_dttm: false
+  is_active: true
+  type: BIGINT
+  advanced_data_type: null
+  groupby: true
+  filterable: true
+  expression: ''
+  description: Visits from paid search ads.
+  python_date_format: null
+  datetime_format: null
+  extra: null
+  uuid: 91ae2f4e-120b-4cdf-ae3d-a75521fbd5c4
+- column_name: visits_email
+  verbose_name: null
+  is_dttm: false
+  is_active: true
+  type: BIGINT
+  advanced_data_type: null
+  groupby: true
+  filterable: true
+  expression: ''
+  description: Visits from email.
+  python_date_format: null
+  datetime_format: null
+  extra: null
+  uuid: 672381d6-c534-4587-b2f8-5eabe97f2b50
+- column_name: visits_paid_social
+  verbose_name: null
+  is_dttm: false
+  is_active: true
+  type: BIGINT
+  advanced_data_type: null
+  groupby: true
+  filterable: true
+  expression: ''
+  description: Visits from paid social ads.
+  python_date_format: null
+  datetime_format: null
+  extra: null
+  uuid: eec0b876-e95e-469d-ad62-4f51d8ca66d8
+- column_name: total_visits
+  verbose_name: null
+  is_dttm: false
+  is_active: true
+  type: BIGINT
+  advanced_data_type: null
+  groupby: true
+  filterable: true
+  expression: ''
+  description: Total website visits.
+  python_date_format: null
+  datetime_format: null
+  extra: null
+  uuid: c898d497-38f2-4f75-8799-54b22a3a6a72
+version: 1.0.0
+database_uuid: a2dc77af-e654-49bb-b321-40f6b559a1ee
+data: https://raw.githubusercontent.com/preset-io/public-examples/master/data/workaroo_daily_website_stats.csv.gz

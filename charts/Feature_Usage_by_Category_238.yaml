@@ -1,0 +1,72 @@
+slice_name: Feature Usage by Category
+description: null
+certified_by: null
+certification_details: null
+viz_type: ag-grid-table
+params:
+  viz_type: ag-grid-table
+  all_columns:
+  - feature_category
+  metrics:
+  - aggregate: SUM
+    column:
+      column_name: total_usage
+    expressionType: SIMPLE
+    label: Total Usage
+    optionName: metric_total_usage
+    sqlExpression: null
+    hasCustomLabel: true
+    datasourceWarning: false
+  - aggregate: SUM
+    column:
+      column_name: unique_users
+    expressionType: SIMPLE
+    label: Users
+    optionName: metric_unique_users
+    sqlExpression: null
+    hasCustomLabel: true
+    datasourceWarning: false
+  - aggregate: SUM
+    column:
+      column_name: unique_customers
+    expressionType: SIMPLE
+    label: Accounts
+    optionName: metric_unique_customers
+    sqlExpression: null
+    hasCustomLabel: true
+    datasourceWarning: false
+  groupby:
+  - feature_category
+  query_mode: aggregate
+query_context: '{"datasource": {"id": 67, "type": "table"}, "force": false, "queries":
+  [{"filters": [], "extras": {"having": "", "where": ""}, "applied_time_extras": {},
+  "columns": ["feature_category"], "metrics": [{"aggregate": "SUM", "column": {"column_name":
+  "total_usage"}, "datasourceWarning": false, "expressionType": "SIMPLE", "hasCustomLabel":
+  true, "label": "Total Usage", "optionName": "metric_total_usage", "sqlExpression":
+  null}, {"aggregate": "SUM", "column": {"column_name": "unique_users"}, "datasourceWarning":
+  false, "expressionType": "SIMPLE", "hasCustomLabel": true, "label": "Users", "optionName":
+  "metric_unique_users", "sqlExpression": null}, {"aggregate": "SUM", "column": {"column_name":
+  "unique_customers"}, "datasourceWarning": false, "expressionType": "SIMPLE", "hasCustomLabel":
+  true, "label": "Accounts", "optionName": "metric_unique_customers", "sqlExpression":
+  null}], "orderby": [[{"aggregate": "SUM", "column": {"column_name": "total_usage"},
+  "datasourceWarning": false, "expressionType": "SIMPLE", "hasCustomLabel": true,
+  "label": "Total Usage", "optionName": "metric_total_usage", "sqlExpression": null},
+  false]], "annotation_layers": [], "series_limit": 0, "group_others_when_limit_reached":
+  false, "order_desc": true, "url_params": {}, "custom_params": {}, "custom_form_data":
+  {}, "post_processing": [], "time_offsets": []}], "form_data": {"all_columns": ["feature_category"],
+  "datasource": "67__table", "groupby": ["feature_category"], "metrics": [{"aggregate":
+  "SUM", "column": {"column_name": "total_usage"}, "datasourceWarning": false, "expressionType":
+  "SIMPLE", "hasCustomLabel": true, "label": "Total Usage", "optionName": "metric_total_usage",
+  "sqlExpression": null}, {"aggregate": "SUM", "column": {"column_name": "unique_users"},
+  "datasourceWarning": false, "expressionType": "SIMPLE", "hasCustomLabel": true,
+  "label": "Users", "optionName": "metric_unique_users", "sqlExpression": null}, {"aggregate":
+  "SUM", "column": {"column_name": "unique_customers"}, "datasourceWarning": false,
+  "expressionType": "SIMPLE", "hasCustomLabel": true, "label": "Accounts", "optionName":
+  "metric_unique_customers", "sqlExpression": null}], "query_mode": "aggregate", "slice_id":
+  238, "viz_type": "ag-grid-table", "force": false, "result_format": "json", "result_type":
+  "full"}, "result_format": "json", "result_type": "full"}'
+cache_timeout: null
+uuid: c01a352a-b5f5-42a1-bf3e-c19afcb27fe7
+version: 1.0.0
+dataset_uuid: c3ac782b-bbd2-4a64-af53-bcb25968431d
+tags: []

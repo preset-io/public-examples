@@ -1,0 +1,252 @@
+table_name: workaroo_customers
+main_dttm_col: created_at
+currency_code_column: null
+description: One row per Workaroo customer account (company). Workaroo is a fictional
+  project-management SaaS used for Preset example dashboards. Includes firmographics,
+  location, current plan and churn details.
+default_endpoint: null
+offset: 0
+cache_timeout: null
+catalog: preset_qa
+schema: public
+sql: ''
+params: null
+template_params: null
+filter_select_enabled: true
+fetch_values_predicate: null
+extra: null
+normalize_columns: false
+always_filter_main_dttm: false
+folders: null
+uuid: 2739226a-114e-45da-a0b2-28501f0bc42f
+metrics:
+- metric_name: count
+  verbose_name: COUNT(*)
+  metric_type: count
+  expression: COUNT(*)
+  description: Number of rows.
+  d3format: null
+  currency: null
+  extra:
+    warning_markdown: ''
+  warning_text: null
+  uuid: d8f3f640-e5aa-4084-a312-b09a037da37c
+columns:
+- column_name: company_size
+  verbose_name: null
+  is_dttm: false
+  is_active: true
+  type: null
+  advanced_data_type: null
+  groupby: true
+  filterable: true
+  expression: "CASE employee_count_range\n  WHEN '1-10' THEN 'Startup (1-10)'\n  WHEN\
+    \ '11-50' THEN 'Small Business (11-50)'\n  WHEN '51-200' THEN 'Mid-Market (51-200)'\n\
+    \  WHEN '201-1000' THEN 'Large (201-1000)'\n  WHEN '1000+' THEN 'Enterprise (1000+)'\n\
+    END"
+  description: Customer company size band (derived from employee_count_range).
+  python_date_format: null
+  datetime_format: null
+  extra: {}
+  uuid: 016847d3-3fe0-4909-8e33-d757f157cc20
+- column_name: created_at
+  verbose_name: null
+  is_dttm: true
+  is_active: true
+  type: TIMESTAMP WITHOUT TIME ZONE
+  advanced_data_type: null
+  groupby: true
+  filterable: true
+  expression: '"created_at" + make_interval(days => ((CURRENT_DATE - DATE ''2026-12-31'')
+    / 7 * 7))'
+  description: When the customer account was created.
+  python_date_format: null
+  datetime_format: null
+  extra: {}
+  uuid: e18f9da9-58bf-4742-ba3f-c91aa0d90189
+- column_name: churned_at
+  verbose_name: null
+  is_dttm: true
+  is_active: true
+  type: TIMESTAMP WITHOUT TIME ZONE
+  advanced_data_type: null
+  groupby: true
+  filterable: true
+  expression: '"churned_at" + make_interval(days => ((CURRENT_DATE - DATE ''2026-12-31'')
+    / 7 * 7))'
+  description: When the customer churned (empty if still a customer).
+  python_date_format: null
+  datetime_format: null
+  extra: {}
+  uuid: 9ce62371-56f9-4c30-b291-8c34d67f0c35
+- column_name: longitude
+  verbose_name: null
+  is_dttm: false
+  is_active: true
+  type: DOUBLE PRECISION
+  advanced_data_type: null
+  groupby: true
+  filterable: true
+  expression: ''
+  description: Longitude of the customer's city.
+  python_date_format: null
+  datetime_format: null
+  extra: {}
+  uuid: 8e442988-0610-4ee7-9a08-9e1d3b9ef3ae
+- column_name: latitude
+  verbose_name: null
+  is_dttm: false
+  is_active: true
+  type: DOUBLE PRECISION
+  advanced_data_type: null
+  groupby: true
+  filterable: true
+  expression: ''
+  description: Latitude of the customer's city.
+  python_date_format: null
+  datetime_format: null
+  extra: {}
+  uuid: 9cc38a8f-ccee-4f04-84f9-9e4dc7a2a932
+- column_name: industry_category
+  verbose_name: null
+  is_dttm: false
+  is_active: true
+  type: TEXT
+  advanced_data_type: null
+  groupby: true
+  filterable: true
+  expression: ''
+  description: Broader industry grouping.
+  python_date_format: null
+  datetime_format: null
+  extra: {}
+  uuid: be9be9fb-ace8-440b-ab99-1b9d295061c0
+- column_name: current_plan
+  verbose_name: null
+  is_dttm: false
+  is_active: true
+  type: TEXT
+  advanced_data_type: null
+  groupby: true
+  filterable: true
+  expression: ''
+  description: Customer's current plan (free, pro, enterprise, or churned).
+  python_date_format: null
+  datetime_format: null
+  extra: {}
+  uuid: 66c9902e-e455-4963-b0f8-610c6688782a
+- column_name: industry_name
+  verbose_name: null
+  is_dttm: false
+  is_active: true
+  type: TEXT
+  advanced_data_type: null
+  groupby: true
+  filterable: true
+  expression: ''
+  description: Customer's industry.
+  python_date_format: null
+  datetime_format: null
+  extra: {}
+  uuid: c046b06a-def1-45bf-a31b-e9c1e379a157
+- column_name: customer_id
+  verbose_name: null
+  is_dttm: false
+  is_active: true
+  type: BIGINT
+  advanced_data_type: null
+  groupby: true
+  filterable: true
+  expression: ''
+  description: Workaroo customer account ID (joins to workaroo_customers).
+  python_date_format: null
+  datetime_format: null
+  extra: {}
+  uuid: 354a192f-a9f0-4c1f-bc44-b8370657bb9e
+- column_name: country_code
+  verbose_name: null
+  is_dttm: false
+  is_active: true
+  type: TEXT
+  advanced_data_type: null
+  groupby: true
+  filterable: true
+  expression: ''
+  description: Customer's two-letter country code.
+  python_date_format: null
+  datetime_format: null
+  extra: {}
+  uuid: 754731fa-f74d-420d-95d1-8bf67819784f
+- column_name: country_name
+  verbose_name: null
+  is_dttm: false
+  is_active: true
+  type: TEXT
+  advanced_data_type: null
+  groupby: true
+  filterable: true
+  expression: ''
+  description: Customer's country.
+  python_date_format: null
+  datetime_format: null
+  extra: {}
+  uuid: f618b58e-e5f2-4021-b624-fbebcc597cbe
+- column_name: churn_reason
+  verbose_name: null
+  is_dttm: false
+  is_active: true
+  type: TEXT
+  advanced_data_type: null
+  groupby: true
+  filterable: true
+  expression: ''
+  description: Reason the customer churned.
+  python_date_format: null
+  datetime_format: null
+  extra: {}
+  uuid: 55d318b0-bedb-427b-9d1b-a89fd9b4882a
+- column_name: region
+  verbose_name: null
+  is_dttm: false
+  is_active: true
+  type: TEXT
+  advanced_data_type: null
+  groupby: true
+  filterable: true
+  expression: ''
+  description: Geographic region (APAC, EMEA, LATAM; empty for North America).
+  python_date_format: null
+  datetime_format: null
+  extra: {}
+  uuid: 5c9b9276-f81d-4ef6-a1b8-e15b6ce68177
+- column_name: employee_count_range
+  verbose_name: null
+  is_dttm: false
+  is_active: true
+  type: TEXT
+  advanced_data_type: null
+  groupby: true
+  filterable: true
+  expression: ''
+  description: Customer company size band by number of employees.
+  python_date_format: null
+  datetime_format: null
+  extra: {}
+  uuid: 4c3dfc8d-17c8-4ab6-b368-1a85c2c3fa93
+- column_name: customer_name
+  verbose_name: null
+  is_dttm: false
+  is_active: true
+  type: TEXT
+  advanced_data_type: null
+  groupby: true
+  filterable: true
+  expression: ''
+  description: Customer company name.
+  python_date_format: null
+  datetime_format: null
+  extra: {}
+  uuid: aa39145a-ccc8-49b9-9faf-5fefb48a2ba1
+version: 1.0.0
+database_uuid: a2dc77af-e654-49bb-b321-40f6b559a1ee
+data: https://raw.githubusercontent.com/preset-io/public-examples/master/data/workaroo_customers.csv.gz

@@ -1,0 +1,136 @@
+slice_name: Customer Locations
+description: null
+certified_by: null
+certification_details: null
+viz_type: deck_scatter
+params:
+  datasource: 53__table
+  viz_type: deck_scatter
+  slice_id: 135
+  matrixify_enable_horizontal_layout: false
+  matrixify_show_column_headers: true
+  matrixify_mode_columns: metrics
+  matrixify_dimension_selection_mode_columns: members
+  matrixify_dimension_columns:
+    dimension: ''
+    values: []
+  matrixify_topn_value_columns: 10
+  matrixify_topn_order_columns: desc
+  matrixify_enable_vertical_layout: false
+  matrixify_show_row_labels: true
+  matrixify_mode_rows: dimensions
+  matrixify_dimension_selection_mode_rows: members
+  matrixify_dimension_rows:
+    dimension: ''
+    values: []
+  matrixify_topn_value_rows: 10
+  matrixify_topn_order_rows: desc
+  matrixify_row_height: 300
+  matrixify_fit_columns_dynamically: true
+  matrixify_charts_per_row: 4
+  matrixify_cell_title_template: ''
+  spatial:
+    type: latlong
+    latCol: latitude
+    lonCol: longitude
+  row_limit: 10000
+  filter_nulls: true
+  adhoc_filters:
+  - clause: WHERE
+    comparator: No filter
+    datasourceWarning: false
+    expressionType: SIMPLE
+    filterOptionName: filter_cufity50zuh_r3164i87xt
+    isExtra: false
+    isNew: false
+    operator: TEMPORAL_RANGE
+    sqlExpression: null
+    subject: created_at
+  - clause: WHERE
+    comparator:
+    - churned
+    datasourceWarning: false
+    expressionType: SIMPLE
+    filterOptionName: filter_9i7cbkay8sp_nyz76wowt2
+    isExtra: false
+    isNew: false
+    operator: NOT IN
+    operatorId: NOT_IN
+    sqlExpression: null
+    subject: current_plan
+  tooltip_contents: []
+  tooltip_template: ''
+  mapbox_style: mapbox://styles/mapbox/light-v9
+  autozoom: true
+  viewport:
+    bearing: 0
+    latitude: 31.222656842808707
+    longitude: 6.85236157047845
+    pitch: 0
+    zoom: 1
+  point_radius_fixed:
+    type: fix
+    value: 1000
+  point_unit: square_m
+  min_radius: 2
+  max_radius: 250
+  multiplier: 1
+  legend_position: tr
+  legend_format: SMART_NUMBER
+  color_scheme_type: fixed_color
+  color_picker:
+    a: 1
+    b: 135
+    g: 122
+    r: 0
+  js_columns: []
+  js_data_mutator: ''
+  js_tooltip: ''
+  js_onclick_href: ''
+  time_grain_sqla: null
+  granularity: null
+  extra_form_data: {}
+  dashboards:
+  - 11
+  map_renderer: mapbox
+  __deckgl_maplibre_migration_added_fields:
+  - map_renderer
+query_context: '{"datasource": {"id": 53, "type": "table"}, "force": false, "queries":
+  [{"filters": [{"col": "created_at", "op": "TEMPORAL_RANGE", "val": "No filter"},
+  {"col": "current_plan", "op": "NOT IN", "val": ["churned"]}, {"col": "longitude",
+  "op": "IS NOT NULL", "val": null}, {"col": "latitude", "op": "IS NOT NULL", "val":
+  null}], "extras": {"time_grain_sqla": null, "having": "", "where": ""}, "applied_time_extras":
+  {}, "columns": ["longitude", "latitude"], "metrics": [], "orderby": [], "annotation_layers":
+  [], "row_limit": 10000, "series_limit": 0, "group_others_when_limit_reached": false,
+  "order_desc": true, "url_params": {}, "custom_params": {}, "custom_form_data": {},
+  "is_timeseries": false}], "form_data": {"datasource": "53__table", "viz_type": "deck_scatter",
+  "slice_id": 135, "matrixify_enable_horizontal_layout": false, "matrixify_show_column_headers":
+  true, "matrixify_mode_columns": "metrics", "matrixify_dimension_selection_mode_columns":
+  "members", "matrixify_dimension_columns": {"dimension": "", "values": []}, "matrixify_topn_value_columns":
+  10, "matrixify_topn_order_columns": "desc", "matrixify_enable_vertical_layout":
+  false, "matrixify_show_row_labels": true, "matrixify_mode_rows": "dimensions", "matrixify_dimension_selection_mode_rows":
+  "members", "matrixify_dimension_rows": {"dimension": "", "values": []}, "matrixify_topn_value_rows":
+  10, "matrixify_topn_order_rows": "desc", "matrixify_row_height": 300, "matrixify_fit_columns_dynamically":
+  true, "matrixify_charts_per_row": 4, "matrixify_cell_title_template": "", "spatial":
+  {"type": "latlong", "latCol": "latitude", "lonCol": "longitude"}, "row_limit": 10000,
+  "filter_nulls": true, "adhoc_filters": [{"clause": "WHERE", "comparator": "No filter",
+  "datasourceWarning": false, "expressionType": "SIMPLE", "filterOptionName": "filter_cufity50zuh_r3164i87xt",
+  "isExtra": false, "isNew": false, "operator": "TEMPORAL_RANGE", "sqlExpression":
+  null, "subject": "created_at"}, {"clause": "WHERE", "comparator": ["churned"], "datasourceWarning":
+  false, "expressionType": "SIMPLE", "filterOptionName": "filter_9i7cbkay8sp_nyz76wowt2",
+  "isExtra": false, "isNew": false, "operator": "NOT IN", "operatorId": "NOT_IN",
+  "sqlExpression": null, "subject": "current_plan"}], "tooltip_contents": [], "tooltip_template":
+  "", "mapbox_style": "mapbox://styles/mapbox/light-v9", "autozoom": true, "viewport":
+  {"bearing": 0, "latitude": 31.222656842808707, "longitude": 6.85236157047845, "pitch":
+  0, "zoom": 1}, "point_radius_fixed": {"type": "fix", "value": 1000}, "point_unit":
+  "square_m", "min_radius": 2, "max_radius": 250, "multiplier": 1, "legend_position":
+  "tr", "legend_format": "SMART_NUMBER", "color_scheme_type": "fixed_color", "color_picker":
+  {"a": 1, "b": 135, "g": 122, "r": 0}, "js_columns": [], "js_data_mutator": "", "js_tooltip":
+  "", "js_onclick_href": "", "time_grain_sqla": null, "granularity": null, "extra_form_data":
+  {}, "dashboards": [11], "force": false, "result_format": "json", "result_type":
+  "full"}, "result_format": "json", "result_type": "full"}'
+cache_timeout: null
+uuid: 439fe17a-04be-4deb-84a3-9d5a6d135fa7
+version: 1.0.0
+dataset_uuid: 2739226a-114e-45da-a0b2-28501f0bc42f
+tags: []
