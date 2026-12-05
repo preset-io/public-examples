@@ -58,9 +58,9 @@ params:
   show_trend_line: true
   start_y_axis_at_zero: true
   color_picker:
-    r: 151
-    g: 196
-    b: 89
+    r: 64
+    g: 129
+    b: 132
     a: 1
   header_font_size: 0.4
   subheader_font_size: 0.15
@@ -105,7 +105,7 @@ query_context: '{"datasource": {"id": 66, "type": "table"}, "force": false, "que
   "isExtra": false, "isNew": false, "operator": "TEMPORAL_RANGE", "sqlExpression":
   null, "subject": "date"}], "compare_lag": 28, "compare_suffix": "MoM", "show_timestamp":
   false, "show_trend_line": true, "start_y_axis_at_zero": true, "color_picker": {"r":
-  151, "g": 196, "b": 89, "a": 1}, "header_font_size": 0.4, "subheader_font_size":
+  64, "g": 129, "b": 132, "a": 1}, "header_font_size": 0.4, "subheader_font_size":
   0.15, "subtitle": "Visitor \u2192 Signup", "subtitle_font_size": 0.15, "show_metric_name":
   false, "y_axis_format": ".2%", "time_format": "smart_date", "force_timestamp_formatting":
   false, "rolling_type": "None", "extra_form_data": {}, "dashboards": [15], "force":

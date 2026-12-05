@@ -1391,22 +1391,7 @@ metadata:
   chart_customization_config: []
   color_scheme_domain: []
   shared_label_colors: []
-  map_label_colors:
-    '2026-03-01': '#3200A7'
-    '2026-04-01': '#004CDA'
-    '2026-05-01': '#0074F1'
-    '2026-06-01': '#0096EF'
-    '2026-07-01': '#53BFFF'
-    '2026-08-01': '#41C8E6'
-    '2026-09-01': '#30DEDE'
-    '2026-10-01': '#04D9C7'
-    '2026-11-01': '#00EAA2'
-    '2026-12-01': '#A6FF93'
-    pro: '#3200A7'
-    free: '#004CDA'
-    enterprise: '#0074F1'
-    Customers: '#3200A7'
-    count: '#3200A7'
+  map_label_colors: {}
 theme_uuid: null
 version: 1.0.0
 tags:

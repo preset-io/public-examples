@@ -1296,27 +1296,7 @@ metadata:
   filter_bar_orientation: HORIZONTAL
   shared_label_colors: []
   color_scheme_domain: []
-  map_label_colors:
-    SUM(net_new_mrr): '#4169cc'
-    enterprise: '#4169cc'
-    pro: '#8b5cf6'
-    churned: '#06a3c4'
-    New: '#4169cc'
-    Expansion: '#8b5cf6'
-    Churned: '#06a3c4'
-    MAX(cumulative_mrr): '#4169cc'
-    other: '#4169cc'
-    merged_acquired: '#8b5cf6'
-    competitor: '#06a3c4'
-    no_longer_needed: '#f59e0b'
-    poor_fit: '#93c5fd'
-    budget: '#a99ae8'
-    SUM(mrr_change): '#4169cc'
-    SUM(mrr): '#4169cc'
-    SUM(amount): '#4169cc'
-    card: '#4169cc'
-    ach: '#8b5cf6'
-    wire: '#06a3c4'
+  map_label_colors: {}
 theme_uuid: null
 version: 1.0.0
 tags:

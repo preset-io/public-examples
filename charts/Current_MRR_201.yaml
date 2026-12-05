@@ -59,10 +59,10 @@ params:
   show_trend_line: true
   start_y_axis_at_zero: true
   color_picker:
+    r: 64
+    g: 129
+    b: 132
     a: 1
-    b: 196
-    g: 163
-    r: 6
   header_font_size: 0.4
   subheader_font_size: 0.15
   subtitle: Monthly Recurring Revenue
@@ -105,8 +105,8 @@ query_context: '{"datasource": {"id": 72, "type": "table"}, "force": false, "que
   "SIMPLE", "filterOptionName": "filter_lpwmf0lm59d_a3gddrgfx5a", "isExtra": false,
   "isNew": false, "operator": "TEMPORAL_RANGE", "sqlExpression": null, "subject":
   "month"}], "compare_lag": 1, "compare_suffix": "MoM", "show_timestamp": false, "show_trend_line":
-  true, "start_y_axis_at_zero": true, "color_picker": {"a": 1, "b": 196, "g": 163,
-  "r": 6}, "header_font_size": 0.4, "subheader_font_size": 0.15, "subtitle": "Monthly
+  true, "start_y_axis_at_zero": true, "color_picker": {"r": 64, "g": 129, "b": 132,
+  "a": 1}, "header_font_size": 0.4, "subheader_font_size": 0.15, "subtitle": "Monthly
   Recurring Revenue", "subtitle_font_size": 0.15, "show_metric_name": false, "metric_name_font_size":
   0.15, "y_axis_format": "$,.0f", "time_format": "smart_date", "force_timestamp_formatting":
   false, "rolling_type": "None", "extra_form_data": {}, "dashboards": [18], "force":

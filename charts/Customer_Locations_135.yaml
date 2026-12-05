@@ -79,10 +79,10 @@ params:
   legend_format: SMART_NUMBER
   color_scheme_type: fixed_color
   color_picker:
+    r: 64
+    g: 129
+    b: 132
     a: 1
-    b: 135
-    g: 122
-    r: 0
   js_columns: []
   js_data_mutator: ''
   js_tooltip: ''
@@ -125,10 +125,10 @@ query_context: '{"datasource": {"id": 53, "type": "table"}, "force": false, "que
   0, "zoom": 1}, "point_radius_fixed": {"type": "fix", "value": 1000}, "point_unit":
   "square_m", "min_radius": 2, "max_radius": 250, "multiplier": 1, "legend_position":
   "tr", "legend_format": "SMART_NUMBER", "color_scheme_type": "fixed_color", "color_picker":
-  {"a": 1, "b": 135, "g": 122, "r": 0}, "js_columns": [], "js_data_mutator": "", "js_tooltip":
-  "", "js_onclick_href": "", "time_grain_sqla": null, "granularity": null, "extra_form_data":
-  {}, "dashboards": [11], "force": false, "result_format": "json", "result_type":
-  "full"}, "result_format": "json", "result_type": "full"}'
+  {"r": 64, "g": 129, "b": 132, "a": 1}, "js_columns": [], "js_data_mutator": "",
+  "js_tooltip": "", "js_onclick_href": "", "time_grain_sqla": null, "granularity":
+  null, "extra_form_data": {}, "dashboards": [11], "force": false, "result_format":
+  "json", "result_type": "full"}, "result_format": "json", "result_type": "full"}'
 cache_timeout: null
 uuid: 439fe17a-04be-4deb-84a3-9d5a6d135fa7
 version: 1.0.0

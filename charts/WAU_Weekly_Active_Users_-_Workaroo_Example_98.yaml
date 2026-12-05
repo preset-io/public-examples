@@ -75,9 +75,9 @@ params:
   show_trend_line: true
   start_y_axis_at_zero: true
   color_picker:
-    r: 133
-    g: 167
-    b: 214
+    r: 64
+    g: 129
+    b: 132
     a: 1
   header_font_size: 0.4
   subheader_font_size: 0.15
@@ -131,7 +131,7 @@ query_context: '{"datasource": {"id": 78, "type": "table"}, "force": false, "que
   "filter_dsvgdkk1b9v_z4oe8xwxff", "isExtra": false, "isNew": false, "operator": "TEMPORAL_RANGE",
   "sqlExpression": null, "subject": "date"}], "compare_lag": 52, "compare_suffix":
   "YoY Growth", "show_timestamp": false, "show_trend_line": true, "start_y_axis_at_zero":
-  true, "color_picker": {"r": 133, "g": 167, "b": 214, "a": 1}, "header_font_size":
+  true, "color_picker": {"r": 64, "g": 129, "b": 132, "a": 1}, "header_font_size":
   0.4, "subheader_font_size": 0.15, "subtitle_font_size": 0.15, "show_metric_name":
   false, "metric_name_font_size": 0.15, "y_axis_format": "SMART_NUMBER", "time_format":
   "smart_date", "force_timestamp_formatting": false, "rolling_type": "None", "rolling_periods":

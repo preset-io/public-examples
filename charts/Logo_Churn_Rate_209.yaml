@@ -64,10 +64,10 @@ params:
   show_trend_line: true
   start_y_axis_at_zero: true
   color_picker:
+    r: 64
+    g: 129
+    b: 132
     a: 1
-    b: 192
-    g: 168
-    r: 40
   header_font_size: 0.4
   subheader_font_size: 0.15
   subtitle: Customer Churn
@@ -113,8 +113,8 @@ query_context: '{"datasource": {"id": 53, "type": "table"}, "force": false, "que
   "SIMPLE", "filterOptionName": "filter_tdgan5hspz_iyakyookkpr", "isExtra": false,
   "isNew": false, "operator": "TEMPORAL_RANGE", "sqlExpression": null, "subject":
   "created_at"}], "compare_lag": 1, "compare_suffix": "YoY", "show_timestamp": false,
-  "show_trend_line": true, "start_y_axis_at_zero": true, "color_picker": {"a": 1,
-  "b": 192, "g": 168, "r": 40}, "header_font_size": 0.4, "subheader_font_size": 0.15,
+  "show_trend_line": true, "start_y_axis_at_zero": true, "color_picker": {"r": 64,
+  "g": 129, "b": 132, "a": 1}, "header_font_size": 0.4, "subheader_font_size": 0.15,
   "subtitle": "Customer Churn", "subtitle_font_size": 0.15, "show_metric_name": false,
   "metric_name_font_size": 0.15, "y_axis_format": ".1%", "time_format": "smart_date",
   "force_timestamp_formatting": false, "rolling_type": "None", "extra_form_data":

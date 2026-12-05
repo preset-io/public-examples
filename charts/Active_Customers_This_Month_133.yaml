@@ -49,10 +49,10 @@ params:
   show_trend_line: true
   start_y_axis_at_zero: true
   color_picker:
+    r: 64
+    g: 129
+    b: 132
     a: 1
-    b: 151
-    g: 80
-    r: 138
   header_font_size: 0.4
   subheader_font_size: 0.15
   subtitle: Active This Month
@@ -89,8 +89,8 @@ query_context: '{"datasource": {"id": 65, "type": "table"}, "force": false, "que
   false, "expressionType": "SIMPLE", "filterOptionName": "filter_190rsz47ej2_9km1bo88il4",
   "isExtra": false, "isNew": false, "operator": "TEMPORAL_RANGE", "sqlExpression":
   null, "subject": "date"}], "compare_lag": 1, "show_timestamp": false, "show_trend_line":
-  true, "start_y_axis_at_zero": true, "color_picker": {"a": 1, "b": 151, "g": 80,
-  "r": 138}, "header_font_size": 0.4, "subheader_font_size": 0.15, "subtitle": "Active
+  true, "start_y_axis_at_zero": true, "color_picker": {"r": 64, "g": 129, "b": 132,
+  "a": 1}, "header_font_size": 0.4, "subheader_font_size": 0.15, "subtitle": "Active
   This Month", "subtitle_font_size": 0.15, "show_metric_name": false, "metric_name_font_size":
   0.15, "y_axis_format": "SMART_NUMBER", "time_format": "smart_date", "force_timestamp_formatting":
   false, "rolling_type": "None", "extra_form_data": {}, "dashboards": [11], "force":

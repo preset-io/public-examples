@@ -52,9 +52,9 @@ params:
   show_trend_line: true
   start_y_axis_at_zero: true
   color_picker:
-    r: 170
-    g: 209
-    b: 196
+    r: 64
+    g: 129
+    b: 132
     a: 1
   header_font_size: 0.4
   subheader_font_size: 0.15
@@ -96,7 +96,7 @@ query_context: '{"datasource": {"id": 63, "type": "table"}, "force": false, "que
   "adhoc_filters": [{"clause": "WHERE", "comparator": "No filter", "expressionType":
   "SIMPLE", "operator": "TEMPORAL_RANGE", "subject": "created_at"}], "show_timestamp":
   false, "show_trend_line": true, "start_y_axis_at_zero": true, "color_picker": {"r":
-  170, "g": 209, "b": 196, "a": 1}, "header_font_size": 0.4, "subheader_font_size":
+  64, "g": 129, "b": 132, "a": 1}, "header_font_size": 0.4, "subheader_font_size":
   0.15, "subtitle": "Escalation Rate", "subtitle_font_size": 0.15, "show_metric_name":
   false, "y_axis_format": ".1%", "time_format": "smart_date", "force_timestamp_formatting":
   false, "rolling_type": "None", "extra_form_data": {}, "dashboards": [25], "force":

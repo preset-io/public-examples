@@ -1047,39 +1047,7 @@ metadata:
   filter_bar_orientation: HORIZONTAL
   color_scheme_domain: []
   shared_label_colors: []
-  map_label_colors:
-    google: '#afa9ec'
-    linkedin: '#5dcaa5'
-    direct: '#fac775'
-    partner: '#ed93b1'
-    facebook: '#85b7eb'
-    bing: '#97c459'
-    email: '#5dcaa5'
-    twitter: '#fac775'
-    COUNT(signup_id): '#afa9ec'
-    Organic: '#afa9ec'
-    Paid Search: '#5dcaa5'
-    Direct: '#fac775'
-    Paid Social: '#ed93b1'
-    Email: '#85b7eb'
-    Referral: '#97c459'
-    SUM(total_visits): '#afa9ec'
-    Budget: '#afa9ec'
-    Spend: '#5dcaa5'
-    paid_social: '#afa9ec'
-    paid_search: '#5dcaa5'
-    webinar: '#fac775'
-    content: '#85b7eb'
-    COUNT(lead_id): '#afa9ec'
-    inbound_demo_request: '#afa9ec'
-    marketing_qualified: '#5dcaa5'
-    free_to_paid: '#fac775'
-    sales_outbound: '#ed93b1'
-    partner_referral: '#85b7eb'
-    All Leads: '#afa9ec'
-    Contacted+: '#5dcaa5'
-    Qualified: '#fac775'
-    Converted: '#ed93b1'
+  map_label_colors: {}
 theme_uuid: null
 version: 1.0.0
 tags:

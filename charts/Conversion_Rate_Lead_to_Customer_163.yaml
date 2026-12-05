@@ -60,10 +60,10 @@ params:
   show_trend_line: true
   start_y_axis_at_zero: true
   color_picker:
+    r: 64
+    g: 129
+    b: 132
     a: 1
-    b: 169
-    g: 178
-    r: 180
   header_font_size: 0.4
   subheader_font_size: 0.15
   subtitle: Lead → Customer
@@ -109,8 +109,8 @@ query_context: '{"datasource": {"id": 56, "type": "table"}, "force": false, "que
   "expressionType": "SIMPLE", "filterOptionName": "filter_tldimdrh5dp_w52np1jpy7",
   "isExtra": false, "isNew": false, "operator": "TEMPORAL_RANGE", "sqlExpression":
   null, "subject": "created_at"}], "compare_lag": 28, "compare_suffix": "MoM", "show_timestamp":
-  false, "show_trend_line": true, "start_y_axis_at_zero": true, "color_picker": {"a":
-  1, "b": 169, "g": 178, "r": 180}, "header_font_size": 0.4, "subheader_font_size":
+  false, "show_trend_line": true, "start_y_axis_at_zero": true, "color_picker": {"r":
+  64, "g": 129, "b": 132, "a": 1}, "header_font_size": 0.4, "subheader_font_size":
   0.15, "subtitle": "Lead \u2192 Customer", "subtitle_font_size": 0.15, "show_metric_name":
   false, "metric_name_font_size": 0.15, "y_axis_format": ".1%", "time_format": "smart_date",
   "force_timestamp_formatting": false, "rolling_type": "None", "extra_form_data":

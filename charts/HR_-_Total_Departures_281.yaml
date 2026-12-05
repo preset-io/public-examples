@@ -57,9 +57,9 @@ params:
   show_trend_line: true
   start_y_axis_at_zero: true
   color_picker:
-    r: 255
-    g: 255
-    b: 255
+    r: 64
+    g: 129
+    b: 132
     a: 1
   header_font_size: 0.4
   subheader_font_size: 0.15
@@ -102,7 +102,7 @@ query_context: '{"datasource": {"id": 90, "type": "table"}, "force": false, "que
   "SIMPLE", "filterOptionName": "filter_ce7kq68vx4t_96wi7qhjg4d", "isExtra": false,
   "isNew": false, "operator": "TEMPORAL_RANGE", "sqlExpression": null, "subject":
   "termination_date"}], "show_timestamp": false, "show_trend_line": true, "start_y_axis_at_zero":
-  true, "color_picker": {"r": 255, "g": 255, "b": 255, "a": 1}, "header_font_size":
+  true, "color_picker": {"r": 64, "g": 129, "b": 132, "a": 1}, "header_font_size":
   0.4, "subheader_font_size": 0.15, "subtitle": "Departures", "subtitle_font_size":
   0.15, "show_metric_name": false, "y_axis_format": ",d", "time_format": "smart_date",
   "force_timestamp_formatting": false, "rolling_type": "None", "extra_form_data":

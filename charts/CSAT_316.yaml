@@ -67,9 +67,9 @@ params:
   show_trend_line: true
   start_y_axis_at_zero: true
   color_picker:
-    r: 170
-    g: 209
-    b: 196
+    r: 64
+    g: 129
+    b: 132
     a: 1
   header_font_size: 0.4
   subheader_font_size: 0.15
@@ -114,7 +114,7 @@ query_context: '{"datasource": {"id": 63, "type": "table"}, "force": false, "que
   "No filter", "datasourceWarning": false, "expressionType": "SIMPLE", "filterOptionName":
   "filter_attcmrdr1zg_uhdivi0axz", "isExtra": false, "isNew": false, "operator": "TEMPORAL_RANGE",
   "sqlExpression": null, "subject": "created_at"}], "show_timestamp": false, "show_trend_line":
-  true, "start_y_axis_at_zero": true, "color_picker": {"r": 170, "g": 209, "b": 196,
+  true, "start_y_axis_at_zero": true, "color_picker": {"r": 64, "g": 129, "b": 132,
   "a": 1}, "header_font_size": 0.4, "subheader_font_size": 0.15, "subtitle": "CSAT
   Score", "subtitle_font_size": 0.15, "show_metric_name": false, "y_axis_format":
   ",.1f", "time_format": "smart_date", "force_timestamp_formatting": false, "rolling_type":

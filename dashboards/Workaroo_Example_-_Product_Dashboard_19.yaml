@@ -1030,21 +1030,7 @@ metadata:
   filter_bar_orientation: HORIZONTAL
   color_scheme_domain: []
   shared_label_colors: []
-  map_label_colors:
-    core: '#3200A7'
-    templates: '#004CDA'
-    integrations: '#0074F1'
-    analytics: '#0096EF'
-    security: '#53BFFF'
-    workflows: '#41C8E6'
-    SUM(total_usage): '#3200A7'
-    web: '#3200A7'
-    mobile_ios: '#004CDA'
-    mobile_android: '#0074F1'
-    mobile_web: '#0096EF'
-    SUM(total_events): '#3200A7'
-    AVG(total_session_duration_seconds)/60: '#3200A7'
-    total_events: '#3200A7'
+  map_label_colors: {}
 theme_uuid: null
 version: 1.0.0
 tags:

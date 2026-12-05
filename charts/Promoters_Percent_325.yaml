@@ -52,9 +52,9 @@ params:
   show_trend_line: true
   start_y_axis_at_zero: true
   color_picker:
-    r: 0
-    g: 122
-    b: 135
+    r: 64
+    g: 129
+    b: 132
     a: 1
   header_font_size: 0.4
   subheader_font_size: 0.15
@@ -97,12 +97,12 @@ query_context: '{"datasource": {"id": 58, "type": "table"}, "force": false, "que
   "metric_survey_id"}, "adhoc_filters": [{"clause": "WHERE", "subject": "sent_at",
   "operator": "TEMPORAL_RANGE", "comparator": "No filter", "expressionType": "SIMPLE"}],
   "show_timestamp": false, "show_trend_line": true, "start_y_axis_at_zero": true,
-  "color_picker": {"r": 0, "g": 122, "b": 135, "a": 1}, "header_font_size": 0.4, "subheader_font_size":
-  0.15, "subtitle": "Promoters", "subtitle_font_size": 0.15, "show_metric_name": false,
-  "y_axis_format": ".1%", "time_format": "smart_date", "force_timestamp_formatting":
-  false, "rolling_type": "None", "extra_form_data": {}, "dashboards": [25], "force":
-  false, "result_format": "json", "result_type": "full"}, "result_format": "json",
-  "result_type": "full"}'
+  "color_picker": {"r": 64, "g": 129, "b": 132, "a": 1}, "header_font_size": 0.4,
+  "subheader_font_size": 0.15, "subtitle": "Promoters", "subtitle_font_size": 0.15,
+  "show_metric_name": false, "y_axis_format": ".1%", "time_format": "smart_date",
+  "force_timestamp_formatting": false, "rolling_type": "None", "extra_form_data":
+  {}, "dashboards": [25], "force": false, "result_format": "json", "result_type":
+  "full"}, "result_format": "json", "result_type": "full"}'
 cache_timeout: null
 uuid: 201e29bb-2bd3-4b2d-8c5c-f83621508f85
 version: 1.0.0

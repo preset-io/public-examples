@@ -1545,28 +1545,7 @@ metadata:
   filter_bar_orientation: HORIZONTAL
   color_scheme_domain: []
   shared_label_colors: []
-  map_label_colors:
-    All Pipeline: '#178f7a'
-    Demo+: '#2fc096'
-    Evaluation+: '#1e745e'
-    Negotiation+: '#1d997a'
-    Closed Won: '#b9e4d8'
-    negotiation: '#178f7a'
-    demo: '#2fc096'
-    evaluation: '#1e745e'
-    discovery: '#1d997a'
-    closed_won: '#178f7a'
-    closed_lost: '#2fc096'
-    amount: '#178f7a'
-    enterprise: '#178f7a'
-    pro: '#2fc096'
-    AVG(amount): '#178f7a'
-    AVG(win_rate): '#178f7a'
-    call: '#178f7a'
-    email: '#2fc096'
-    meeting: '#1e745e'
-    SUM(amount): '#178f7a'
-    SUM(revenue_won): '#178f7a'
+  map_label_colors: {}
 theme_uuid: null
 version: 1.0.0
 tags:

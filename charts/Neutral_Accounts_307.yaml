@@ -69,9 +69,9 @@ params:
   show_trend_line: true
   start_y_axis_at_zero: true
   color_picker:
-    r: 124
-    g: 168
-    b: 153
+    r: 64
+    g: 129
+    b: 132
     a: 1
   header_font_size: 0.4
   subheader_font_size: 0.15
@@ -118,7 +118,7 @@ query_context: '{"datasource": {"id": 74, "type": "table"}, "force": false, "que
   false, "expressionType": "SIMPLE", "filterOptionName": "filter_0vbpytve0us_2orflag3qdi",
   "isExtra": false, "isNew": false, "operator": "TEMPORAL_RANGE", "sqlExpression":
   null, "subject": "calculated_at"}], "show_timestamp": false, "show_trend_line":
-  true, "start_y_axis_at_zero": true, "color_picker": {"r": 124, "g": 168, "b": 153,
+  true, "start_y_axis_at_zero": true, "color_picker": {"r": 64, "g": 129, "b": 132,
   "a": 1}, "header_font_size": 0.4, "subheader_font_size": 0.15, "subtitle": "Neutral",
   "subtitle_font_size": 0.15, "show_metric_name": false, "y_axis_format": "SMART_NUMBER",
   "time_format": "smart_date", "force_timestamp_formatting": false, "rolling_type":

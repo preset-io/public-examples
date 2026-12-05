@@ -1626,19 +1626,7 @@ metadata:
   filter_bar_orientation: HORIZONTAL
   color_scheme_domain: []
   shared_label_colors: []
-  map_label_colors:
-    Accounts: '#6BD3B3'
-    AVG(mrr): '#6BD3B3'
-    AVG(overall_score): '#6BD3B3'
-    healthy: '#6BD3B3'
-    neutral: '#FCC550'
-    at_risk: '#408184'
-    COUNT(ticket_id): '#6BD3B3'
-    Resolution in Hours: '#6BD3B3'
-    AVG(csat_score): '#6BD3B3'
-    AVG(score): '#6BD3B3'
-    COUNT(survey_id): '#6BD3B3'
-    AVG(total_events): '#6BD3B3'
+  map_label_colors: {}
 theme_uuid: null
 version: 1.0.0
 tags:

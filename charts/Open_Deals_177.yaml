@@ -61,9 +61,9 @@ params:
   show_trend_line: true
   start_y_axis_at_zero: true
   color_picker:
-    r: 29
-    g: 153
-    b: 122
+    r: 64
+    g: 129
+    b: 132
     a: 1
   header_font_size: 0.4
   subheader_font_size: 0.15
@@ -107,8 +107,8 @@ query_context: '{"datasource": {"id": 59, "type": "table"}, "force": false, "que
   "SIMPLE", "operator": "NOT IN", "subject": "stage"}, {"clause": "WHERE", "comparator":
   "No filter", "expressionType": "SIMPLE", "operator": "TEMPORAL_RANGE", "subject":
   "created_at"}], "compare_lag": 28, "compare_suffix": "MoM", "show_timestamp": false,
-  "show_trend_line": true, "start_y_axis_at_zero": true, "color_picker": {"r": 29,
-  "g": 153, "b": 122, "a": 1}, "header_font_size": 0.4, "subheader_font_size": 0.15,
+  "show_trend_line": true, "start_y_axis_at_zero": true, "color_picker": {"r": 64,
+  "g": 129, "b": 132, "a": 1}, "header_font_size": 0.4, "subheader_font_size": 0.15,
   "subtitle": "Open Opportunities", "subtitle_font_size": 0.15, "show_metric_name":
   false, "y_axis_format": "SMART_NUMBER", "time_format": "smart_date", "force_timestamp_formatting":
   false, "rolling_type": "None", "extra_form_data": {}, "dashboards": [17], "force":

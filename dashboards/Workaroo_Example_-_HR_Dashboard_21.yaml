@@ -1581,10 +1581,7 @@ metadata:
   filter_bar_orientation: HORIZONTAL
   color_scheme_domain: []
   shared_label_colors: []
-  map_label_colors:
-    Headcount: '#393b79'
-    Employees: '#393b79'
-    New Hires: '#393b79'
+  map_label_colors: {}
 theme_uuid: null
 version: 1.0.0
 tags:
