@@ -260,7 +260,7 @@ columns:
   python_date_format: null
   datetime_format: null
   extra: *id001
-  uuid: f618b58e-e5f2-4021-b624-fbebcc597cbe
+  uuid: cb9978e2-495e-5a84-9931-83f647aa957b
 version: 1.0.0
 database_uuid: a2dc77af-e654-49bb-b321-40f6b559a1ee
 data: https://raw.githubusercontent.com/preset-io/public-examples/master/data/workaroo_customers.csv.gz
