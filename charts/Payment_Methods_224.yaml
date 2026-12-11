@@ -1,0 +1,131 @@
+slice_name: Payment Methods
+description: null
+certified_by: null
+certification_details: null
+viz_type: pie
+params:
+  datasource: 55__table
+  viz_type: pie
+  slice_id: 224
+  matrixify_enable_horizontal_layout: false
+  matrixify_show_column_headers: true
+  matrixify_mode_columns: metrics
+  matrixify_dimension_selection_mode_columns: members
+  matrixify_dimension_columns:
+    dimension: ''
+    values: []
+  matrixify_topn_value_columns: 10
+  matrixify_topn_order_columns: desc
+  matrixify_enable_vertical_layout: false
+  matrixify_show_row_labels: true
+  matrixify_mode_rows: dimensions
+  matrixify_dimension_selection_mode_rows: members
+  matrixify_dimension_rows:
+    dimension: ''
+    values: []
+  matrixify_topn_value_rows: 10
+  matrixify_topn_order_rows: desc
+  matrixify_row_height: 300
+  matrixify_fit_columns_dynamically: true
+  matrixify_charts_per_row: 4
+  matrixify_cell_title_template: ''
+  groupby:
+  - payment_method
+  metric:
+    aggregate: COUNT
+    column:
+      column_name: invoice_id
+    datasourceWarning: false
+    expressionType: SIMPLE
+    hasCustomLabel: false
+    label: COUNT(invoice_id)
+    optionName: metric_invoice_id
+    sqlExpression: null
+  adhoc_filters:
+  - expressionType: SIMPLE
+    subject: invoice_date
+    operator: TEMPORAL_RANGE
+    comparator: No filter
+    clause: WHERE
+    sqlExpression: null
+    isExtra: false
+    isNew: false
+    datasourceWarning: false
+    filterOptionName: filter_yhlrkdgpi3f_gapaifk46u
+  - expressionType: SIMPLE
+    subject: payment_method
+    operator: NOT IN
+    operatorId: NOT_IN
+    comparator:
+    - null
+    clause: WHERE
+    sqlExpression: null
+    isExtra: false
+    isNew: false
+    datasourceWarning: false
+    filterOptionName: filter_30l4we9q7ps_w9w979cwpfg
+  row_limit: 100
+  sort_by_metric: true
+  color_scheme: presetColors
+  show_labels_threshold: 5
+  threshold_for_other: 0
+  show_legend: true
+  legendType: scroll
+  legendOrientation: top
+  label_type: key
+  number_format: SMART_NUMBER
+  date_format: smart_date
+  show_labels: true
+  labels_outside: true
+  label_line: true
+  show_total: false
+  outerRadius: 80
+  donut: true
+  innerRadius: 40
+  extra_form_data: {}
+  dashboards:
+  - 18
+query_context: '{"datasource": {"id": 55, "type": "table"}, "force": false, "queries":
+  [{"filters": [{"col": "invoice_date", "op": "TEMPORAL_RANGE", "val": "No filter"},
+  {"col": "payment_method", "op": "NOT IN", "val": [null]}], "extras": {"having":
+  "", "where": ""}, "applied_time_extras": {}, "columns": ["payment_method"], "metrics":
+  [{"aggregate": "COUNT", "column": {"column_name": "invoice_id"}, "datasourceWarning":
+  false, "expressionType": "SIMPLE", "hasCustomLabel": false, "label": "COUNT(invoice_id)",
+  "optionName": "metric_invoice_id", "sqlExpression": null}], "orderby": [[{"aggregate":
+  "COUNT", "column": {"column_name": "invoice_id"}, "datasourceWarning": false, "expressionType":
+  "SIMPLE", "hasCustomLabel": false, "label": "COUNT(invoice_id)", "optionName": "metric_invoice_id",
+  "sqlExpression": null}, false]], "annotation_layers": [], "row_limit": 100, "series_limit":
+  0, "group_others_when_limit_reached": false, "order_desc": true, "url_params": {},
+  "custom_params": {}, "custom_form_data": {}, "post_processing": [{"operation": "contribution",
+  "options": {"columns": ["COUNT(invoice_id)"], "rename_columns": ["COUNT(invoice_id)__contribution"]}}]}],
+  "form_data": {"datasource": "55__table", "viz_type": "pie", "slice_id": 224, "matrixify_enable_horizontal_layout":
+  false, "matrixify_show_column_headers": true, "matrixify_mode_columns": "metrics",
+  "matrixify_dimension_selection_mode_columns": "members", "matrixify_dimension_columns":
+  {"dimension": "", "values": []}, "matrixify_topn_value_columns": 10, "matrixify_topn_order_columns":
+  "desc", "matrixify_enable_vertical_layout": false, "matrixify_show_row_labels":
+  true, "matrixify_mode_rows": "dimensions", "matrixify_dimension_selection_mode_rows":
+  "members", "matrixify_dimension_rows": {"dimension": "", "values": []}, "matrixify_topn_value_rows":
+  10, "matrixify_topn_order_rows": "desc", "matrixify_row_height": 300, "matrixify_fit_columns_dynamically":
+  true, "matrixify_charts_per_row": 4, "matrixify_cell_title_template": "", "groupby":
+  ["payment_method"], "metric": {"aggregate": "COUNT", "column": {"column_name": "invoice_id"},
+  "datasourceWarning": false, "expressionType": "SIMPLE", "hasCustomLabel": false,
+  "label": "COUNT(invoice_id)", "optionName": "metric_invoice_id", "sqlExpression":
+  null}, "adhoc_filters": [{"expressionType": "SIMPLE", "subject": "invoice_date",
+  "operator": "TEMPORAL_RANGE", "comparator": "No filter", "clause": "WHERE", "sqlExpression":
+  null, "isExtra": false, "isNew": false, "datasourceWarning": false, "filterOptionName":
+  "filter_yhlrkdgpi3f_gapaifk46u"}, {"expressionType": "SIMPLE", "subject": "payment_method",
+  "operator": "NOT IN", "operatorId": "NOT_IN", "comparator": [null], "clause": "WHERE",
+  "sqlExpression": null, "isExtra": false, "isNew": false, "datasourceWarning": false,
+  "filterOptionName": "filter_30l4we9q7ps_w9w979cwpfg"}], "row_limit": 100, "sort_by_metric":
+  true, "color_scheme": "presetColors", "show_labels_threshold": 5, "threshold_for_other":
+  0, "show_legend": true, "legendType": "scroll", "legendOrientation": "top", "label_type":
+  "key", "number_format": "SMART_NUMBER", "date_format": "smart_date", "show_labels":
+  true, "labels_outside": true, "label_line": true, "show_total": false, "outerRadius":
+  80, "donut": true, "innerRadius": 40, "extra_form_data": {}, "dashboards": [18],
+  "force": false, "result_format": "json", "result_type": "full"}, "result_format":
+  "json", "result_type": "full"}'
+cache_timeout: null
+uuid: d3472b4a-d871-4a86-b51b-a12db65f32a2
+version: 1.0.0
+dataset_uuid: e5b3e5a2-dad0-41f2-8083-b19ad87da18a
+tags: []

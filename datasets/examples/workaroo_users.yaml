@@ -1,0 +1,179 @@
+table_name: workaroo_users
+main_dttm_col: created_at
+currency_code_column: null
+description: Individual users within customer accounts, with role, department, job
+  title and activation/login/deactivation dates. One row per user.
+default_endpoint: null
+offset: 0
+cache_timeout: null
+catalog: null
+schema: public
+sql: null
+params: null
+template_params: null
+filter_select_enabled: true
+fetch_values_predicate: null
+extra: null
+normalize_columns: false
+always_filter_main_dttm: false
+folders: null
+uuid: 5057fc30-4c5f-4726-a860-03c46b778e1d
+metrics:
+- metric_name: count
+  verbose_name: COUNT(*)
+  metric_type: count
+  expression: COUNT(*)
+  description: Number of rows.
+  d3format: null
+  currency: null
+  extra: null
+  warning_text: null
+  uuid: a872845e-4d8f-43c6-ad1a-bf90e54d9ca4
+columns:
+- column_name: activated_at
+  verbose_name: null
+  is_dttm: true
+  is_active: true
+  type: TIMESTAMP WITHOUT TIME ZONE
+  advanced_data_type: null
+  groupby: true
+  filterable: true
+  expression: '"activated_at" + make_interval(days => (floor((CURRENT_DATE - DATE
+    ''2026-12-31'') / 7.0) * 7)::int)'
+  description: When the user became active (empty if never activated).
+  python_date_format: null
+  datetime_format: null
+  extra: null
+  uuid: 0a60f1c2-2db3-4de4-acd7-5034d912e32f
+- column_name: last_login_at
+  verbose_name: null
+  is_dttm: true
+  is_active: true
+  type: TIMESTAMP WITHOUT TIME ZONE
+  advanced_data_type: null
+  groupby: true
+  filterable: true
+  expression: '"last_login_at" + make_interval(days => (floor((CURRENT_DATE - DATE
+    ''2026-12-31'') / 7.0) * 7)::int)'
+  description: User's most recent login.
+  python_date_format: null
+  datetime_format: null
+  extra: null
+  uuid: cfa1423f-5f04-4c62-b99a-c6038cbf097d
+- column_name: created_at
+  verbose_name: null
+  is_dttm: true
+  is_active: true
+  type: TIMESTAMP WITHOUT TIME ZONE
+  advanced_data_type: null
+  groupby: true
+  filterable: true
+  expression: '"created_at" + make_interval(days => (floor((CURRENT_DATE - DATE ''2026-12-31'')
+    / 7.0) * 7)::int)'
+  description: When the user account was created.
+  python_date_format: null
+  datetime_format: null
+  extra: null
+  uuid: 0858a354-6c1a-4632-9f09-6fa5922a2428
+- column_name: deactivated_at
+  verbose_name: null
+  is_dttm: true
+  is_active: true
+  type: TIMESTAMP WITHOUT TIME ZONE
+  advanced_data_type: null
+  groupby: true
+  filterable: true
+  expression: '"deactivated_at" + make_interval(days => (floor((CURRENT_DATE - DATE
+    ''2026-12-31'') / 7.0) * 7)::int)'
+  description: When the user was deactivated (empty if active).
+  python_date_format: null
+  datetime_format: null
+  extra: null
+  uuid: c22c6703-06fc-41ff-9955-f7db56348e2a
+- column_name: customer_id
+  verbose_name: null
+  is_dttm: false
+  is_active: true
+  type: BIGINT
+  advanced_data_type: null
+  groupby: true
+  filterable: true
+  expression: ''
+  description: Workaroo customer account ID (joins to workaroo_customers).
+  python_date_format: null
+  datetime_format: null
+  extra: null
+  uuid: 532a68c3-da29-4060-8128-d4488204e11a
+- column_name: user_id
+  verbose_name: null
+  is_dttm: false
+  is_active: true
+  type: BIGINT
+  advanced_data_type: null
+  groupby: true
+  filterable: true
+  expression: ''
+  description: Workaroo user ID (joins to workaroo_users).
+  python_date_format: null
+  datetime_format: null
+  extra: null
+  uuid: d4779cb1-1091-4d6a-a4ef-1e02f589b92b
+- column_name: is_active
+  verbose_name: null
+  is_dttm: false
+  is_active: true
+  type: BOOLEAN
+  advanced_data_type: null
+  groupby: true
+  filterable: true
+  expression: ''
+  description: Whether the user is active.
+  python_date_format: null
+  datetime_format: null
+  extra: null
+  uuid: 2ba1980f-6851-4446-875b-aa681da610ef
+- column_name: role
+  verbose_name: null
+  is_dttm: false
+  is_active: true
+  type: TEXT
+  advanced_data_type: null
+  groupby: true
+  filterable: true
+  expression: ''
+  description: User's role in Workaroo (admin, member, viewer).
+  python_date_format: null
+  datetime_format: null
+  extra: null
+  uuid: 7dc5e10e-efe2-4874-b4e3-490e88b92349
+- column_name: department
+  verbose_name: null
+  is_dttm: false
+  is_active: true
+  type: TEXT
+  advanced_data_type: null
+  groupby: true
+  filterable: true
+  expression: ''
+  description: User's department at their company.
+  python_date_format: null
+  datetime_format: null
+  extra: null
+  uuid: b794abc1-f4b7-42eb-afae-67ba1517ddb4
+- column_name: job_title
+  verbose_name: null
+  is_dttm: false
+  is_active: true
+  type: TEXT
+  advanced_data_type: null
+  groupby: true
+  filterable: true
+  expression: ''
+  description: User's job title.
+  python_date_format: null
+  datetime_format: null
+  extra: null
+  uuid: d84c897e-42d1-4ba5-98d6-23a9d23c1376
+version: 1.0.0
+database_uuid: a2dc77af-e654-49bb-b321-40f6b559a1ee
+data: https://raw.githubusercontent.com/preset-io/public-examples/master/data/workaroo_users.csv.gz

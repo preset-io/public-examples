@@ -1,0 +1,115 @@
+table_name: Workaroo - Hiring Funnel
+main_dttm_col: null
+currency_code_column: null
+description: Total candidates at each recruiting stage (applications, screens, interviews,
+  offers, hires) for a funnel chart. Built on workaroo_job_requisitions.
+default_endpoint: null
+offset: 0
+cache_timeout: null
+catalog: preset_qa
+schema: public
+sql: 'SELECT ''Applied'' AS stage, 1 AS stage_order, SUM(applications_received) AS
+  candidates
+
+  FROM workaroo_job_requisitions
+
+  WHERE status = ''filled''
+
+  UNION ALL
+
+  SELECT ''Screened'', 2, SUM(screens_completed)
+
+  FROM workaroo_job_requisitions
+
+  WHERE status = ''filled''
+
+  UNION ALL
+
+  SELECT ''Interviewed'', 3, SUM(interviews_completed)
+
+  FROM workaroo_job_requisitions
+
+  WHERE status = ''filled''
+
+  UNION ALL
+
+  SELECT ''Offered'', 4, SUM(offers_made)
+
+  FROM workaroo_job_requisitions
+
+  WHERE status = ''filled''
+
+  UNION ALL
+
+  SELECT ''Accepted'', 5, SUM(offers_accepted)
+
+  FROM workaroo_job_requisitions
+
+  WHERE status = ''filled''
+
+  ORDER BY stage_order'
+params: null
+template_params: null
+filter_select_enabled: true
+fetch_values_predicate: null
+extra: null
+normalize_columns: false
+always_filter_main_dttm: false
+folders: null
+uuid: e5ad37fb-f717-45f4-86f1-2f7a6980d353
+metrics:
+- metric_name: count
+  verbose_name: COUNT(*)
+  metric_type: count
+  expression: COUNT(*)
+  description: Number of rows.
+  d3format: null
+  currency: null
+  extra: null
+  warning_text: null
+  uuid: dc5968bd-630a-440f-a126-c485a87f8e39
+columns:
+- column_name: stage
+  verbose_name: null
+  is_dttm: false
+  is_active: true
+  type: STRING
+  advanced_data_type: null
+  groupby: true
+  filterable: true
+  expression: null
+  description: Funnel or pipeline stage.
+  python_date_format: null
+  datetime_format: null
+  extra: null
+  uuid: 4bef11bc-6906-4c0c-bfd3-73598d67f908
+- column_name: candidates
+  verbose_name: null
+  is_dttm: false
+  is_active: true
+  type: DECIMAL
+  advanced_data_type: null
+  groupby: true
+  filterable: true
+  expression: null
+  description: Number of candidates at this stage.
+  python_date_format: null
+  datetime_format: null
+  extra: null
+  uuid: 44db7a93-121b-40cf-8f0b-47e23177915c
+- column_name: stage_order
+  verbose_name: null
+  is_dttm: false
+  is_active: true
+  type: INTEGER
+  advanced_data_type: null
+  groupby: true
+  filterable: true
+  expression: null
+  description: Stage position, for sorting the funnel.
+  python_date_format: null
+  datetime_format: null
+  extra: null
+  uuid: a8b90d56-6af2-41a6-b579-875c3b0dd7f5
+version: 1.0.0
+database_uuid: a2dc77af-e654-49bb-b321-40f6b559a1ee

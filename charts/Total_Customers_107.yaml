@@ -1,0 +1,120 @@
+slice_name: Total Customers
+description: null
+certified_by: null
+certification_details: null
+viz_type: big_number
+params:
+  datasource: 53__table
+  viz_type: big_number
+  slice_id: 107
+  matrixify_enable_horizontal_layout: false
+  matrixify_show_column_headers: true
+  matrixify_mode_columns: metrics
+  matrixify_dimension_selection_mode_columns: members
+  matrixify_dimension_columns:
+    dimension: ''
+    values: []
+  matrixify_topn_value_columns: 10
+  matrixify_topn_order_columns: desc
+  matrixify_enable_vertical_layout: false
+  matrixify_show_row_labels: true
+  matrixify_mode_rows: dimensions
+  matrixify_dimension_selection_mode_rows: members
+  matrixify_dimension_rows:
+    dimension: ''
+    values: []
+  matrixify_topn_value_rows: 10
+  matrixify_topn_order_rows: desc
+  matrixify_row_height: 300
+  matrixify_fit_columns_dynamically: true
+  matrixify_charts_per_row: 4
+  matrixify_cell_title_template: ''
+  x_axis: created_at
+  time_grain_sqla: P1M
+  aggregation: LAST_VALUE
+  metric: count
+  adhoc_filters:
+  - clause: WHERE
+    comparator: No filter
+    datasourceWarning: false
+    expressionType: SIMPLE
+    filterOptionName: filter_6lndjpcsfdu_8vs84j7du68
+    isExtra: false
+    isNew: false
+    operator: TEMPORAL_RANGE
+    sqlExpression: null
+    subject: created_at
+  - clause: WHERE
+    comparator:
+    - churned
+    datasourceWarning: false
+    expressionType: SIMPLE
+    filterOptionName: filter_droikp1fcul_892zdgmdzfa
+    isExtra: false
+    isNew: false
+    operator: NOT IN
+    operatorId: NOT_IN
+    sqlExpression: null
+    subject: current_plan
+  compare_lag: 1
+  show_timestamp: false
+  show_trend_line: true
+  start_y_axis_at_zero: true
+  color_picker:
+    r: 64
+    g: 129
+    b: 132
+    a: 1
+  header_font_size: 0.4
+  subheader_font_size: 0.15
+  subtitle: Total Active Customers
+  subtitle_font_size: 0.15
+  show_metric_name: false
+  metric_name_font_size: 0.15
+  y_axis_format: SMART_NUMBER
+  time_format: smart_date
+  force_timestamp_formatting: false
+  rolling_type: cumsum
+  extra_form_data: {}
+  dashboards:
+  - 11
+query_context: '{"datasource": {"id": 53, "type": "table"}, "force": false, "queries":
+  [{"filters": [{"col": "created_at", "op": "TEMPORAL_RANGE", "val": "No filter"},
+  {"col": "current_plan", "op": "NOT IN", "val": ["churned"]}], "extras": {"time_grain_sqla":
+  "P1M", "having": "", "where": ""}, "applied_time_extras": {}, "columns": [{"timeGrain":
+  "P1M", "columnType": "BASE_AXIS", "sqlExpression": "created_at", "label": "created_at",
+  "expressionType": "SQL", "isColumnReference": true}], "metrics": ["count"], "annotation_layers":
+  [], "series_limit": 0, "group_others_when_limit_reached": false, "order_desc": true,
+  "url_params": {}, "custom_params": {}, "custom_form_data": {}, "post_processing":
+  [{"operation": "pivot", "options": {"index": ["created_at"], "columns": [], "aggregates":
+  {"count": {"operator": "mean"}}, "drop_missing_columns": true}}, {"operation": "cum",
+  "options": {"operator": "sum", "columns": {"count": "count"}}}, {"operation": "flatten"}]}],
+  "form_data": {"datasource": "53__table", "viz_type": "big_number", "slice_id": 107,
+  "matrixify_enable_horizontal_layout": false, "matrixify_show_column_headers": true,
+  "matrixify_mode_columns": "metrics", "matrixify_dimension_selection_mode_columns":
+  "members", "matrixify_dimension_columns": {"dimension": "", "values": []}, "matrixify_topn_value_columns":
+  10, "matrixify_topn_order_columns": "desc", "matrixify_enable_vertical_layout":
+  false, "matrixify_show_row_labels": true, "matrixify_mode_rows": "dimensions", "matrixify_dimension_selection_mode_rows":
+  "members", "matrixify_dimension_rows": {"dimension": "", "values": []}, "matrixify_topn_value_rows":
+  10, "matrixify_topn_order_rows": "desc", "matrixify_row_height": 300, "matrixify_fit_columns_dynamically":
+  true, "matrixify_charts_per_row": 4, "matrixify_cell_title_template": "", "x_axis":
+  "created_at", "time_grain_sqla": "P1M", "aggregation": "LAST_VALUE", "metric": "count",
+  "adhoc_filters": [{"clause": "WHERE", "comparator": "No filter", "datasourceWarning":
+  false, "expressionType": "SIMPLE", "filterOptionName": "filter_6lndjpcsfdu_8vs84j7du68",
+  "isExtra": false, "isNew": false, "operator": "TEMPORAL_RANGE", "sqlExpression":
+  null, "subject": "created_at"}, {"clause": "WHERE", "comparator": ["churned"], "datasourceWarning":
+  false, "expressionType": "SIMPLE", "filterOptionName": "filter_droikp1fcul_892zdgmdzfa",
+  "isExtra": false, "isNew": false, "operator": "NOT IN", "operatorId": "NOT_IN",
+  "sqlExpression": null, "subject": "current_plan"}], "compare_lag": 1, "show_timestamp":
+  false, "show_trend_line": true, "start_y_axis_at_zero": true, "color_picker": {"r":
+  64, "g": 129, "b": 132, "a": 1}, "header_font_size": 0.4, "subheader_font_size":
+  0.15, "subtitle": "Total Active Customers", "subtitle_font_size": 0.15, "show_metric_name":
+  false, "metric_name_font_size": 0.15, "y_axis_format": "SMART_NUMBER", "time_format":
+  "smart_date", "force_timestamp_formatting": false, "rolling_type": "cumsum", "extra_form_data":
+  {}, "dashboards": [11], "force": false, "result_format": "json", "result_type":
+  "full"}, "result_format": "json", "result_type": "full"}'
+cache_timeout: null
+uuid: 0604e55e-83c2-4125-aeab-0ca6d4f90c8f
+version: 1.0.0
+dataset_uuid: 2739226a-114e-45da-a0b2-28501f0bc42f
+tags: []

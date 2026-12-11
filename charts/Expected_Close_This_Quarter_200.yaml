@@ -1,0 +1,250 @@
+slice_name: Expected Close This Quarter
+description: null
+certified_by: null
+certification_details: null
+viz_type: ag-grid-table
+params:
+  datasource: 76__table
+  viz_type: ag-grid-table
+  slice_id: 200
+  matrixify_enable_horizontal_layout: false
+  matrixify_show_column_headers: true
+  matrixify_mode_columns: metrics
+  matrixify_dimension_selection_mode_columns: members
+  matrixify_dimension_columns:
+    dimension: ''
+    values: []
+  matrixify_topn_value_columns: 10
+  matrixify_topn_order_columns: desc
+  matrixify_enable_vertical_layout: false
+  matrixify_show_row_labels: true
+  matrixify_mode_rows: dimensions
+  matrixify_dimension_selection_mode_rows: members
+  matrixify_dimension_rows:
+    dimension: ''
+    values: []
+  matrixify_topn_value_rows: 10
+  matrixify_topn_order_rows: desc
+  matrixify_row_height: 300
+  matrixify_fit_columns_dynamically: true
+  matrixify_charts_per_row: 4
+  matrixify_cell_title_template: ''
+  query_mode: aggregate
+  groupby:
+  - rep_name
+  - stage
+  - expected_close_date
+  temporal_columns_lookup:
+    created_at: true
+    expected_close_date: true
+    actual_close_date: true
+  metrics:
+  - aggregate: SUM
+    column:
+      column_name: amount
+    datasourceWarning: false
+    expressionType: SIMPLE
+    hasCustomLabel: true
+    label: Amount
+    optionName: metric_amount
+    sqlExpression: null
+  all_columns:
+  - rep_name
+  - customer_id
+  - stage
+  - expected_close_date
+  percent_metrics: []
+  adhoc_filters:
+  - clause: WHERE
+    comparator:
+    - closed_won
+    - closed_lost
+    expressionType: SIMPLE
+    operator: NOT IN
+    subject: stage
+  - clause: WHERE
+    subject: created_at
+    operator: TEMPORAL_RANGE
+    comparator: No filter
+    expressionType: SIMPLE
+  order_by_cols: []
+  row_limit: 1000
+  order_desc: true
+  show_totals: false
+  table_timestamp_format: smart_date
+  include_search: true
+  allow_render_html: true
+  show_raw_record_totals: false
+  column_config:
+    expected_close_date:
+      d3TimeFormat: '%Y-%m-%d'
+  show_cell_bars: true
+  align_pn: false
+  color_pn: true
+  comparison_color_enabled: false
+  comparison_color_scheme: Green
+  conditional_formatting: []
+  table_state:
+    columnState:
+    - colId: rep_name
+      width: 157
+      hide: false
+      pinned: null
+      sort: null
+      sortIndex: null
+      aggFunc: null
+      rowGroup: false
+      rowGroupIndex: null
+      pivot: false
+      pivotIndex: null
+      flex: 1
+    - colId: stage
+      width: 157
+      hide: false
+      pinned: null
+      sort: null
+      sortIndex: null
+      aggFunc: null
+      rowGroup: false
+      rowGroupIndex: null
+      pivot: false
+      pivotIndex: null
+      flex: 1
+    - colId: expected_close_date
+      width: 156
+      hide: false
+      pinned: null
+      sort: null
+      sortIndex: null
+      aggFunc: null
+      rowGroup: false
+      rowGroupIndex: null
+      pivot: false
+      pivotIndex: null
+      flex: 1
+    - colId: Amount
+      width: 157
+      hide: false
+      pinned: null
+      sort: null
+      sortIndex: null
+      aggFunc: Metric total
+      rowGroup: false
+      rowGroupIndex: null
+      pivot: false
+      pivotIndex: null
+      flex: 1
+    sortModel: []
+    filterModel: {}
+    metricSqlExpressions:
+      count: COUNT(*)
+      '%count': COUNT(*)
+      opportunity_id: opportunity_id
+      OPPORTUNITY_ID: opportunity_id
+      lead_id: lead_id
+      LEAD_ID: lead_id
+      customer_id: customer_id
+      CUSTOMER_ID: customer_id
+      rep_id: rep_id
+      REP_ID: rep_id
+      stage: stage
+      STAGE: stage
+      amount: amount
+      AMOUNT: amount
+      seats: seats
+      SEATS: seats
+      plan: plan
+      PLAN: plan
+      created_at: created_at
+      CREATED_AT: created_at
+      expected_close_date: expected_close_date
+      EXPECTED_CLOSE_DATE: expected_close_date
+      actual_close_date: actual_close_date
+      ACTUAL_CLOSE_DATE: actual_close_date
+      closed_won: closed_won
+      CLOSED_WON: closed_won
+      loss_reason: loss_reason
+      LOSS_REASON: loss_reason
+      competitor: competitor
+      COMPETITOR: competitor
+      days_in_pipeline: days_in_pipeline
+      DAYS_IN_PIPELINE: days_in_pipeline
+      rep_name: rep_name
+      REP_NAME: rep_name
+      rep_team: rep_team
+      REP_TEAM: rep_team
+      rep_region: rep_region
+      REP_REGION: rep_region
+    pagination:
+      page: 0
+      pageSize: 100
+  comparison_type: values
+  extra_form_data: {}
+  dashboards:
+  - 17
+query_context: '{"datasource": {"id": 76, "type": "table"}, "force": false, "queries":
+  [{"filters": [{"col": "stage", "op": "NOT IN", "val": ["closed_won", "closed_lost"]},
+  {"col": "created_at", "op": "TEMPORAL_RANGE", "val": "No filter"}], "extras": {"having":
+  "", "where": ""}, "applied_time_extras": {}, "columns": ["rep_name", "stage", "expected_close_date"],
+  "metrics": [{"aggregate": "SUM", "column": {"column_name": "amount"}, "datasourceWarning":
+  false, "expressionType": "SIMPLE", "hasCustomLabel": true, "label": "Amount", "optionName":
+  "metric_amount", "sqlExpression": null}], "orderby": [[{"aggregate": "SUM", "column":
+  {"column_name": "amount"}, "datasourceWarning": false, "expressionType": "SIMPLE",
+  "hasCustomLabel": true, "label": "Amount", "optionName": "metric_amount", "sqlExpression":
+  null}, false]], "annotation_layers": [], "row_limit": 1000, "series_limit": 0, "group_others_when_limit_reached":
+  false, "order_desc": true, "url_params": {}, "custom_params": {}, "custom_form_data":
+  {}, "post_processing": [], "time_offsets": []}], "form_data": {"datasource": "76__table",
+  "viz_type": "ag-grid-table", "slice_id": 200, "matrixify_enable_horizontal_layout":
+  false, "matrixify_show_column_headers": true, "matrixify_mode_columns": "metrics",
+  "matrixify_dimension_selection_mode_columns": "members", "matrixify_dimension_columns":
+  {"dimension": "", "values": []}, "matrixify_topn_value_columns": 10, "matrixify_topn_order_columns":
+  "desc", "matrixify_enable_vertical_layout": false, "matrixify_show_row_labels":
+  true, "matrixify_mode_rows": "dimensions", "matrixify_dimension_selection_mode_rows":
+  "members", "matrixify_dimension_rows": {"dimension": "", "values": []}, "matrixify_topn_value_rows":
+  10, "matrixify_topn_order_rows": "desc", "matrixify_row_height": 300, "matrixify_fit_columns_dynamically":
+  true, "matrixify_charts_per_row": 4, "matrixify_cell_title_template": "", "query_mode":
+  "aggregate", "groupby": ["rep_name", "stage", "expected_close_date"], "temporal_columns_lookup":
+  {"created_at": true, "expected_close_date": true, "actual_close_date": true}, "metrics":
+  [{"aggregate": "SUM", "column": {"column_name": "amount"}, "datasourceWarning":
+  false, "expressionType": "SIMPLE", "hasCustomLabel": true, "label": "Amount", "optionName":
+  "metric_amount", "sqlExpression": null}], "all_columns": ["rep_name", "customer_id",
+  "stage", "expected_close_date"], "percent_metrics": [], "adhoc_filters": [{"clause":
+  "WHERE", "comparator": ["closed_won", "closed_lost"], "expressionType": "SIMPLE",
+  "operator": "NOT IN", "subject": "stage"}, {"clause": "WHERE", "subject": "created_at",
+  "operator": "TEMPORAL_RANGE", "comparator": "No filter", "expressionType": "SIMPLE"}],
+  "order_by_cols": [], "row_limit": 1000, "order_desc": true, "show_totals": false,
+  "table_timestamp_format": "smart_date", "include_search": true, "allow_render_html":
+  true, "show_raw_record_totals": false, "column_config": {"expected_close_date":
+  {"d3TimeFormat": "%Y-%m-%d"}}, "show_cell_bars": true, "align_pn": false, "color_pn":
+  true, "comparison_color_enabled": false, "comparison_color_scheme": "Green", "conditional_formatting":
+  [], "table_state": {"columnState": [{"colId": "rep_name", "width": 157, "hide":
+  false, "pinned": null, "sort": null, "sortIndex": null, "aggFunc": null, "rowGroup":
+  false, "rowGroupIndex": null, "pivot": false, "pivotIndex": null, "flex": 1}, {"colId":
+  "stage", "width": 157, "hide": false, "pinned": null, "sort": null, "sortIndex":
+  null, "aggFunc": null, "rowGroup": false, "rowGroupIndex": null, "pivot": false,
+  "pivotIndex": null, "flex": 1}, {"colId": "expected_close_date", "width": 156, "hide":
+  false, "pinned": null, "sort": null, "sortIndex": null, "aggFunc": null, "rowGroup":
+  false, "rowGroupIndex": null, "pivot": false, "pivotIndex": null, "flex": 1}, {"colId":
+  "Amount", "width": 157, "hide": false, "pinned": null, "sort": null, "sortIndex":
+  null, "aggFunc": "Metric total", "rowGroup": false, "rowGroupIndex": null, "pivot":
+  false, "pivotIndex": null, "flex": 1}], "sortModel": [], "filterModel": {}, "metricSqlExpressions":
+  {"count": "COUNT(*)", "%count": "COUNT(*)", "opportunity_id": "opportunity_id",
+  "OPPORTUNITY_ID": "opportunity_id", "lead_id": "lead_id", "LEAD_ID": "lead_id",
+  "customer_id": "customer_id", "CUSTOMER_ID": "customer_id", "rep_id": "rep_id",
+  "REP_ID": "rep_id", "stage": "stage", "STAGE": "stage", "amount": "amount", "AMOUNT":
+  "amount", "seats": "seats", "SEATS": "seats", "plan": "plan", "PLAN": "plan", "created_at":
+  "created_at", "CREATED_AT": "created_at", "expected_close_date": "expected_close_date",
+  "EXPECTED_CLOSE_DATE": "expected_close_date", "actual_close_date": "actual_close_date",
+  "ACTUAL_CLOSE_DATE": "actual_close_date", "closed_won": "closed_won", "CLOSED_WON":
+  "closed_won", "loss_reason": "loss_reason", "LOSS_REASON": "loss_reason", "competitor":
+  "competitor", "COMPETITOR": "competitor", "days_in_pipeline": "days_in_pipeline",
+  "DAYS_IN_PIPELINE": "days_in_pipeline", "rep_name": "rep_name", "REP_NAME": "rep_name",
+  "rep_team": "rep_team", "REP_TEAM": "rep_team", "rep_region": "rep_region", "REP_REGION":
+  "rep_region"}, "pagination": {"page": 0, "pageSize": 100}}, "comparison_type": "values",
+  "extra_form_data": {}, "dashboards": [17], "force": false, "result_format": "json",
+  "result_type": "full"}, "result_format": "json", "result_type": "full"}'
+cache_timeout: null
+uuid: 1efd3a05-15b8-4ad4-a365-2d3d91047ff0
+version: 1.0.0
+dataset_uuid: 2d3c4c3c-71b3-4735-b07d-9f1fac273db8
+tags: []

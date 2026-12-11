@@ -1,0 +1,118 @@
+table_name: Workaroo - Pipeline Funnel
+main_dttm_col: null
+currency_code_column: null
+description: Number and value of open and closed deals at each pipeline stage, for
+  a funnel chart. Built on workaroo_opportunities.
+default_endpoint: null
+offset: 0
+cache_timeout: null
+catalog: preset_qa
+schema: public
+sql: 'SELECT ''All Pipeline'' AS stage, 1 AS sort_order, COUNT(*) AS deals, SUM(amount)
+  AS value
+
+  FROM workaroo_opportunities
+
+  UNION ALL
+
+  SELECT ''Demo+'', 2, COUNT(*), SUM(amount)
+
+  FROM workaroo_opportunities WHERE stage IN (''demo'', ''evaluation'', ''negotiation'',
+  ''closed_won'')
+
+  UNION ALL
+
+  SELECT ''Evaluation+'', 3, COUNT(*), SUM(amount)
+
+  FROM workaroo_opportunities WHERE stage IN (''evaluation'', ''negotiation'', ''closed_won'')
+
+  UNION ALL
+
+  SELECT ''Negotiation+'', 4, COUNT(*), SUM(amount)
+
+  FROM workaroo_opportunities WHERE stage IN (''negotiation'', ''closed_won'')
+
+  UNION ALL
+
+  SELECT ''Closed Won'', 5, COUNT(*), SUM(amount)
+
+  FROM workaroo_opportunities WHERE stage = ''closed_won'''
+params: null
+template_params: null
+filter_select_enabled: true
+fetch_values_predicate: null
+extra: null
+normalize_columns: false
+always_filter_main_dttm: false
+folders: null
+uuid: e488c5d5-e5f1-4e20-b192-5a94d6d738e1
+metrics:
+- metric_name: count
+  verbose_name: COUNT(*)
+  metric_type: count
+  expression: COUNT(*)
+  description: Number of rows.
+  d3format: null
+  currency: null
+  extra: null
+  warning_text: null
+  uuid: cea2738b-7533-4a7f-b329-9517ad914fd7
+columns:
+- column_name: deals
+  verbose_name: null
+  is_dttm: false
+  is_active: true
+  type: LONGINTEGER
+  advanced_data_type: null
+  groupby: true
+  filterable: true
+  expression: null
+  description: Number of deals at this stage.
+  python_date_format: null
+  datetime_format: null
+  extra: null
+  uuid: 0d8c087d-a6a9-4c20-8765-0a4d9c2751f9
+- column_name: value
+  verbose_name: null
+  is_dttm: false
+  is_active: true
+  type: DECIMAL
+  advanced_data_type: null
+  groupby: true
+  filterable: true
+  expression: null
+  description: Total deal value at this stage in US dollars.
+  python_date_format: null
+  datetime_format: null
+  extra: null
+  uuid: c6277357-6964-4d52-939b-0860a7964658
+- column_name: stage
+  verbose_name: null
+  is_dttm: false
+  is_active: true
+  type: STRING
+  advanced_data_type: null
+  groupby: true
+  filterable: true
+  expression: null
+  description: Funnel or pipeline stage.
+  python_date_format: null
+  datetime_format: null
+  extra: null
+  uuid: 6ca3fb13-41b1-4503-b821-94baae9b9696
+- column_name: sort_order
+  verbose_name: null
+  is_dttm: false
+  is_active: true
+  type: INTEGER
+  advanced_data_type: null
+  groupby: true
+  filterable: true
+  expression: null
+  description: Stage position, for sorting the funnel.
+  python_date_format: null
+  datetime_format: null
+  extra: null
+  uuid: 2159a525-e485-4f58-9459-8dfa56067459
+version: 1.0.0
+database_uuid: a2dc77af-e654-49bb-b321-40f6b559a1ee

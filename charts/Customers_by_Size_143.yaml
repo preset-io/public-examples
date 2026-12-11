@@ -1,0 +1,168 @@
+slice_name: Customers by Size
+description: null
+certified_by: null
+certification_details: null
+viz_type: echarts_timeseries_bar
+params:
+  datasource: 53__table
+  viz_type: echarts_timeseries_bar
+  slice_id: 143
+  matrixify_enable_horizontal_layout: false
+  matrixify_show_column_headers: true
+  matrixify_mode_columns: metrics
+  matrixify_dimension_selection_mode_columns: members
+  matrixify_dimension_columns:
+    dimension: ''
+    values: []
+  matrixify_topn_value_columns: 10
+  matrixify_topn_order_columns: desc
+  matrixify_enable_vertical_layout: false
+  matrixify_show_row_labels: true
+  matrixify_mode_rows: dimensions
+  matrixify_dimension_selection_mode_rows: members
+  matrixify_dimension_rows:
+    dimension: ''
+    values: []
+  matrixify_topn_value_rows: 10
+  matrixify_topn_order_rows: desc
+  matrixify_row_height: 300
+  matrixify_fit_columns_dynamically: true
+  matrixify_charts_per_row: 4
+  matrixify_cell_title_template: ''
+  x_axis:
+    expressionType: SQL
+    label: Company Size
+    sqlExpression: "CASE employee_count_range\n  WHEN '1-10' THEN 'Startup (1-10)'\n\
+      \  WHEN '11-50' THEN 'Small Business (11-50)'\n  WHEN '51-200' THEN 'Mid-Market\
+      \ (51-200)'\n  WHEN '201-1000' THEN 'Large (201-1000)'\n  WHEN '1000+' THEN\
+      \ 'Enterprise (1000+)'\nEND"
+  xAxisForceCategorical: false
+  x_axis_sort: Company Size
+  x_axis_sort_asc: false
+  metrics:
+  - aggregate: COUNT
+    column:
+      column_name: customer_id
+    datasourceWarning: false
+    expressionType: SIMPLE
+    hasCustomLabel: true
+    label: Customers
+    optionName: metric_customer_id
+    sqlExpression: null
+  groupby: []
+  adhoc_filters:
+  - clause: WHERE
+    comparator: churned
+    expressionType: SIMPLE
+    operator: '!='
+    subject: current_plan
+  - clause: WHERE
+    comparator: No filter
+    expressionType: SIMPLE
+    operator: TEMPORAL_RANGE
+    subject: created_at
+  group_others_when_limit_reached: false
+  order_desc: true
+  row_limit: 10000
+  truncate_metric: true
+  show_empty_columns: true
+  comparison_type: values
+  annotation_layers: []
+  forecastEnabled: false
+  forecastPeriods: 10
+  forecastInterval: 0.8
+  orientation: vertical
+  x_axis_title: ''
+  x_axis_title_margin: 0
+  y_axis_title: ''
+  y_axis_title_margin: 15
+  y_axis_title_position: Left
+  sort_series_type: sum
+  sort_series_ascending: false
+  color_scheme: presetColors
+  time_shift_color: true
+  show_value: false
+  only_total: true
+  percentage_threshold: 0
+  minorTicks: false
+  zoomable: false
+  show_legend: false
+  x_axis_time_format: smart_date
+  xAxisLabelRotation: 0
+  xAxisLabelInterval: auto
+  y_axis_format: SMART_NUMBER
+  logAxis: false
+  minorSplitLine: false
+  truncateYAxis: false
+  y_axis_bounds:
+  - null
+  - null
+  truncateXAxis: true
+  force_max_interval: false
+  rich_tooltip: true
+  showTooltipTotal: true
+  showTooltipPercentage: false
+  tooltipSortByMetric: false
+  tooltipTimeFormat: smart_date
+  extra_form_data: {}
+  dashboards:
+  - 11
+query_context: '{"datasource": {"id": 53, "type": "table"}, "force": false, "queries":
+  [{"filters": [{"col": "current_plan", "op": "!=", "val": "churned"}, {"col": "created_at",
+  "op": "TEMPORAL_RANGE", "val": "No filter"}], "extras": {"having": "", "where":
+  ""}, "applied_time_extras": {}, "columns": [{"columnType": "BASE_AXIS", "expressionType":
+  "SQL", "label": "Company Size", "sqlExpression": "CASE employee_count_range\n  WHEN
+  ''1-10'' THEN ''Startup (1-10)''\n  WHEN ''11-50'' THEN ''Small Business (11-50)''\n  WHEN
+  ''51-200'' THEN ''Mid-Market (51-200)''\n  WHEN ''201-1000'' THEN ''Large (201-1000)''\n  WHEN
+  ''1000+'' THEN ''Enterprise (1000+)''\nEND"}], "metrics": [{"aggregate": "COUNT",
+  "column": {"column_name": "customer_id"}, "datasourceWarning": false, "expressionType":
+  "SIMPLE", "hasCustomLabel": true, "label": "Customers", "optionName": "metric_customer_id",
+  "sqlExpression": null}], "orderby": [[{"aggregate": "COUNT", "column": {"column_name":
+  "customer_id"}, "datasourceWarning": false, "expressionType": "SIMPLE", "hasCustomLabel":
+  true, "label": "Customers", "optionName": "metric_customer_id", "sqlExpression":
+  null}, false]], "annotation_layers": [], "row_limit": 10000, "series_columns": [],
+  "series_limit": 0, "group_others_when_limit_reached": false, "order_desc": true,
+  "url_params": {}, "custom_params": {}, "custom_form_data": {}, "time_offsets": [],
+  "post_processing": [{"operation": "pivot", "options": {"index": ["Company Size"],
+  "columns": [], "aggregates": {"Customers": {"operator": "mean"}}, "drop_missing_columns":
+  false}}, {"operation": "sort", "options": {"is_sort_index": true, "ascending": false}},
+  {"operation": "flatten"}]}], "form_data": {"datasource": "53__table", "viz_type":
+  "echarts_timeseries_bar", "slice_id": 143, "matrixify_enable_horizontal_layout":
+  false, "matrixify_show_column_headers": true, "matrixify_mode_columns": "metrics",
+  "matrixify_dimension_selection_mode_columns": "members", "matrixify_dimension_columns":
+  {"dimension": "", "values": []}, "matrixify_topn_value_columns": 10, "matrixify_topn_order_columns":
+  "desc", "matrixify_enable_vertical_layout": false, "matrixify_show_row_labels":
+  true, "matrixify_mode_rows": "dimensions", "matrixify_dimension_selection_mode_rows":
+  "members", "matrixify_dimension_rows": {"dimension": "", "values": []}, "matrixify_topn_value_rows":
+  10, "matrixify_topn_order_rows": "desc", "matrixify_row_height": 300, "matrixify_fit_columns_dynamically":
+  true, "matrixify_charts_per_row": 4, "matrixify_cell_title_template": "", "x_axis":
+  {"expressionType": "SQL", "label": "Company Size", "sqlExpression": "CASE employee_count_range\n  WHEN
+  ''1-10'' THEN ''Startup (1-10)''\n  WHEN ''11-50'' THEN ''Small Business (11-50)''\n  WHEN
+  ''51-200'' THEN ''Mid-Market (51-200)''\n  WHEN ''201-1000'' THEN ''Large (201-1000)''\n  WHEN
+  ''1000+'' THEN ''Enterprise (1000+)''\nEND"}, "xAxisForceCategorical": false, "x_axis_sort":
+  "Company Size", "x_axis_sort_asc": false, "metrics": [{"aggregate": "COUNT", "column":
+  {"column_name": "customer_id"}, "datasourceWarning": false, "expressionType": "SIMPLE",
+  "hasCustomLabel": true, "label": "Customers", "optionName": "metric_customer_id",
+  "sqlExpression": null}], "groupby": [], "adhoc_filters": [{"clause": "WHERE", "comparator":
+  "churned", "expressionType": "SIMPLE", "operator": "!=", "subject": "current_plan"},
+  {"clause": "WHERE", "comparator": "No filter", "expressionType": "SIMPLE", "operator":
+  "TEMPORAL_RANGE", "subject": "created_at"}], "group_others_when_limit_reached":
+  false, "order_desc": true, "row_limit": 10000, "truncate_metric": true, "show_empty_columns":
+  true, "comparison_type": "values", "annotation_layers": [], "forecastEnabled": false,
+  "forecastPeriods": 10, "forecastInterval": 0.8, "orientation": "vertical", "x_axis_title":
+  "", "x_axis_title_margin": 0, "y_axis_title": "", "y_axis_title_margin": 15, "y_axis_title_position":
+  "Left", "sort_series_type": "sum", "sort_series_ascending": false, "color_scheme":
+  "presetColors", "time_shift_color": true, "show_value": false, "only_total": true,
+  "percentage_threshold": 0, "minorTicks": false, "zoomable": false, "show_legend":
+  false, "x_axis_time_format": "smart_date", "xAxisLabelRotation": 0, "xAxisLabelInterval":
+  "auto", "y_axis_format": "SMART_NUMBER", "logAxis": false, "minorSplitLine": false,
+  "truncateYAxis": false, "y_axis_bounds": [null, null], "truncateXAxis": true, "force_max_interval":
+  false, "rich_tooltip": true, "showTooltipTotal": true, "showTooltipPercentage":
+  false, "tooltipSortByMetric": false, "tooltipTimeFormat": "smart_date", "extra_form_data":
+  {}, "dashboards": [11], "force": false, "result_format": "json", "result_type":
+  "full"}, "result_format": "json", "result_type": "full"}'
+cache_timeout: null
+uuid: 0da3887a-19e8-49f4-8f02-ef73e93b3c0d
+version: 1.0.0
+dataset_uuid: 2739226a-114e-45da-a0b2-28501f0bc42f
+tags: []

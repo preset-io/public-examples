@@ -1,0 +1,49 @@
+slice_name: Engagement by Plan
+description: null
+certified_by: null
+certification_details: null
+viz_type: echarts_timeseries_bar
+params:
+  viz_type: echarts_timeseries_bar
+  metrics:
+  - aggregate: AVG
+    column:
+      column_name: total_events
+    expressionType: SIMPLE
+    label: AVG(total_events)
+    optionName: metric_total_events
+    sqlExpression: null
+    hasCustomLabel: false
+    datasourceWarning: false
+  x_axis: current_plan
+  x_axis_sort_series_type: name
+  x_axis_sort_series_ascending: true
+  time_grain_sqla: null
+  granularity_sqla: null
+query_context: '{"datasource": {"id": 78, "type": "table"}, "force": false, "queries":
+  [{"granularity": null, "filters": [], "extras": {"time_grain_sqla": null, "having":
+  "", "where": ""}, "applied_time_extras": {}, "columns": [{"timeGrain": null, "columnType":
+  "BASE_AXIS", "sqlExpression": "current_plan", "label": "current_plan", "expressionType":
+  "SQL", "isColumnReference": true}], "metrics": [{"aggregate": "AVG", "column": {"column_name":
+  "total_events"}, "datasourceWarning": false, "expressionType": "SIMPLE", "hasCustomLabel":
+  false, "label": "AVG(total_events)", "optionName": "metric_total_events", "sqlExpression":
+  null}], "orderby": [[{"aggregate": "AVG", "column": {"column_name": "total_events"},
+  "datasourceWarning": false, "expressionType": "SIMPLE", "hasCustomLabel": false,
+  "label": "AVG(total_events)", "optionName": "metric_total_events", "sqlExpression":
+  null}, false]], "annotation_layers": [], "series_limit": 0, "group_others_when_limit_reached":
+  false, "order_desc": true, "url_params": {}, "custom_params": {}, "custom_form_data":
+  {}, "time_offsets": [], "post_processing": [{"operation": "pivot", "options": {"index":
+  ["current_plan"], "columns": [], "aggregates": {"AVG(total_events)": {"operator":
+  "mean"}}, "drop_missing_columns": true}}, {"operation": "flatten"}]}], "form_data":
+  {"datasource": "78__table", "granularity_sqla": null, "metrics": [{"aggregate":
+  "AVG", "column": {"column_name": "total_events"}, "datasourceWarning": false, "expressionType":
+  "SIMPLE", "hasCustomLabel": false, "label": "AVG(total_events)", "optionName": "metric_total_events",
+  "sqlExpression": null}], "slice_id": 336, "time_grain_sqla": null, "viz_type": "echarts_timeseries_bar",
+  "x_axis": "current_plan", "x_axis_sort_series_ascending": true, "x_axis_sort_series_type":
+  "name", "force": false, "result_format": "json", "result_type": "full"}, "result_format":
+  "json", "result_type": "full"}'
+cache_timeout: null
+uuid: 763644d4-e3c6-46ec-b581-0628ad462eaf
+version: 1.0.0
+dataset_uuid: 7bc62f3a-b7a7-40c0-ac1a-ce42ffa5a997
+tags: []

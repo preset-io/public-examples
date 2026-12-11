@@ -1,0 +1,121 @@
+table_name: Workaroo - User Retention Cohorts
+main_dttm_col: cohort_month
+currency_code_column: null
+description: Monthly signup cohorts with the share of users still active N months
+  after signup. Built on workaroo_users and workaroo_daily_user_activity.
+default_endpoint: null
+offset: 0
+cache_timeout: null
+catalog: preset_qa
+schema: public
+sql: "WITH cohorts AS (\n    SELECT \n        user_id,\n        DATE_TRUNC('month',\
+  \ created_at::date)::date AS cohort_month\n    FROM workaroo_users\n    WHERE activated_at\
+  \ IS NOT NULL AND activated_at::text != 'NULL'\n),\ncohort_sizes AS (\n    SELECT\
+  \ \n        cohort_month,\n        COUNT(DISTINCT user_id) AS cohort_size\n    FROM\
+  \ cohorts\n    GROUP BY cohort_month\n),\nactivity AS (\n    SELECT DISTINCT \n\
+  \        user_id, \n        DATE_TRUNC('month', date::date)::date AS active_month\n\
+  \    FROM workaroo_daily_user_activity\n),\ncohort_activity AS (\n    SELECT \n\
+  \        c.cohort_month,\n        c.user_id,\n        a.active_month,\n        (EXTRACT(YEAR\
+  \ FROM a.active_month) - EXTRACT(YEAR FROM c.cohort_month))::int * 12 +\n      \
+  \  (EXTRACT(MONTH FROM a.active_month) - EXTRACT(MONTH FROM c.cohort_month))::int\
+  \ AS months_since_signup\n    FROM cohorts c\n    INNER JOIN activity a ON c.user_id\
+  \ = a.user_id AND a.active_month >= c.cohort_month\n)\nSELECT \n    ca.cohort_month,\n\
+  \    ca.months_since_signup,\n    cs.cohort_size,\n    COUNT(DISTINCT ca.user_id)\
+  \ AS active_users,\n    ROUND(COUNT(DISTINCT ca.user_id)::numeric / cs.cohort_size,\
+  \ 3) AS retention_rate\nFROM cohort_activity ca\nJOIN cohort_sizes cs ON ca.cohort_month\
+  \ = cs.cohort_month\nWHERE ca.months_since_signup >= 0\nGROUP BY ca.cohort_month,\
+  \ ca.months_since_signup, cs.cohort_size\nORDER BY ca.cohort_month, ca.months_since_signup"
+params: null
+template_params: null
+filter_select_enabled: true
+fetch_values_predicate: null
+extra: null
+normalize_columns: false
+always_filter_main_dttm: false
+folders: null
+uuid: 40d49a0c-9ae0-4afe-8733-a6014ae7e061
+metrics:
+- metric_name: count
+  verbose_name: COUNT(*)
+  metric_type: count
+  expression: COUNT(*)
+  description: Number of rows.
+  d3format: null
+  currency: null
+  extra: null
+  warning_text: null
+  uuid: f709d0c5-5ff1-4da3-b497-afc1de749d33
+columns:
+- column_name: retention_rate
+  verbose_name: null
+  is_dttm: false
+  is_active: true
+  type: DECIMAL
+  advanced_data_type: null
+  groupby: true
+  filterable: true
+  expression: null
+  description: Share of the cohort active in that month (0-1).
+  python_date_format: null
+  datetime_format: null
+  extra: null
+  uuid: 9bd240e6-2753-4387-a0a8-de0eb3a80511
+- column_name: active_users
+  verbose_name: null
+  is_dttm: false
+  is_active: true
+  type: LONGINTEGER
+  advanced_data_type: null
+  groupby: true
+  filterable: true
+  expression: null
+  description: Number of the customer's users active that day.
+  python_date_format: null
+  datetime_format: null
+  extra: null
+  uuid: c4cc6a4c-cad7-4e8a-91c2-390933e0422d
+- column_name: cohort_size
+  verbose_name: null
+  is_dttm: false
+  is_active: true
+  type: LONGINTEGER
+  advanced_data_type: null
+  groupby: true
+  filterable: true
+  expression: null
+  description: Users in the signup cohort.
+  python_date_format: null
+  datetime_format: null
+  extra: null
+  uuid: d882a76c-228f-4df4-8cc9-6575ed0337ac
+- column_name: cohort_month
+  verbose_name: null
+  is_dttm: true
+  is_active: true
+  type: DATE
+  advanced_data_type: null
+  groupby: true
+  filterable: true
+  expression: date_trunc('month', "cohort_month" + make_interval(days => (floor((CURRENT_DATE
+    - DATE '2026-12-31') / 7.0) * 7)::int))
+  description: Month the users signed up (their cohort).
+  python_date_format: null
+  datetime_format: null
+  extra: null
+  uuid: 3abe17fe-3b6a-49f6-884a-6df3c17dd28e
+- column_name: months_since_signup
+  verbose_name: null
+  is_dttm: false
+  is_active: true
+  type: INTEGER
+  advanced_data_type: null
+  groupby: true
+  filterable: true
+  expression: null
+  description: Months after signup.
+  python_date_format: null
+  datetime_format: null
+  extra: null
+  uuid: c588d487-db4a-442b-a763-d736abef6a2f
+version: 1.0.0
+database_uuid: a2dc77af-e654-49bb-b321-40f6b559a1ee

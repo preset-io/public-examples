@@ -1,0 +1,60 @@
+slice_name: Pipeline Value Over Time
+description: null
+certified_by: null
+certification_details: null
+viz_type: echarts_area
+params:
+  viz_type: echarts_area
+  metrics:
+  - aggregate: SUM
+    column:
+      column_name: amount
+    expressionType: SIMPLE
+    label: SUM(amount)
+    optionName: metric_amount
+    sqlExpression: null
+    hasCustomLabel: false
+    datasourceWarning: false
+  x_axis: created_at
+  time_grain_sqla: P1M
+  groupby:
+  - stage
+  adhoc_filters:
+  - clause: WHERE
+    expressionType: SIMPLE
+    subject: stage
+    operator: NOT IN
+    comparator:
+    - closed_won
+    - closed_lost
+  stack: Stack
+query_context: '{"datasource": {"id": 0, "type": "table"}, "force": false, "queries":
+  [{"extras": {"having": "", "where": "", "time_grain_sqla": "P1M"}, "applied_time_extras":
+  {}, "annotation_layers": [], "series_limit": 0, "group_others_when_limit_reached":
+  false, "order_desc": true, "url_params": {}, "custom_params": {}, "custom_form_data":
+  {}, "time_offsets": [], "filters": [{"col": "created_at", "op": "TEMPORAL_RANGE",
+  "val": "No filter"}, {"col": "stage", "op": "NOT IN", "val": ["closed_won", "closed_lost"]}],
+  "row_limit": 10000, "series_columns": ["stage"], "metrics": [{"aggregate": "SUM",
+  "column": {"column_name": "amount"}, "expressionType": "SIMPLE", "label": "SUM(amount)",
+  "optionName": "metric_amount", "sqlExpression": null, "hasCustomLabel": false, "datasourceWarning":
+  false}], "orderby": [[{"aggregate": "SUM", "column": {"column_name": "amount"},
+  "expressionType": "SIMPLE", "label": "SUM(amount)", "optionName": "metric_amount",
+  "sqlExpression": null, "hasCustomLabel": false, "datasourceWarning": false}, false]],
+  "columns": [{"timeGrain": "P1M", "columnType": "BASE_AXIS", "sqlExpression": "created_at",
+  "label": "created_at", "expressionType": "SQL", "isColumnReference": true}, "stage"],
+  "post_processing": [{"operation": "pivot", "options": {"index": ["created_at"],
+  "columns": ["stage"], "aggregates": {"SUM(amount)": {"operator": "mean"}}, "drop_missing_columns":
+  false}}, {"operation": "rename", "options": {"columns": {"SUM(amount)": null}, "level":
+  0, "inplace": true}}, {"operation": "flatten"}]}], "form_data": {"viz_type": "echarts_area",
+  "metrics": [{"aggregate": "SUM", "column": {"column_name": "amount"}, "expressionType":
+  "SIMPLE", "label": "SUM(amount)", "optionName": "metric_amount", "sqlExpression":
+  null, "hasCustomLabel": false, "datasourceWarning": false}], "x_axis": "created_at",
+  "time_grain_sqla": "P1M", "groupby": ["stage"], "adhoc_filters": [{"clause": "WHERE",
+  "expressionType": "SIMPLE", "subject": "stage", "operator": "NOT IN", "comparator":
+  ["closed_won", "closed_lost"]}], "stack": "Stack"}, "result_format": "json", "result_type":
+  "full"}'
+cache_timeout: null
+uuid: 015c2a68-ca62-4cf7-affb-ae068111e12e
+version: 1.0.0
+dataset_uuid: 31d6572c-55c5-487c-afe6-01deddc15601
+tags: []

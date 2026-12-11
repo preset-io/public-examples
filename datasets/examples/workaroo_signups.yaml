@@ -1,0 +1,191 @@
+table_name: workaroo_signups
+main_dttm_col: signed_up_at
+currency_code_column: null
+description: Product signups with marketing attribution (source, medium, campaign,
+  landing page) and whether the signup converted to a paid plan. One row per signup.
+default_endpoint: null
+offset: 0
+cache_timeout: null
+catalog: null
+schema: public
+sql: null
+params: null
+template_params: null
+filter_select_enabled: true
+fetch_values_predicate: null
+extra: null
+normalize_columns: false
+always_filter_main_dttm: false
+folders: null
+uuid: efaf498a-79c0-481c-979c-568be1a29614
+metrics:
+- metric_name: count
+  verbose_name: COUNT(*)
+  metric_type: count
+  expression: COUNT(*)
+  description: Number of rows.
+  d3format: null
+  currency: null
+  extra: null
+  warning_text: null
+  uuid: e5753bb2-6852-4290-b6c0-515ffb49a7e1
+columns:
+- column_name: signed_up_at
+  verbose_name: null
+  is_dttm: true
+  is_active: true
+  type: TIMESTAMP WITHOUT TIME ZONE
+  advanced_data_type: null
+  groupby: true
+  filterable: true
+  expression: '"signed_up_at" + make_interval(days => (floor((CURRENT_DATE - DATE
+    ''2026-12-31'') / 7.0) * 7)::int)'
+  description: When the user signed up.
+  python_date_format: null
+  datetime_format: null
+  extra: null
+  uuid: 2337916a-bbc5-4c7f-9020-52b44b0c6084
+- column_name: converted_at
+  verbose_name: null
+  is_dttm: true
+  is_active: true
+  type: TIMESTAMP WITHOUT TIME ZONE
+  advanced_data_type: null
+  groupby: true
+  filterable: true
+  expression: '"converted_at" + make_interval(days => (floor((CURRENT_DATE - DATE
+    ''2026-12-31'') / 7.0) * 7)::int)'
+  description: When the signup converted to paid.
+  python_date_format: null
+  datetime_format: null
+  extra: null
+  uuid: 9f81fdf0-79ca-4133-9d13-9da539f71a52
+- column_name: days_to_conversion
+  verbose_name: null
+  is_dttm: false
+  is_active: true
+  type: DOUBLE PRECISION
+  advanced_data_type: null
+  groupby: true
+  filterable: true
+  expression: ''
+  description: Days from signup to paid conversion.
+  python_date_format: null
+  datetime_format: null
+  extra: null
+  uuid: 59e84204-99c6-4ad7-966d-02408cf0e63e
+- column_name: source
+  verbose_name: null
+  is_dttm: false
+  is_active: true
+  type: TEXT
+  advanced_data_type: null
+  groupby: true
+  filterable: true
+  expression: ''
+  description: Traffic source of the signup (google, linkedin, direct, etc.).
+  python_date_format: null
+  datetime_format: null
+  extra: null
+  uuid: db4d68f5-7140-40d4-a90e-2e60fe79969d
+- column_name: campaign
+  verbose_name: null
+  is_dttm: false
+  is_active: true
+  type: TEXT
+  advanced_data_type: null
+  groupby: true
+  filterable: true
+  expression: ''
+  description: Marketing campaign that drove the signup (empty if none).
+  python_date_format: null
+  datetime_format: null
+  extra: null
+  uuid: 635c6708-0a81-4e1f-901f-c3b5d55e1bfc
+- column_name: medium
+  verbose_name: null
+  is_dttm: false
+  is_active: true
+  type: TEXT
+  advanced_data_type: null
+  groupby: true
+  filterable: true
+  expression: ''
+  description: Marketing medium (cpc, email, referral, none).
+  python_date_format: null
+  datetime_format: null
+  extra: null
+  uuid: 1dfd4563-0afd-4772-a9f5-096d209f81d7
+- column_name: user_id
+  verbose_name: null
+  is_dttm: false
+  is_active: true
+  type: BIGINT
+  advanced_data_type: null
+  groupby: true
+  filterable: true
+  expression: ''
+  description: Workaroo user ID (joins to workaroo_users).
+  python_date_format: null
+  datetime_format: null
+  extra: null
+  uuid: 9d840b7b-ea4f-428d-a33f-e9293009247c
+- column_name: landing_page
+  verbose_name: null
+  is_dttm: false
+  is_active: true
+  type: TEXT
+  advanced_data_type: null
+  groupby: true
+  filterable: true
+  expression: ''
+  description: Website page where the visitor signed up.
+  python_date_format: null
+  datetime_format: null
+  extra: null
+  uuid: 8cf4ac1d-b1a0-4c61-9d18-5d5017b471c7
+- column_name: customer_id
+  verbose_name: null
+  is_dttm: false
+  is_active: true
+  type: BIGINT
+  advanced_data_type: null
+  groupby: true
+  filterable: true
+  expression: ''
+  description: Workaroo customer account ID (joins to workaroo_customers).
+  python_date_format: null
+  datetime_format: null
+  extra: null
+  uuid: 3b3c7126-dbd1-499c-b8c0-565d4d2146b9
+- column_name: signup_id
+  verbose_name: null
+  is_dttm: false
+  is_active: true
+  type: BIGINT
+  advanced_data_type: null
+  groupby: true
+  filterable: true
+  expression: ''
+  description: Signup ID.
+  python_date_format: null
+  datetime_format: null
+  extra: null
+  uuid: f3c4e70f-5b89-48ca-bde4-819ff8951486
+- column_name: converted_to_paid
+  verbose_name: null
+  is_dttm: false
+  is_active: true
+  type: BOOLEAN
+  advanced_data_type: null
+  groupby: true
+  filterable: true
+  expression: ''
+  description: Whether the signup converted to a paid plan.
+  python_date_format: null
+  datetime_format: null
+  extra: null
+  uuid: c444bd66-e92e-4294-83cf-14561ce4f17c
+version: 1.0.0
+database_uuid: a2dc77af-e654-49bb-b321-40f6b559a1ee
+data: https://raw.githubusercontent.com/preset-io/public-examples/master/data/workaroo_signups.csv.gz

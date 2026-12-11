@@ -1,0 +1,138 @@
+slice_name: Users by Platform
+description: null
+certified_by: null
+certification_details: null
+viz_type: pie
+params:
+  datasource: 83__table
+  viz_type: pie
+  slice_id: 102
+  matrixify_enable_horizontal_layout: false
+  matrixify_show_column_headers: true
+  matrixify_mode_columns: metrics
+  matrixify_dimension_selection_mode_columns: members
+  matrixify_dimension_columns:
+    dimension: ''
+    values: []
+  matrixify_topn_value_columns: 10
+  matrixify_topn_order_columns: desc
+  matrixify_enable_vertical_layout: false
+  matrixify_show_row_labels: true
+  matrixify_mode_rows: dimensions
+  matrixify_dimension_selection_mode_rows: members
+  matrixify_dimension_rows:
+    dimension: ''
+    values: []
+  matrixify_topn_value_rows: 10
+  matrixify_topn_order_rows: desc
+  matrixify_row_height: 300
+  matrixify_fit_columns_dynamically: true
+  matrixify_charts_per_row: 4
+  matrixify_cell_title_template: ''
+  groupby:
+  - platform
+  metric:
+    aggregate: COUNT_DISTINCT
+    column:
+      advanced_data_type: null
+      certification_details: null
+      certified_by: null
+      column_name: user_id
+      description: null
+      expression: null
+      filterable: true
+      groupby: true
+      id: 803
+      is_certified: false
+      is_dttm: false
+      python_date_format: null
+      type: INTEGER
+      type_generic: 0
+      uuid: 1a41883a-3cb0-47de-a107-2aa6ab582450
+      verbose_name: null
+      warning_markdown: null
+    datasourceWarning: false
+    expressionType: SIMPLE
+    hasCustomLabel: false
+    label: COUNT_DISTINCT(user_id)
+    optionName: metric_tj6dxpdx5da_9fxakhvfu2u
+    sqlExpression: null
+  adhoc_filters:
+  - clause: WHERE
+    comparator: No filter
+    expressionType: SIMPLE
+    operator: TEMPORAL_RANGE
+    subject: date
+  row_limit: 100
+  sort_by_metric: true
+  color_scheme: presetColors
+  show_labels_threshold: 5
+  threshold_for_other: 0
+  show_legend: true
+  legendType: scroll
+  legendOrientation: top
+  label_type: key_percent
+  number_format: SMART_NUMBER
+  date_format: smart_date
+  show_labels: true
+  labels_outside: true
+  label_line: false
+  show_total: false
+  outerRadius: 65
+  donut: true
+  innerRadius: 30
+  extra_form_data: {}
+  dashboards:
+  - 11
+query_context: '{"datasource": {"id": 83, "type": "table"}, "force": false, "queries":
+  [{"filters": [{"col": "date", "op": "TEMPORAL_RANGE", "val": "No filter"}], "extras":
+  {"having": "", "where": ""}, "applied_time_extras": {}, "columns": ["platform"],
+  "metrics": [{"aggregate": "COUNT_DISTINCT", "column": {"advanced_data_type": null,
+  "certification_details": null, "certified_by": null, "column_name": "user_id", "description":
+  null, "expression": null, "filterable": true, "groupby": true, "id": 803, "is_certified":
+  false, "is_dttm": false, "python_date_format": null, "type": "INTEGER", "type_generic":
+  0, "uuid": "1a41883a-3cb0-47de-a107-2aa6ab582450", "verbose_name": null, "warning_markdown":
+  null}, "datasourceWarning": false, "expressionType": "SIMPLE", "hasCustomLabel":
+  false, "label": "COUNT_DISTINCT(user_id)", "optionName": "metric_tj6dxpdx5da_9fxakhvfu2u",
+  "sqlExpression": null}], "orderby": [[{"aggregate": "COUNT_DISTINCT", "column":
+  {"advanced_data_type": null, "certification_details": null, "certified_by": null,
+  "column_name": "user_id", "description": null, "expression": null, "filterable":
+  true, "groupby": true, "id": 803, "is_certified": false, "is_dttm": false, "python_date_format":
+  null, "type": "INTEGER", "type_generic": 0, "uuid": "1a41883a-3cb0-47de-a107-2aa6ab582450",
+  "verbose_name": null, "warning_markdown": null}, "datasourceWarning": false, "expressionType":
+  "SIMPLE", "hasCustomLabel": false, "label": "COUNT_DISTINCT(user_id)", "optionName":
+  "metric_tj6dxpdx5da_9fxakhvfu2u", "sqlExpression": null}, false]], "annotation_layers":
+  [], "row_limit": 100, "series_limit": 0, "group_others_when_limit_reached": false,
+  "order_desc": true, "url_params": {}, "custom_params": {}, "custom_form_data": {},
+  "post_processing": [{"operation": "contribution", "options": {"columns": ["COUNT_DISTINCT(user_id)"],
+  "rename_columns": ["COUNT_DISTINCT(user_id)__contribution"]}}]}], "form_data": {"datasource":
+  "83__table", "viz_type": "pie", "slice_id": 102, "matrixify_enable_horizontal_layout":
+  false, "matrixify_show_column_headers": true, "matrixify_mode_columns": "metrics",
+  "matrixify_dimension_selection_mode_columns": "members", "matrixify_dimension_columns":
+  {"dimension": "", "values": []}, "matrixify_topn_value_columns": 10, "matrixify_topn_order_columns":
+  "desc", "matrixify_enable_vertical_layout": false, "matrixify_show_row_labels":
+  true, "matrixify_mode_rows": "dimensions", "matrixify_dimension_selection_mode_rows":
+  "members", "matrixify_dimension_rows": {"dimension": "", "values": []}, "matrixify_topn_value_rows":
+  10, "matrixify_topn_order_rows": "desc", "matrixify_row_height": 300, "matrixify_fit_columns_dynamically":
+  true, "matrixify_charts_per_row": 4, "matrixify_cell_title_template": "", "groupby":
+  ["platform"], "metric": {"aggregate": "COUNT_DISTINCT", "column": {"advanced_data_type":
+  null, "certification_details": null, "certified_by": null, "column_name": "user_id",
+  "description": null, "expression": null, "filterable": true, "groupby": true, "id":
+  803, "is_certified": false, "is_dttm": false, "python_date_format": null, "type":
+  "INTEGER", "type_generic": 0, "uuid": "1a41883a-3cb0-47de-a107-2aa6ab582450", "verbose_name":
+  null, "warning_markdown": null}, "datasourceWarning": false, "expressionType": "SIMPLE",
+  "hasCustomLabel": false, "label": "COUNT_DISTINCT(user_id)", "optionName": "metric_tj6dxpdx5da_9fxakhvfu2u",
+  "sqlExpression": null}, "adhoc_filters": [{"clause": "WHERE", "comparator": "No
+  filter", "expressionType": "SIMPLE", "operator": "TEMPORAL_RANGE", "subject": "date"}],
+  "row_limit": 100, "sort_by_metric": true, "color_scheme": "presetColors", "show_labels_threshold":
+  5, "threshold_for_other": 0, "show_legend": true, "legendType": "scroll", "legendOrientation":
+  "top", "label_type": "key_percent", "number_format": "SMART_NUMBER", "date_format":
+  "smart_date", "show_labels": true, "labels_outside": true, "label_line": false,
+  "show_total": false, "outerRadius": 65, "donut": true, "innerRadius": 30, "extra_form_data":
+  {}, "dashboards": [11], "force": false, "result_format": "json", "result_type":
+  "full"}, "result_format": "json", "result_type": "full"}'
+cache_timeout: null
+uuid: 3e75c71c-0196-4ed4-90bb-60e9540eb742
+version: 1.0.0
+dataset_uuid: c5539cea-adeb-4112-95ef-74e802fa66b3
+tags: []

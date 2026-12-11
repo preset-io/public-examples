@@ -1,0 +1,136 @@
+slice_name: Activity Heatmap (Hour x Day of Week)
+description: null
+certified_by: null
+certification_details: null
+viz_type: heatmap_v2
+params:
+  datasource: 81__table
+  viz_type: heatmap_v2
+  slice_id: 101
+  matrixify_enable_horizontal_layout: false
+  matrixify_show_column_headers: true
+  matrixify_mode_columns: metrics
+  matrixify_dimension_selection_mode_columns: members
+  matrixify_dimension_columns:
+    dimension: ''
+    values: []
+  matrixify_topn_value_columns: 10
+  matrixify_topn_order_columns: desc
+  matrixify_enable_vertical_layout: false
+  matrixify_show_row_labels: true
+  matrixify_mode_rows: dimensions
+  matrixify_dimension_selection_mode_rows: members
+  matrixify_dimension_rows:
+    dimension: ''
+    values: []
+  matrixify_topn_value_rows: 10
+  matrixify_topn_order_rows: desc
+  matrixify_row_height: 300
+  matrixify_fit_columns_dynamically: true
+  matrixify_charts_per_row: 4
+  matrixify_cell_title_template: ''
+  x_axis: hour_of_day
+  groupby:
+  - day_of_week
+  metric:
+    aggregate: SUM
+    column:
+      advanced_data_type: null
+      changed_on: '2026-02-06T23:26:54.958764'
+      column_name: total_events
+      created_on: '2026-02-06T23:26:54.958761'
+      description: null
+      expression: null
+      extra: null
+      filterable: true
+      groupby: true
+      id: 1396
+      is_active: true
+      is_dttm: false
+      python_date_format: null
+      type: DECIMAL
+      type_generic: 0
+      uuid: 15b196ba-65f9-4735-b610-2412fbcb0b18
+      verbose_name: null
+    datasourceWarning: false
+    expressionType: SIMPLE
+    hasCustomLabel: false
+    label: SUM(total_events)
+    optionName: metric_bq6x5dxvfyj_zgn7bltxtcs
+    sqlExpression: null
+  adhoc_filters: []
+  row_limit: 10000
+  sort_x_axis: alpha_asc
+  sort_y_axis: value_asc
+  normalize_across: heatmap
+  legend_type: continuous
+  linear_color_scheme: superset_seq_1
+  border_color:
+    a: 1
+    b: 0
+    g: 0
+    r: 0
+  border_width: 0
+  xscale_interval: -1
+  yscale_interval: -1
+  left_margin: auto
+  bottom_margin: auto
+  value_bounds:
+  - null
+  - null
+  y_axis_format: SMART_NUMBER
+  x_axis_time_format: smart_date
+  xAxisLabelRotation: 0
+  show_legend: true
+  show_percentage: true
+  show_values: true
+  normalized: false
+  extra_form_data: {}
+  dashboards:
+  - 11
+query_context: '{"datasource": {"id": 81, "type": "table"}, "force": false, "queries":
+  [{"filters": [], "extras": {"having": "", "where": ""}, "applied_time_extras": {},
+  "columns": [{"columnType": "BASE_AXIS", "sqlExpression": "hour_of_day", "label":
+  "hour_of_day", "expressionType": "SQL", "isColumnReference": true}, "day_of_week"],
+  "metrics": [{"aggregate": "SUM", "column": {"advanced_data_type": null, "changed_on":
+  "2026-02-06T23:26:54.958764", "column_name": "total_events", "created_on": "2026-02-06T23:26:54.958761",
+  "description": null, "expression": null, "extra": null, "filterable": true, "groupby":
+  true, "id": 1396, "is_active": true, "is_dttm": false, "python_date_format": null,
+  "type": "DECIMAL", "type_generic": 0, "uuid": "15b196ba-65f9-4735-b610-2412fbcb0b18",
+  "verbose_name": null}, "datasourceWarning": false, "expressionType": "SIMPLE", "hasCustomLabel":
+  false, "label": "SUM(total_events)", "optionName": "metric_bq6x5dxvfyj_zgn7bltxtcs",
+  "sqlExpression": null}], "orderby": [["hour_of_day", true], ["SUM(total_events)",
+  true]], "annotation_layers": [], "row_limit": 10000, "series_limit": 0, "group_others_when_limit_reached":
+  false, "order_desc": true, "url_params": {}, "custom_params": {}, "custom_form_data":
+  {}, "post_processing": [{"operation": "rank", "options": {"metric": "SUM(total_events)"}}]}],
+  "form_data": {"datasource": "81__table", "viz_type": "heatmap_v2", "slice_id": 101,
+  "matrixify_enable_horizontal_layout": false, "matrixify_show_column_headers": true,
+  "matrixify_mode_columns": "metrics", "matrixify_dimension_selection_mode_columns":
+  "members", "matrixify_dimension_columns": {"dimension": "", "values": []}, "matrixify_topn_value_columns":
+  10, "matrixify_topn_order_columns": "desc", "matrixify_enable_vertical_layout":
+  false, "matrixify_show_row_labels": true, "matrixify_mode_rows": "dimensions", "matrixify_dimension_selection_mode_rows":
+  "members", "matrixify_dimension_rows": {"dimension": "", "values": []}, "matrixify_topn_value_rows":
+  10, "matrixify_topn_order_rows": "desc", "matrixify_row_height": 300, "matrixify_fit_columns_dynamically":
+  true, "matrixify_charts_per_row": 4, "matrixify_cell_title_template": "", "x_axis":
+  "hour_of_day", "groupby": ["day_of_week"], "metric": {"aggregate": "SUM", "column":
+  {"advanced_data_type": null, "changed_on": "2026-02-06T23:26:54.958764", "column_name":
+  "total_events", "created_on": "2026-02-06T23:26:54.958761", "description": null,
+  "expression": null, "extra": null, "filterable": true, "groupby": true, "id": 1396,
+  "is_active": true, "is_dttm": false, "python_date_format": null, "type": "DECIMAL",
+  "type_generic": 0, "uuid": "15b196ba-65f9-4735-b610-2412fbcb0b18", "verbose_name":
+  null}, "datasourceWarning": false, "expressionType": "SIMPLE", "hasCustomLabel":
+  false, "label": "SUM(total_events)", "optionName": "metric_bq6x5dxvfyj_zgn7bltxtcs",
+  "sqlExpression": null}, "adhoc_filters": [], "row_limit": 10000, "sort_x_axis":
+  "alpha_asc", "sort_y_axis": "value_asc", "normalize_across": "heatmap", "legend_type":
+  "continuous", "linear_color_scheme": "superset_seq_1", "border_color": {"a": 1,
+  "b": 0, "g": 0, "r": 0}, "border_width": 0, "xscale_interval": -1, "yscale_interval":
+  -1, "left_margin": "auto", "bottom_margin": "auto", "value_bounds": [null, null],
+  "y_axis_format": "SMART_NUMBER", "x_axis_time_format": "smart_date", "xAxisLabelRotation":
+  0, "show_legend": true, "show_percentage": true, "show_values": true, "normalized":
+  false, "extra_form_data": {}, "dashboards": [11], "force": false, "result_format":
+  "json", "result_type": "full"}, "result_format": "json", "result_type": "full"}'
+cache_timeout: null
+uuid: 638194b8-b4c2-4b45-acac-9d57135eafef
+version: 1.0.0
+dataset_uuid: 7d1b700a-fda7-42d6-83f2-d22cc4a30bdd
+tags: []

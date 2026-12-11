@@ -1,0 +1,238 @@
+slice_name: Recent Feedback
+description: null
+certified_by: null
+certification_details: null
+viz_type: ag-grid-table
+params:
+  datasource: 77__table
+  viz_type: ag-grid-table
+  slice_id: 330
+  matrixify_enable_horizontal_layout: false
+  matrixify_show_column_headers: true
+  matrixify_mode_columns: metrics
+  matrixify_dimension_selection_mode_columns: members
+  matrixify_dimension_columns:
+    dimension: ''
+    values: []
+  matrixify_topn_value_columns: 10
+  matrixify_topn_order_columns: desc
+  matrixify_enable_vertical_layout: false
+  matrixify_show_row_labels: true
+  matrixify_mode_rows: dimensions
+  matrixify_dimension_selection_mode_rows: members
+  matrixify_dimension_rows:
+    dimension: ''
+    values: []
+  matrixify_topn_value_rows: 10
+  matrixify_topn_order_rows: desc
+  matrixify_row_height: 300
+  matrixify_fit_columns_dynamically: true
+  matrixify_charts_per_row: 4
+  matrixify_cell_title_template: ''
+  query_mode: raw
+  groupby:
+  - customer_name
+  - sent_at
+  - current_plan
+  temporal_columns_lookup:
+    sent_at: true
+    responded_at: true
+  metrics:
+  - aggregate: AVG
+    column:
+      column_name: score
+    datasourceWarning: false
+    expressionType: SIMPLE
+    hasCustomLabel: true
+    label: Avg Score
+    optionName: metric_score
+    sqlExpression: null
+  all_columns:
+  - customer_name
+  - sent_at
+  - current_plan
+  - feedback_text
+  percent_metrics: []
+  adhoc_filters:
+  - expressionType: SIMPLE
+    subject: sent_at
+    operator: TEMPORAL_RANGE
+    comparator: No filter
+    clause: WHERE
+    sqlExpression: null
+    isExtra: false
+    isNew: false
+    datasourceWarning: false
+    filterOptionName: filter_x56sk13y45h_sqtgqzsp78n
+  - expressionType: SIMPLE
+    subject: feedback_text
+    operator: IS NOT NULL
+    operatorId: IS_NOT_NULL
+    clause: WHERE
+    sqlExpression: null
+    isExtra: false
+    isNew: false
+    datasourceWarning: false
+    filterOptionName: filter_7k48xle39kl_x6l6j2l51u
+  order_by_cols: []
+  row_limit: 1000
+  order_desc: true
+  show_totals: false
+  table_timestamp_format: smart_date
+  include_search: true
+  allow_render_html: true
+  show_raw_record_totals: false
+  show_cell_bars: true
+  align_pn: false
+  color_pn: true
+  comparison_color_enabled: false
+  comparison_color_scheme: Green
+  table_state:
+    columnState:
+    - colId: customer_name
+      width: 138
+      hide: false
+      pinned: null
+      sort: null
+      sortIndex: null
+      aggFunc: null
+      rowGroup: false
+      rowGroupIndex: null
+      pivot: false
+      pivotIndex: null
+      flex: 1
+    - colId: sent_at
+      width: 138
+      hide: false
+      pinned: null
+      sort: desc
+      sortIndex: 0
+      aggFunc: null
+      rowGroup: false
+      rowGroupIndex: null
+      pivot: false
+      pivotIndex: null
+      flex: 1
+    - colId: current_plan
+      width: 138
+      hide: false
+      pinned: null
+      sort: null
+      sortIndex: null
+      aggFunc: null
+      rowGroup: false
+      rowGroupIndex: null
+      pivot: false
+      pivotIndex: null
+      flex: 1
+    - colId: feedback_text
+      width: 200
+      hide: false
+      pinned: null
+      sort: null
+      sortIndex: null
+      aggFunc: null
+      rowGroup: false
+      rowGroupIndex: null
+      pivot: false
+      pivotIndex: null
+      flex: null
+    sortModel:
+    - colId: sent_at
+      sort: desc
+      sortIndex: 0
+    filterModel: {}
+    metricSqlExpressions:
+      count: COUNT(*)
+      '%count': COUNT(*)
+      survey_id: survey_id
+      SURVEY_ID: survey_id
+      customer_id: customer_id
+      CUSTOMER_ID: customer_id
+      user_id: user_id
+      USER_ID: user_id
+      sent_at: sent_at
+      SENT_AT: sent_at
+      responded_at: responded_at
+      RESPONDED_AT: responded_at
+      score: score
+      SCORE: score
+      feedback_text: feedback_text
+      FEEDBACK_TEXT: feedback_text
+      customer_name: customer_name
+      CUSTOMER_NAME: customer_name
+      current_plan: current_plan
+      CURRENT_PLAN: current_plan
+      region: region
+      REGION: region
+      industry_name: industry_name
+      INDUSTRY_NAME: industry_name
+      nps_category: nps_category
+      NPS_CATEGORY: nps_category
+    pagination:
+      page: 0
+      pageSize: 100
+  comparison_type: values
+  extra_form_data: {}
+  dashboards:
+  - 25
+query_context: '{"datasource": {"id": 77, "type": "table"}, "force": false, "queries":
+  [{"filters": [{"col": "sent_at", "op": "TEMPORAL_RANGE", "val": "No filter"}, {"col":
+  "feedback_text", "op": "IS NOT NULL"}], "extras": {"having": "", "where": ""}, "applied_time_extras":
+  {}, "columns": ["customer_name", "sent_at", "current_plan", "feedback_text"], "orderby":
+  [], "annotation_layers": [], "row_limit": 1000, "series_limit": 0, "group_others_when_limit_reached":
+  false, "order_desc": true, "url_params": {}, "custom_params": {}, "custom_form_data":
+  {}, "post_processing": [], "time_offsets": []}], "form_data": {"datasource": "77__table",
+  "viz_type": "ag-grid-table", "slice_id": 330, "matrixify_enable_horizontal_layout":
+  false, "matrixify_show_column_headers": true, "matrixify_mode_columns": "metrics",
+  "matrixify_dimension_selection_mode_columns": "members", "matrixify_dimension_columns":
+  {"dimension": "", "values": []}, "matrixify_topn_value_columns": 10, "matrixify_topn_order_columns":
+  "desc", "matrixify_enable_vertical_layout": false, "matrixify_show_row_labels":
+  true, "matrixify_mode_rows": "dimensions", "matrixify_dimension_selection_mode_rows":
+  "members", "matrixify_dimension_rows": {"dimension": "", "values": []}, "matrixify_topn_value_rows":
+  10, "matrixify_topn_order_rows": "desc", "matrixify_row_height": 300, "matrixify_fit_columns_dynamically":
+  true, "matrixify_charts_per_row": 4, "matrixify_cell_title_template": "", "query_mode":
+  "raw", "groupby": ["customer_name", "sent_at", "current_plan"], "temporal_columns_lookup":
+  {"sent_at": true, "responded_at": true}, "metrics": [{"aggregate": "AVG", "column":
+  {"column_name": "score"}, "datasourceWarning": false, "expressionType": "SIMPLE",
+  "hasCustomLabel": true, "label": "Avg Score", "optionName": "metric_score", "sqlExpression":
+  null}], "all_columns": ["customer_name", "sent_at", "current_plan", "feedback_text"],
+  "percent_metrics": [], "adhoc_filters": [{"expressionType": "SIMPLE", "subject":
+  "sent_at", "operator": "TEMPORAL_RANGE", "comparator": "No filter", "clause": "WHERE",
+  "sqlExpression": null, "isExtra": false, "isNew": false, "datasourceWarning": false,
+  "filterOptionName": "filter_x56sk13y45h_sqtgqzsp78n"}, {"expressionType": "SIMPLE",
+  "subject": "feedback_text", "operator": "IS NOT NULL", "operatorId": "IS_NOT_NULL",
+  "clause": "WHERE", "sqlExpression": null, "isExtra": false, "isNew": false, "datasourceWarning":
+  false, "filterOptionName": "filter_7k48xle39kl_x6l6j2l51u"}], "order_by_cols": [],
+  "row_limit": 1000, "order_desc": true, "show_totals": false, "table_timestamp_format":
+  "smart_date", "include_search": true, "allow_render_html": true, "show_raw_record_totals":
+  false, "show_cell_bars": true, "align_pn": false, "color_pn": true, "comparison_color_enabled":
+  false, "comparison_color_scheme": "Green", "table_state": {"columnState": [{"colId":
+  "customer_name", "width": 138, "hide": false, "pinned": null, "sort": null, "sortIndex":
+  null, "aggFunc": null, "rowGroup": false, "rowGroupIndex": null, "pivot": false,
+  "pivotIndex": null, "flex": 1}, {"colId": "sent_at", "width": 138, "hide": false,
+  "pinned": null, "sort": "desc", "sortIndex": 0, "aggFunc": null, "rowGroup": false,
+  "rowGroupIndex": null, "pivot": false, "pivotIndex": null, "flex": 1}, {"colId":
+  "current_plan", "width": 138, "hide": false, "pinned": null, "sort": null, "sortIndex":
+  null, "aggFunc": null, "rowGroup": false, "rowGroupIndex": null, "pivot": false,
+  "pivotIndex": null, "flex": 1}, {"colId": "feedback_text", "width": 200, "hide":
+  false, "pinned": null, "sort": null, "sortIndex": null, "aggFunc": null, "rowGroup":
+  false, "rowGroupIndex": null, "pivot": false, "pivotIndex": null, "flex": null}],
+  "sortModel": [{"colId": "sent_at", "sort": "desc", "sortIndex": 0}], "filterModel":
+  {}, "metricSqlExpressions": {"count": "COUNT(*)", "%count": "COUNT(*)", "survey_id":
+  "survey_id", "SURVEY_ID": "survey_id", "customer_id": "customer_id", "CUSTOMER_ID":
+  "customer_id", "user_id": "user_id", "USER_ID": "user_id", "sent_at": "sent_at",
+  "SENT_AT": "sent_at", "responded_at": "responded_at", "RESPONDED_AT": "responded_at",
+  "score": "score", "SCORE": "score", "feedback_text": "feedback_text", "FEEDBACK_TEXT":
+  "feedback_text", "customer_name": "customer_name", "CUSTOMER_NAME": "customer_name",
+  "current_plan": "current_plan", "CURRENT_PLAN": "current_plan", "region": "region",
+  "REGION": "region", "industry_name": "industry_name", "INDUSTRY_NAME": "industry_name",
+  "nps_category": "nps_category", "NPS_CATEGORY": "nps_category"}, "pagination": {"page":
+  0, "pageSize": 100}}, "comparison_type": "values", "extra_form_data": {}, "dashboards":
+  [25], "force": false, "result_format": "json", "result_type": "full", "include_time":
+  false}, "result_format": "json", "result_type": "full"}'
+cache_timeout: null
+uuid: 1998af2a-a9da-45fb-95e3-2b8ba652bcd5
+version: 1.0.0
+dataset_uuid: d75e23d0-d639-4d9a-8e84-f49c2cdadd18
+tags: []

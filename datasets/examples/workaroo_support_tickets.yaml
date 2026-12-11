@@ -1,0 +1,192 @@
+table_name: workaroo_support_tickets
+main_dttm_col: created_at
+currency_code_column: null
+description: Customer support tickets with priority, category, status, response/resolution
+  times, CSAT and escalation. One row per ticket.
+default_endpoint: null
+offset: 0
+cache_timeout: null
+catalog: null
+schema: public
+sql: null
+params: null
+template_params: null
+filter_select_enabled: true
+fetch_values_predicate: null
+extra: null
+normalize_columns: false
+always_filter_main_dttm: false
+folders: null
+uuid: fc99528c-17c3-45e9-a88b-ea30a002daf4
+metrics:
+- metric_name: count
+  verbose_name: COUNT(*)
+  metric_type: count
+  expression: COUNT(*)
+  description: Number of rows.
+  d3format: null
+  currency: null
+  extra: null
+  warning_text: null
+  uuid: 0d4c78ab-27fe-4e34-b7fd-d6129b0bdff5
+columns:
+- column_name: created_at
+  verbose_name: null
+  is_dttm: true
+  is_active: true
+  type: TIMESTAMP WITHOUT TIME ZONE
+  advanced_data_type: null
+  groupby: true
+  filterable: true
+  expression: '"created_at" + make_interval(days => (floor((CURRENT_DATE - DATE ''2026-12-31'')
+    / 7.0) * 7)::int)'
+  description: When the ticket was opened.
+  python_date_format: null
+  datetime_format: null
+  extra: null
+  uuid: 14556950-e0f0-4357-ab28-6c0be9e7d320
+- column_name: resolved_at
+  verbose_name: null
+  is_dttm: true
+  is_active: true
+  type: TIMESTAMP WITHOUT TIME ZONE
+  advanced_data_type: null
+  groupby: true
+  filterable: true
+  expression: '"resolved_at" + make_interval(days => (floor((CURRENT_DATE - DATE ''2026-12-31'')
+    / 7.0) * 7)::int)'
+  description: When the ticket was resolved (empty if open).
+  python_date_format: null
+  datetime_format: null
+  extra: null
+  uuid: a270a531-8114-4bde-aee4-ef2935e9f46a
+- column_name: first_response_at
+  verbose_name: null
+  is_dttm: true
+  is_active: true
+  type: TIMESTAMP WITHOUT TIME ZONE
+  advanced_data_type: null
+  groupby: true
+  filterable: true
+  expression: '"first_response_at" + make_interval(days => (floor((CURRENT_DATE -
+    DATE ''2026-12-31'') / 7.0) * 7)::int)'
+  description: When support first responded.
+  python_date_format: null
+  datetime_format: null
+  extra: null
+  uuid: 81917cfe-37d2-4b9e-aada-baecfa067c75
+- column_name: csat_score
+  verbose_name: null
+  is_dttm: false
+  is_active: true
+  type: DOUBLE PRECISION
+  advanced_data_type: null
+  groupby: true
+  filterable: true
+  expression: ''
+  description: Customer satisfaction rating for the ticket (1-5).
+  python_date_format: null
+  datetime_format: null
+  extra: null
+  uuid: d24f70f0-5f0a-401e-8d66-ec4b6f04bff8
+- column_name: customer_id
+  verbose_name: null
+  is_dttm: false
+  is_active: true
+  type: BIGINT
+  advanced_data_type: null
+  groupby: true
+  filterable: true
+  expression: ''
+  description: Workaroo customer account ID (joins to workaroo_customers).
+  python_date_format: null
+  datetime_format: null
+  extra: null
+  uuid: 59641046-c457-406b-b0bb-729231323f00
+- column_name: status
+  verbose_name: null
+  is_dttm: false
+  is_active: true
+  type: TEXT
+  advanced_data_type: null
+  groupby: true
+  filterable: true
+  expression: ''
+  description: Ticket status (open or resolved).
+  python_date_format: null
+  datetime_format: null
+  extra: null
+  uuid: 0e17a81a-d201-42c4-b38e-eaac20201e35
+- column_name: user_id
+  verbose_name: null
+  is_dttm: false
+  is_active: true
+  type: BIGINT
+  advanced_data_type: null
+  groupby: true
+  filterable: true
+  expression: ''
+  description: Workaroo user ID (joins to workaroo_users).
+  python_date_format: null
+  datetime_format: null
+  extra: null
+  uuid: cb50aab1-3180-4666-bd0d-b8b4a640cca5
+- column_name: category
+  verbose_name: null
+  is_dttm: false
+  is_active: true
+  type: TEXT
+  advanced_data_type: null
+  groupby: true
+  filterable: true
+  expression: ''
+  description: Ticket category.
+  python_date_format: null
+  datetime_format: null
+  extra: null
+  uuid: 6efd606b-bc50-4619-b560-7e8558d60f6e
+- column_name: priority
+  verbose_name: null
+  is_dttm: false
+  is_active: true
+  type: TEXT
+  advanced_data_type: null
+  groupby: true
+  filterable: true
+  expression: ''
+  description: Ticket priority.
+  python_date_format: null
+  datetime_format: null
+  extra: null
+  uuid: 9815e106-a33d-48eb-a704-1770fd97ae34
+- column_name: ticket_id
+  verbose_name: null
+  is_dttm: false
+  is_active: true
+  type: BIGINT
+  advanced_data_type: null
+  groupby: true
+  filterable: true
+  expression: ''
+  description: Support ticket ID.
+  python_date_format: null
+  datetime_format: null
+  extra: null
+  uuid: 7bc8b4de-5422-4b2d-9dc7-5a0fee404727
+- column_name: escalated
+  verbose_name: null
+  is_dttm: false
+  is_active: true
+  type: BOOLEAN
+  advanced_data_type: null
+  groupby: true
+  filterable: true
+  expression: ''
+  description: Whether the ticket was escalated.
+  python_date_format: null
+  datetime_format: null
+  extra: null
+  uuid: 7941f4ca-27d5-401b-a2ca-217fbc4dbd8f
+version: 1.0.0
+database_uuid: a2dc77af-e654-49bb-b321-40f6b559a1ee
+data: https://raw.githubusercontent.com/preset-io/public-examples/master/data/workaroo_support_tickets.csv.gz

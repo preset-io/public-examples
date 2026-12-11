@@ -1,0 +1,138 @@
+table_name: Workaroo - Monthly Headcount
+main_dttm_col: month
+currency_code_column: null
+description: Month-by-month employee headcount, new hires and terminations (voluntary
+  and involuntary). Built on workaroo_employees.
+default_endpoint: null
+offset: 0
+cache_timeout: null
+catalog: preset_qa
+schema: public
+sql: "WITH months AS (\n    SELECT generate_series(\n        '2023-01-01'::date,\n\
+  \        '2026-12-01'::date,\n        '1 month'::interval\n    )::date AS month_start\n\
+  )\nSELECT\n    m.month_start AS month,\n    COUNT(*) FILTER (\n        WHERE e.hire_date\
+  \ <= (m.month_start + INTERVAL '1 month' - INTERVAL '1 day')::date\n        AND\
+  \ (e.termination_date IS NULL OR e.termination_date::date > (m.month_start + INTERVAL\
+  \ '1 month' - INTERVAL '1 day')::date)\n    ) AS headcount,\n    COUNT(*) FILTER\
+  \ (\n        WHERE e.hire_date >= m.month_start\n        AND e.hire_date <= (m.month_start\
+  \ + INTERVAL '1 month' - INTERVAL '1 day')::date\n    ) AS new_hires,\n    COUNT(*)\
+  \ FILTER (\n        WHERE e.termination_date IS NOT NULL\n        AND e.termination_date::date\
+  \ >= m.month_start\n        AND e.termination_date::date <= (m.month_start + INTERVAL\
+  \ '1 month' - INTERVAL '1 day')::date\n    ) AS terminations,\n    COUNT(*) FILTER\
+  \ (\n        WHERE e.termination_date IS NOT NULL\n        AND e.termination_type\
+  \ = 'voluntary'\n        AND e.termination_date::date >= m.month_start\n       \
+  \ AND e.termination_date::date <= (m.month_start + INTERVAL '1 month' - INTERVAL\
+  \ '1 day')::date\n    ) AS voluntary_terms,\n    COUNT(*) FILTER (\n        WHERE\
+  \ e.termination_date IS NOT NULL\n        AND e.termination_type = 'involuntary'\n\
+  \        AND e.termination_date::date >= m.month_start\n        AND e.termination_date::date\
+  \ <= (m.month_start + INTERVAL '1 month' - INTERVAL '1 day')::date\n    ) AS involuntary_terms\n\
+  FROM months m\nCROSS JOIN workaroo_employees e\nGROUP BY m.month_start\nORDER BY\
+  \ m.month_start"
+params: null
+template_params: null
+filter_select_enabled: true
+fetch_values_predicate: null
+extra: null
+normalize_columns: false
+always_filter_main_dttm: false
+folders: null
+uuid: 2ed37a90-8afb-4667-83b5-95add6f4ea7f
+metrics:
+- metric_name: count
+  verbose_name: COUNT(*)
+  metric_type: count
+  expression: COUNT(*)
+  description: Number of rows.
+  d3format: null
+  currency: null
+  extra: null
+  warning_text: null
+  uuid: b1eed31b-b0a0-49f1-aa27-e75ef01f9db2
+columns:
+- column_name: new_hires
+  verbose_name: null
+  is_dttm: false
+  is_active: true
+  type: LONGINTEGER
+  advanced_data_type: null
+  groupby: true
+  filterable: true
+  expression: null
+  description: Employees hired during the month.
+  python_date_format: null
+  datetime_format: null
+  extra: null
+  uuid: fee240c3-0320-4d37-8574-e9d8d09865ca
+- column_name: terminations
+  verbose_name: null
+  is_dttm: false
+  is_active: true
+  type: LONGINTEGER
+  advanced_data_type: null
+  groupby: true
+  filterable: true
+  expression: null
+  description: Employees who left during the month.
+  python_date_format: null
+  datetime_format: null
+  extra: null
+  uuid: af51025b-7780-427e-9bbd-c32d4204b823
+- column_name: voluntary_terms
+  verbose_name: null
+  is_dttm: false
+  is_active: true
+  type: LONGINTEGER
+  advanced_data_type: null
+  groupby: true
+  filterable: true
+  expression: null
+  description: Voluntary departures during the month.
+  python_date_format: null
+  datetime_format: null
+  extra: null
+  uuid: 1bf55b7a-bfc8-4394-8976-000582b4ecdf
+- column_name: headcount
+  verbose_name: null
+  is_dttm: false
+  is_active: true
+  type: LONGINTEGER
+  advanced_data_type: null
+  groupby: true
+  filterable: true
+  expression: null
+  description: Employees at the end of the month.
+  python_date_format: null
+  datetime_format: null
+  extra: null
+  uuid: fe286beb-13ac-4076-a248-b5412e0561cd
+- column_name: involuntary_terms
+  verbose_name: null
+  is_dttm: false
+  is_active: true
+  type: LONGINTEGER
+  advanced_data_type: null
+  groupby: true
+  filterable: true
+  expression: null
+  description: Involuntary departures during the month.
+  python_date_format: null
+  datetime_format: null
+  extra: null
+  uuid: 92654739-e862-4651-912f-59351fcee2d1
+- column_name: month
+  verbose_name: null
+  is_dttm: true
+  is_active: true
+  type: DATE
+  advanced_data_type: null
+  groupby: true
+  filterable: true
+  expression: date_trunc('month', "month" + make_interval(days => (floor((CURRENT_DATE
+    - DATE '2026-12-31') / 7.0) * 7)::int))
+  description: Month.
+  python_date_format: null
+  datetime_format: null
+  extra: null
+  uuid: 3f69fa7e-1aec-4552-9455-e931686429a1
+version: 1.0.0
+database_uuid: a2dc77af-e654-49bb-b321-40f6b559a1ee

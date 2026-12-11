@@ -1,0 +1,116 @@
+slice_name: Loss Reasons
+description: null
+certified_by: null
+certification_details: null
+viz_type: pie
+params:
+  datasource: 59__table
+  viz_type: pie
+  slice_id: 190
+  matrixify_enable_horizontal_layout: false
+  matrixify_show_column_headers: true
+  matrixify_mode_columns: metrics
+  matrixify_dimension_selection_mode_columns: members
+  matrixify_dimension_columns:
+    dimension: ''
+    values: []
+  matrixify_topn_value_columns: 10
+  matrixify_topn_order_columns: desc
+  matrixify_enable_vertical_layout: false
+  matrixify_show_row_labels: true
+  matrixify_mode_rows: dimensions
+  matrixify_dimension_selection_mode_rows: members
+  matrixify_dimension_rows:
+    dimension: ''
+    values: []
+  matrixify_topn_value_rows: 10
+  matrixify_topn_order_rows: desc
+  matrixify_row_height: 300
+  matrixify_fit_columns_dynamically: true
+  matrixify_charts_per_row: 4
+  matrixify_cell_title_template: ''
+  groupby:
+  - loss_reason
+  metric:
+    aggregate: COUNT
+    column:
+      column_name: opportunity_id
+    datasourceWarning: false
+    expressionType: SIMPLE
+    hasCustomLabel: false
+    label: COUNT(opportunity_id)
+    optionName: metric_opportunity_id
+    sqlExpression: null
+  adhoc_filters:
+  - clause: WHERE
+    comparator: closed_lost
+    expressionType: SIMPLE
+    operator: ==
+    subject: stage
+  - clause: WHERE
+    subject: created_at
+    operator: TEMPORAL_RANGE
+    comparator: No filter
+    expressionType: SIMPLE
+  row_limit: 100
+  sort_by_metric: true
+  color_scheme: presetColors
+  show_labels_threshold: 5
+  threshold_for_other: 0
+  show_legend: true
+  legendType: scroll
+  legendOrientation: top
+  label_type: key
+  number_format: SMART_NUMBER
+  date_format: smart_date
+  show_labels: true
+  labels_outside: true
+  label_line: false
+  show_total: false
+  outerRadius: 80
+  donut: true
+  innerRadius: 40
+  extra_form_data: {}
+  dashboards:
+  - 17
+query_context: '{"datasource": {"id": 59, "type": "table"}, "force": false, "queries":
+  [{"filters": [{"col": "stage", "op": "==", "val": "closed_lost"}, {"col": "created_at",
+  "op": "TEMPORAL_RANGE", "val": "No filter"}], "extras": {"having": "", "where":
+  ""}, "applied_time_extras": {}, "columns": ["loss_reason"], "metrics": [{"aggregate":
+  "COUNT", "column": {"column_name": "opportunity_id"}, "datasourceWarning": false,
+  "expressionType": "SIMPLE", "hasCustomLabel": false, "label": "COUNT(opportunity_id)",
+  "optionName": "metric_opportunity_id", "sqlExpression": null}], "orderby": [[{"aggregate":
+  "COUNT", "column": {"column_name": "opportunity_id"}, "datasourceWarning": false,
+  "expressionType": "SIMPLE", "hasCustomLabel": false, "label": "COUNT(opportunity_id)",
+  "optionName": "metric_opportunity_id", "sqlExpression": null}, false]], "annotation_layers":
+  [], "row_limit": 100, "series_limit": 0, "group_others_when_limit_reached": false,
+  "order_desc": true, "url_params": {}, "custom_params": {}, "custom_form_data": {},
+  "post_processing": [{"operation": "contribution", "options": {"columns": ["COUNT(opportunity_id)"],
+  "rename_columns": ["COUNT(opportunity_id)__contribution"]}}]}], "form_data": {"datasource":
+  "59__table", "viz_type": "pie", "slice_id": 190, "matrixify_enable_horizontal_layout":
+  false, "matrixify_show_column_headers": true, "matrixify_mode_columns": "metrics",
+  "matrixify_dimension_selection_mode_columns": "members", "matrixify_dimension_columns":
+  {"dimension": "", "values": []}, "matrixify_topn_value_columns": 10, "matrixify_topn_order_columns":
+  "desc", "matrixify_enable_vertical_layout": false, "matrixify_show_row_labels":
+  true, "matrixify_mode_rows": "dimensions", "matrixify_dimension_selection_mode_rows":
+  "members", "matrixify_dimension_rows": {"dimension": "", "values": []}, "matrixify_topn_value_rows":
+  10, "matrixify_topn_order_rows": "desc", "matrixify_row_height": 300, "matrixify_fit_columns_dynamically":
+  true, "matrixify_charts_per_row": 4, "matrixify_cell_title_template": "", "groupby":
+  ["loss_reason"], "metric": {"aggregate": "COUNT", "column": {"column_name": "opportunity_id"},
+  "datasourceWarning": false, "expressionType": "SIMPLE", "hasCustomLabel": false,
+  "label": "COUNT(opportunity_id)", "optionName": "metric_opportunity_id", "sqlExpression":
+  null}, "adhoc_filters": [{"clause": "WHERE", "comparator": "closed_lost", "expressionType":
+  "SIMPLE", "operator": "==", "subject": "stage"}, {"clause": "WHERE", "subject":
+  "created_at", "operator": "TEMPORAL_RANGE", "comparator": "No filter", "expressionType":
+  "SIMPLE"}], "row_limit": 100, "sort_by_metric": true, "color_scheme": "presetColors",
+  "show_labels_threshold": 5, "threshold_for_other": 0, "show_legend": true, "legendType":
+  "scroll", "legendOrientation": "top", "label_type": "key", "number_format": "SMART_NUMBER",
+  "date_format": "smart_date", "show_labels": true, "labels_outside": true, "label_line":
+  false, "show_total": false, "outerRadius": 80, "donut": true, "innerRadius": 40,
+  "extra_form_data": {}, "dashboards": [17], "force": false, "result_format": "json",
+  "result_type": "full"}, "result_format": "json", "result_type": "full"}'
+cache_timeout: null
+uuid: faf83395-4ed9-40fb-95dd-b46eb25c237f
+version: 1.0.0
+dataset_uuid: 31d6572c-55c5-487c-afe6-01deddc15601
+tags: []

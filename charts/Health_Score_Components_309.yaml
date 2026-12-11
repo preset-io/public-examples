@@ -1,0 +1,125 @@
+slice_name: Health Score Components
+description: null
+certified_by: null
+certification_details: null
+viz_type: radar
+params:
+  datasource: 74__table
+  viz_type: radar
+  slice_id: 309
+  matrixify_enable_horizontal_layout: false
+  matrixify_show_column_headers: true
+  matrixify_mode_columns: metrics
+  matrixify_dimension_selection_mode_columns: members
+  matrixify_dimension_columns:
+    dimension: ''
+    values: []
+  matrixify_topn_value_columns: 10
+  matrixify_topn_order_columns: desc
+  matrixify_enable_vertical_layout: false
+  matrixify_show_row_labels: true
+  matrixify_mode_rows: dimensions
+  matrixify_dimension_selection_mode_rows: members
+  matrixify_dimension_rows:
+    dimension: ''
+    values: []
+  matrixify_topn_value_rows: 10
+  matrixify_topn_order_rows: desc
+  matrixify_row_height: 300
+  matrixify_fit_columns_dynamically: true
+  matrixify_charts_per_row: 4
+  matrixify_cell_title_template: ''
+  groupby:
+  - health_tier
+  metrics:
+  - aggregate: AVG
+    column:
+      column_name: usage_score
+    datasourceWarning: false
+    expressionType: SIMPLE
+    hasCustomLabel: true
+    label: Usage
+    optionName: metric_usage_score
+    sqlExpression: null
+  - aggregate: AVG
+    column:
+      column_name: engagement_score
+    datasourceWarning: false
+    expressionType: SIMPLE
+    hasCustomLabel: true
+    label: Engagement
+    optionName: metric_engagement_score
+    sqlExpression: null
+  - aggregate: AVG
+    column:
+      column_name: support_score
+    datasourceWarning: false
+    expressionType: SIMPLE
+    hasCustomLabel: true
+    label: Support
+    optionName: metric_support_score
+    sqlExpression: null
+  adhoc_filters:
+  - clause: WHERE
+    subject: calculated_at
+    operator: TEMPORAL_RANGE
+    comparator: No filter
+    expressionType: SIMPLE
+  row_limit: 10
+  color_scheme: presetColors
+  show_legend: true
+  legendType: scroll
+  legendOrientation: top
+  show_labels: true
+  label_type: value
+  label_position: top
+  number_format: SMART_NUMBER
+  date_format: smart_date
+  is_circle: false
+  extra_form_data: {}
+  dashboards:
+  - 25
+query_context: '{"datasource": {"id": 74, "type": "table"}, "force": false, "queries":
+  [{"filters": [{"col": "calculated_at", "op": "TEMPORAL_RANGE", "val": "No filter"}],
+  "extras": {"having": "", "where": ""}, "applied_time_extras": {}, "columns": ["health_tier"],
+  "metrics": [{"aggregate": "AVG", "column": {"column_name": "usage_score"}, "datasourceWarning":
+  false, "expressionType": "SIMPLE", "hasCustomLabel": true, "label": "Usage", "optionName":
+  "metric_usage_score", "sqlExpression": null}, {"aggregate": "AVG", "column": {"column_name":
+  "engagement_score"}, "datasourceWarning": false, "expressionType": "SIMPLE", "hasCustomLabel":
+  true, "label": "Engagement", "optionName": "metric_engagement_score", "sqlExpression":
+  null}, {"aggregate": "AVG", "column": {"column_name": "support_score"}, "datasourceWarning":
+  false, "expressionType": "SIMPLE", "hasCustomLabel": true, "label": "Support", "optionName":
+  "metric_support_score", "sqlExpression": null}], "orderby": [[{"aggregate": "AVG",
+  "column": {"column_name": "usage_score"}, "datasourceWarning": false, "expressionType":
+  "SIMPLE", "hasCustomLabel": true, "label": "Usage", "optionName": "metric_usage_score",
+  "sqlExpression": null}, false]], "annotation_layers": [], "row_limit": 10, "series_limit":
+  0, "group_others_when_limit_reached": false, "order_desc": true, "url_params": {},
+  "custom_params": {}, "custom_form_data": {}}], "form_data": {"datasource": "74__table",
+  "viz_type": "radar", "slice_id": 309, "matrixify_enable_horizontal_layout": false,
+  "matrixify_show_column_headers": true, "matrixify_mode_columns": "metrics", "matrixify_dimension_selection_mode_columns":
+  "members", "matrixify_dimension_columns": {"dimension": "", "values": []}, "matrixify_topn_value_columns":
+  10, "matrixify_topn_order_columns": "desc", "matrixify_enable_vertical_layout":
+  false, "matrixify_show_row_labels": true, "matrixify_mode_rows": "dimensions", "matrixify_dimension_selection_mode_rows":
+  "members", "matrixify_dimension_rows": {"dimension": "", "values": []}, "matrixify_topn_value_rows":
+  10, "matrixify_topn_order_rows": "desc", "matrixify_row_height": 300, "matrixify_fit_columns_dynamically":
+  true, "matrixify_charts_per_row": 4, "matrixify_cell_title_template": "", "groupby":
+  ["health_tier"], "metrics": [{"aggregate": "AVG", "column": {"column_name": "usage_score"},
+  "datasourceWarning": false, "expressionType": "SIMPLE", "hasCustomLabel": true,
+  "label": "Usage", "optionName": "metric_usage_score", "sqlExpression": null}, {"aggregate":
+  "AVG", "column": {"column_name": "engagement_score"}, "datasourceWarning": false,
+  "expressionType": "SIMPLE", "hasCustomLabel": true, "label": "Engagement", "optionName":
+  "metric_engagement_score", "sqlExpression": null}, {"aggregate": "AVG", "column":
+  {"column_name": "support_score"}, "datasourceWarning": false, "expressionType":
+  "SIMPLE", "hasCustomLabel": true, "label": "Support", "optionName": "metric_support_score",
+  "sqlExpression": null}], "adhoc_filters": [{"clause": "WHERE", "subject": "calculated_at",
+  "operator": "TEMPORAL_RANGE", "comparator": "No filter", "expressionType": "SIMPLE"}],
+  "row_limit": 10, "color_scheme": "presetColors", "show_legend": true, "legendType":
+  "scroll", "legendOrientation": "top", "show_labels": true, "label_type": "value",
+  "label_position": "top", "number_format": "SMART_NUMBER", "date_format": "smart_date",
+  "is_circle": false, "extra_form_data": {}, "dashboards": [25], "force": false, "result_format":
+  "json", "result_type": "full"}, "result_format": "json", "result_type": "full"}'
+cache_timeout: null
+uuid: dca5fa98-41ee-4ce0-b12b-716a65faed41
+version: 1.0.0
+dataset_uuid: d68c9272-2ff8-4b61-8561-c4b1779414b2
+tags: []

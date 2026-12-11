@@ -1,0 +1,149 @@
+table_name: workaroo_marketing_campaigns
+main_dttm_col: started_at
+currency_code_column: null
+description: Marketing campaigns with channel, dates, budget and spend to date. One
+  row per campaign.
+default_endpoint: null
+offset: 0
+cache_timeout: null
+catalog: null
+schema: public
+sql: null
+params: null
+template_params: null
+filter_select_enabled: true
+fetch_values_predicate: null
+extra: null
+normalize_columns: false
+always_filter_main_dttm: false
+folders: null
+uuid: b64b2e48-2167-4663-857a-7799d2a12df7
+metrics:
+- metric_name: count
+  verbose_name: COUNT(*)
+  metric_type: count
+  expression: COUNT(*)
+  description: Number of rows.
+  d3format: null
+  currency: null
+  extra: null
+  warning_text: null
+  uuid: 45e2aa93-8ba9-40d9-998a-b13828637c31
+columns:
+- column_name: ended_at
+  verbose_name: null
+  is_dttm: true
+  is_active: true
+  type: TIMESTAMP WITHOUT TIME ZONE
+  advanced_data_type: null
+  groupby: true
+  filterable: true
+  expression: '"ended_at" + make_interval(days => (floor((CURRENT_DATE - DATE ''2026-12-31'')
+    / 7.0) * 7)::int)'
+  description: End date (empty if ongoing).
+  python_date_format: null
+  datetime_format: null
+  extra: null
+  uuid: 3424273c-c443-40f9-9581-d1e7191d599b
+- column_name: started_at
+  verbose_name: null
+  is_dttm: true
+  is_active: true
+  type: TIMESTAMP WITHOUT TIME ZONE
+  advanced_data_type: null
+  groupby: true
+  filterable: true
+  expression: '"started_at" + make_interval(days => (floor((CURRENT_DATE - DATE ''2026-12-31'')
+    / 7.0) * 7)::int)'
+  description: Start date.
+  python_date_format: null
+  datetime_format: null
+  extra: null
+  uuid: 39e2dcaa-8aad-4514-bb45-c89ca76cc50a
+- column_name: campaign_id
+  verbose_name: null
+  is_dttm: false
+  is_active: true
+  type: BIGINT
+  advanced_data_type: null
+  groupby: true
+  filterable: true
+  expression: ''
+  description: Marketing campaign ID.
+  python_date_format: null
+  datetime_format: null
+  extra: null
+  uuid: a00803db-fd0c-4a4d-8c2f-e8e81bd1c203
+- column_name: budget
+  verbose_name: null
+  is_dttm: false
+  is_active: true
+  type: BIGINT
+  advanced_data_type: null
+  groupby: true
+  filterable: true
+  expression: ''
+  description: Campaign budget in US dollars.
+  python_date_format: null
+  datetime_format: null
+  extra: null
+  uuid: 0665e086-50df-42e5-b9e1-f0a8ff59fb7e
+- column_name: channel
+  verbose_name: null
+  is_dttm: false
+  is_active: true
+  type: TEXT
+  advanced_data_type: null
+  groupby: true
+  filterable: true
+  expression: ''
+  description: Marketing channel.
+  python_date_format: null
+  datetime_format: null
+  extra: null
+  uuid: f29901fb-0d01-4355-be59-4e2d2d57d6a8
+- column_name: campaign_name
+  verbose_name: null
+  is_dttm: false
+  is_active: true
+  type: TEXT
+  advanced_data_type: null
+  groupby: true
+  filterable: true
+  expression: ''
+  description: Marketing campaign name.
+  python_date_format: null
+  datetime_format: null
+  extra: null
+  uuid: 62ae97e0-c6af-460a-997c-11e416273e81
+- column_name: spend_to_date
+  verbose_name: null
+  is_dttm: false
+  is_active: true
+  type: BIGINT
+  advanced_data_type: null
+  groupby: true
+  filterable: true
+  expression: ''
+  description: Amount spent so far in US dollars.
+  python_date_format: null
+  datetime_format: null
+  extra: null
+  uuid: 17f3adfe-ba5f-44a3-b834-6037af2b4e9a
+- column_name: status
+  verbose_name: null
+  is_dttm: false
+  is_active: true
+  type: TEXT
+  advanced_data_type: null
+  groupby: true
+  filterable: true
+  expression: ''
+  description: Campaign status (active or completed).
+  python_date_format: null
+  datetime_format: null
+  extra: null
+  uuid: 1aec2a44-6baa-4414-a6fb-e6fd2ad31b6b
+version: 1.0.0
+database_uuid: a2dc77af-e654-49bb-b321-40f6b559a1ee
+data: https://raw.githubusercontent.com/preset-io/public-examples/master/data/workaroo_marketing_campaigns.csv.gz

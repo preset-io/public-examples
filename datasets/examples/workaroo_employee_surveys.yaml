@@ -1,0 +1,262 @@
+table_name: workaroo_employee_surveys
+main_dttm_col: survey_date
+currency_code_column: null
+description: Workaroo's internal quarterly employee engagement survey responses. One
+  row per employee per survey. Scores are on a 1-5 scale; would_recommend is 0-10
+  (used for eNPS).
+default_endpoint: null
+offset: 0
+cache_timeout: null
+catalog: preset_qa
+schema: public
+sql: ''
+params: null
+template_params: null
+filter_select_enabled: true
+fetch_values_predicate: null
+extra: null
+normalize_columns: false
+always_filter_main_dttm: false
+folders: []
+uuid: c18dbdc1-c179-42dc-94f1-f9ccfa32a115
+metrics:
+- metric_name: enps
+  verbose_name: eNPS
+  metric_type: null
+  expression: (COUNT(*) FILTER (WHERE would_recommend::int >= 9) - COUNT(*) FILTER
+    (WHERE would_recommend::int <= 6))::numeric * 100.0 / NULLIF(COUNT(*) FILTER (WHERE
+    participated = true), 0)
+  description: null
+  d3format: null
+  currency: null
+  extra: {}
+  warning_text: null
+  uuid: ff3137ff-fe78-4333-9b4c-6c94b5d6d66b
+- metric_name: participation_rate
+  verbose_name: Participation Rate
+  metric_type: null
+  expression: COUNT(*) FILTER (WHERE participated = true)::numeric / NULLIF(COUNT(*),
+    0)
+  description: null
+  d3format: null
+  currency: null
+  extra: {}
+  warning_text: null
+  uuid: 966da7d4-e659-4ff9-9684-dd86c764884a
+- metric_name: avg_engagement_score
+  verbose_name: Avg Engagement Score
+  metric_type: null
+  expression: AVG(engagement_score::numeric)
+  description: null
+  d3format: null
+  currency: null
+  extra: {}
+  warning_text: null
+  uuid: bc9d639e-3c10-413f-8cb2-6810d3de7951
+- metric_name: avg_satisfaction_score
+  verbose_name: Avg Satisfaction Score
+  metric_type: null
+  expression: AVG(satisfaction_score::numeric)
+  description: null
+  d3format: null
+  currency: null
+  extra: {}
+  warning_text: null
+  uuid: 22d2852e-dac1-4991-a380-8b46086d78db
+- metric_name: avg_growth_score
+  verbose_name: Avg Growth Score
+  metric_type: null
+  expression: AVG(growth_score::numeric)
+  description: null
+  d3format: null
+  currency: null
+  extra: {}
+  warning_text: null
+  uuid: dc47d94c-c6ec-43ea-9192-bea130cee03d
+- metric_name: avg_overall_score
+  verbose_name: Avg Overall Score
+  metric_type: null
+  expression: AVG(overall_score::numeric)
+  description: null
+  d3format: null
+  currency: null
+  extra: {}
+  warning_text: null
+  uuid: 533ac203-a0de-4ad2-9cf3-f864c82bbf5b
+- metric_name: avg_manager_score
+  verbose_name: Avg Manager Score
+  metric_type: null
+  expression: AVG(manager_score::numeric)
+  description: null
+  d3format: null
+  currency: null
+  extra: {}
+  warning_text: null
+  uuid: c9c9eab0-3396-42f8-a37b-83cf07df2ad7
+- metric_name: count
+  verbose_name: COUNT(*)
+  metric_type: count
+  expression: COUNT(*)
+  description: Number of rows.
+  d3format: null
+  currency: null
+  extra:
+    warning_markdown: ''
+  warning_text: null
+  uuid: 92381b21-c303-4181-831e-68e4a283bce5
+columns:
+- column_name: survey_date
+  verbose_name: null
+  is_dttm: true
+  is_active: true
+  type: TIMESTAMP WITHOUT TIME ZONE
+  advanced_data_type: null
+  groupby: true
+  filterable: true
+  expression: '"survey_date" + make_interval(days => (floor((CURRENT_DATE - DATE ''2026-12-31'')
+    / 7.0) * 7)::int)'
+  description: Date the survey was run.
+  python_date_format: null
+  datetime_format: null
+  extra:
+    warning_markdown: null
+  uuid: fe384d17-8b7f-430f-b6e6-da0d59b98acb
+- column_name: overall_score
+  verbose_name: null
+  is_dttm: false
+  is_active: true
+  type: DOUBLE PRECISION
+  advanced_data_type: null
+  groupby: true
+  filterable: true
+  expression: ''
+  description: Overall engagement survey score (1-5).
+  python_date_format: null
+  datetime_format: null
+  extra:
+    warning_markdown: null
+  uuid: a5d569e0-e398-4818-a1fd-a732459c4990
+- column_name: growth_score
+  verbose_name: null
+  is_dttm: false
+  is_active: true
+  type: DOUBLE PRECISION
+  advanced_data_type: null
+  groupby: true
+  filterable: true
+  expression: ''
+  description: Score for career growth opportunities (1-5).
+  python_date_format: null
+  datetime_format: null
+  extra:
+    warning_markdown: null
+  uuid: e50bb59d-4d7e-4a74-a2bc-089d19ec6b33
+- column_name: satisfaction_score
+  verbose_name: null
+  is_dttm: false
+  is_active: true
+  type: DOUBLE PRECISION
+  advanced_data_type: null
+  groupby: true
+  filterable: true
+  expression: ''
+  description: Satisfaction score (1-5).
+  python_date_format: null
+  datetime_format: null
+  extra:
+    warning_markdown: null
+  uuid: eeafa68a-028a-4d4b-824f-ae87283749e0
+- column_name: would_recommend
+  verbose_name: null
+  is_dttm: false
+  is_active: true
+  type: DOUBLE PRECISION
+  advanced_data_type: null
+  groupby: true
+  filterable: true
+  expression: ''
+  description: How likely the employee is to recommend Workaroo as a place to work
+    (0-10); used for eNPS.
+  python_date_format: null
+  datetime_format: null
+  extra:
+    warning_markdown: null
+  uuid: 0b4b241b-2455-4cef-a7d1-7fb18e195ee4
+- column_name: manager_score
+  verbose_name: null
+  is_dttm: false
+  is_active: true
+  type: DOUBLE PRECISION
+  advanced_data_type: null
+  groupby: true
+  filterable: true
+  expression: ''
+  description: Score for the employee's manager (1-5).
+  python_date_format: null
+  datetime_format: null
+  extra:
+    warning_markdown: null
+  uuid: d3f24cbd-d6cb-4fe1-ab1b-3de87ee0286e
+- column_name: engagement_score
+  verbose_name: null
+  is_dttm: false
+  is_active: true
+  type: DOUBLE PRECISION
+  advanced_data_type: null
+  groupby: true
+  filterable: true
+  expression: ''
+  description: Engagement score (1-5).
+  python_date_format: null
+  datetime_format: null
+  extra:
+    warning_markdown: null
+  uuid: 99e40bb6-1dc6-42d7-9b26-cc848ac33b27
+- column_name: employee_id
+  verbose_name: null
+  is_dttm: false
+  is_active: true
+  type: BIGINT
+  advanced_data_type: null
+  groupby: true
+  filterable: true
+  expression: ''
+  description: Workaroo employee ID (joins to workaroo_employees).
+  python_date_format: null
+  datetime_format: null
+  extra:
+    warning_markdown: null
+  uuid: 02c42b99-657f-4a4e-86b5-91a020f5e6ad
+- column_name: survey_id
+  verbose_name: null
+  is_dttm: false
+  is_active: true
+  type: BIGINT
+  advanced_data_type: null
+  groupby: true
+  filterable: true
+  expression: ''
+  description: Survey response ID.
+  python_date_format: null
+  datetime_format: null
+  extra:
+    warning_markdown: null
+  uuid: 42d912c8-73f4-4559-bbb3-c2245ad9fe19
+- column_name: participated
+  verbose_name: null
+  is_dttm: false
+  is_active: true
+  type: BOOLEAN
+  advanced_data_type: null
+  groupby: true
+  filterable: true
+  expression: ''
+  description: Whether the employee responded to the survey.
+  python_date_format: null
+  datetime_format: null
+  extra:
+    warning_markdown: null
+  uuid: f9e28695-a73e-481d-b2a4-2a7bbaf21fcd
+version: 1.0.0
+database_uuid: a2dc77af-e654-49bb-b321-40f6b559a1ee
+data: https://raw.githubusercontent.com/preset-io/public-examples/master/data/workaroo_employee_surveys.csv.gz

@@ -1,0 +1,97 @@
+slice_name: HR - Avg Applications per Req
+description: null
+certified_by: null
+certification_details: null
+viz_type: big_number_total
+params:
+  datasource: 89__table
+  viz_type: big_number_total
+  slice_id: 292
+  matrixify_enable_horizontal_layout: false
+  matrixify_show_column_headers: true
+  matrixify_mode_columns: metrics
+  matrixify_dimension_selection_mode_columns: members
+  matrixify_dimension_columns:
+    dimension: ''
+    values: []
+  matrixify_topn_value_columns: 10
+  matrixify_topn_order_columns: desc
+  matrixify_enable_vertical_layout: false
+  matrixify_show_row_labels: true
+  matrixify_mode_rows: dimensions
+  matrixify_dimension_selection_mode_rows: members
+  matrixify_dimension_rows:
+    dimension: ''
+    values: []
+  matrixify_topn_value_rows: 10
+  matrixify_topn_order_rows: desc
+  matrixify_row_height: 300
+  matrixify_fit_columns_dynamically: true
+  matrixify_charts_per_row: 4
+  matrixify_cell_title_template: ''
+  metric:
+    aggregate: AVG
+    column:
+      column_name: applications_received
+    datasourceWarning: false
+    expressionType: SIMPLE
+    hasCustomLabel: true
+    label: Avg Applications
+    optionName: metric_applications_received
+    sqlExpression: null
+  adhoc_filters:
+  - clause: WHERE
+    subject: opened_date
+    operator: TEMPORAL_RANGE
+    comparator: No filter
+    expressionType: SIMPLE
+  - clause: WHERE
+    subject: filled_date
+    operator: TEMPORAL_RANGE
+    comparator: No filter
+    expressionType: SIMPLE
+  header_font_size: 0.4
+  subtitle: Applications/Req
+  subtitle_font_size: 0.15
+  show_metric_name: false
+  y_axis_format: .0f
+  time_format: smart_date
+  force_timestamp_formatting: false
+  conditional_formatting: []
+  extra_form_data: {}
+  dashboards:
+  - 21
+query_context: '{"datasource": {"id": 89, "type": "table"}, "force": false, "queries":
+  [{"filters": [{"col": "opened_date", "op": "TEMPORAL_RANGE", "val": "No filter"},
+  {"col": "filled_date", "op": "TEMPORAL_RANGE", "val": "No filter"}], "extras": {"having":
+  "", "where": ""}, "applied_time_extras": {}, "columns": [], "metrics": [{"aggregate":
+  "AVG", "column": {"column_name": "applications_received"}, "datasourceWarning":
+  false, "expressionType": "SIMPLE", "hasCustomLabel": true, "label": "Avg Applications",
+  "optionName": "metric_applications_received", "sqlExpression": null}], "annotation_layers":
+  [], "series_limit": 0, "group_others_when_limit_reached": false, "order_desc": true,
+  "url_params": {}, "custom_params": {}, "custom_form_data": {}}], "form_data": {"datasource":
+  "89__table", "viz_type": "big_number_total", "slice_id": 292, "matrixify_enable_horizontal_layout":
+  false, "matrixify_show_column_headers": true, "matrixify_mode_columns": "metrics",
+  "matrixify_dimension_selection_mode_columns": "members", "matrixify_dimension_columns":
+  {"dimension": "", "values": []}, "matrixify_topn_value_columns": 10, "matrixify_topn_order_columns":
+  "desc", "matrixify_enable_vertical_layout": false, "matrixify_show_row_labels":
+  true, "matrixify_mode_rows": "dimensions", "matrixify_dimension_selection_mode_rows":
+  "members", "matrixify_dimension_rows": {"dimension": "", "values": []}, "matrixify_topn_value_rows":
+  10, "matrixify_topn_order_rows": "desc", "matrixify_row_height": 300, "matrixify_fit_columns_dynamically":
+  true, "matrixify_charts_per_row": 4, "matrixify_cell_title_template": "", "metric":
+  {"aggregate": "AVG", "column": {"column_name": "applications_received"}, "datasourceWarning":
+  false, "expressionType": "SIMPLE", "hasCustomLabel": true, "label": "Avg Applications",
+  "optionName": "metric_applications_received", "sqlExpression": null}, "adhoc_filters":
+  [{"clause": "WHERE", "subject": "opened_date", "operator": "TEMPORAL_RANGE", "comparator":
+  "No filter", "expressionType": "SIMPLE"}, {"clause": "WHERE", "subject": "filled_date",
+  "operator": "TEMPORAL_RANGE", "comparator": "No filter", "expressionType": "SIMPLE"}],
+  "header_font_size": 0.4, "subtitle": "Applications/Req", "subtitle_font_size": 0.15,
+  "show_metric_name": false, "y_axis_format": ".0f", "time_format": "smart_date",
+  "force_timestamp_formatting": false, "conditional_formatting": [], "extra_form_data":
+  {}, "dashboards": [21], "force": false, "result_format": "json", "result_type":
+  "full"}, "result_format": "json", "result_type": "full"}'
+cache_timeout: null
+uuid: d4038a78-9bd8-464c-b3b4-ce72d0db3c54
+version: 1.0.0
+dataset_uuid: 4a2a8079-1279-49bd-b29c-88211af153c4
+tags: []

@@ -1,0 +1,228 @@
+slice_name: Retention Curve by Cohort
+description: null
+certified_by: null
+certification_details: null
+viz_type: echarts_timeseries_line
+params:
+  datasource: 73__table
+  viz_type: echarts_timeseries_line
+  matrixify_enable_horizontal_layout: false
+  matrixify_show_column_headers: true
+  matrixify_mode_columns: metrics
+  matrixify_dimension_selection_mode_columns: members
+  matrixify_dimension_columns:
+    dimension: ''
+    values: []
+  matrixify_topn_value_columns: 10
+  matrixify_topn_order_columns: desc
+  matrixify_enable_vertical_layout: false
+  matrixify_show_row_labels: true
+  matrixify_mode_rows: dimensions
+  matrixify_dimension_selection_mode_rows: members
+  matrixify_dimension_rows:
+    dimension: ''
+    values: []
+  matrixify_topn_value_rows: 10
+  matrixify_topn_order_rows: desc
+  matrixify_row_height: 300
+  matrixify_fit_columns_dynamically: true
+  matrixify_charts_per_row: 4
+  matrixify_cell_title_template: ''
+  x_axis: months_since_signup
+  time_grain_sqla: P1D
+  xAxisForceCategorical: false
+  x_axis_sort_asc: true
+  metrics:
+  - expressionType: SIMPLE
+    column:
+      advanced_data_type: null
+      certification_details: null
+      certified_by: null
+      column_name: retention_rate
+      description: null
+      expression: null
+      filterable: true
+      groupby: true
+      id: 1279
+      is_certified: false
+      is_dttm: false
+      python_date_format: null
+      type: DECIMAL
+      type_generic: 0
+      uuid: 9bd240e6-2753-4387-a0a8-de0eb3a80511
+      verbose_name: null
+      warning_markdown: null
+    aggregate: AVG
+    sqlExpression: null
+    datasourceWarning: false
+    hasCustomLabel: false
+    label: AVG(retention_rate)
+    optionName: metric_2si5bxsfi4a_nhitvz7x3mc
+  groupby:
+  - cohort_month
+  adhoc_filters:
+  - clause: WHERE
+    subject: cohort_month
+    operator: TEMPORAL_RANGE
+    comparator: No filter
+    expressionType: SIMPLE
+  limit: 10
+  group_others_when_limit_reached: false
+  timeseries_limit_metric:
+    expressionType: SIMPLE
+    column:
+      advanced_data_type: null
+      certification_details: null
+      certified_by: null
+      column_name: cohort_month
+      description: null
+      expression: null
+      filterable: true
+      groupby: true
+      id: 1275
+      is_certified: false
+      is_dttm: true
+      python_date_format: null
+      type: DATE
+      type_generic: 2
+      uuid: 3abe17fe-3b6a-49f6-884a-6df3c17dd28e
+      verbose_name: null
+      warning_markdown: null
+    aggregate: MAX
+    sqlExpression: null
+    datasourceWarning: false
+    hasCustomLabel: false
+    label: MAX(cohort_month)
+    optionName: metric_5vwwgzosj67_dv1se6pfg7b
+  order_desc: true
+  row_limit: 10000
+  truncate_metric: true
+  show_empty_columns: true
+  comparison_type: values
+  annotation_layers: []
+  forecastEnabled: false
+  forecastPeriods: 10
+  forecastInterval: 0.8
+  x_axis_title: Months Since Signup
+  x_axis_title_margin: 30
+  y_axis_title: Retention Rate
+  y_axis_title_margin: '40'
+  y_axis_title_position: Left
+  sort_series_type: sum
+  sort_series_ascending: false
+  color_scheme: presetColors
+  time_shift_color: true
+  show_value: false
+  only_total: true
+  percentage_threshold: 0
+  area: false
+  opacity: 0.2
+  markerEnabled: false
+  markerSize: 6
+  zoomable: false
+  minorTicks: false
+  show_legend: true
+  legendType: scroll
+  legendOrientation: top
+  x_axis_time_format: smart_date
+  xAxisLabelRotation: 0
+  xAxisLabelInterval: auto
+  force_max_interval: false
+  rich_tooltip: true
+  showTooltipTotal: true
+  showTooltipPercentage: false
+  tooltipSortByMetric: false
+  tooltipTimeFormat: smart_date
+  y_axis_format: .0%
+  logAxis: false
+  minorSplitLine: false
+  truncateXAxis: true
+  truncateYAxis: false
+  y_axis_bounds:
+  - null
+  - null
+  extra_form_data: {}
+  dashboards:
+  - 11
+query_context: '{"datasource": {"id": 73, "type": "table"}, "force": false, "queries":
+  [{"filters": [{"col": "cohort_month", "op": "TEMPORAL_RANGE", "val": "No filter"}],
+  "extras": {"time_grain_sqla": "P1D", "having": "", "where": ""}, "applied_time_extras":
+  {}, "columns": [{"timeGrain": "P1D", "columnType": "BASE_AXIS", "sqlExpression":
+  "months_since_signup", "label": "months_since_signup", "expressionType": "SQL",
+  "isColumnReference": true}, "cohort_month"], "metrics": [{"expressionType": "SIMPLE",
+  "column": {"advanced_data_type": null, "certification_details": null, "certified_by":
+  null, "column_name": "retention_rate", "description": null, "expression": null,
+  "filterable": true, "groupby": true, "id": 1279, "is_certified": false, "is_dttm":
+  false, "python_date_format": null, "type": "DECIMAL", "type_generic": 0, "uuid":
+  "9bd240e6-2753-4387-a0a8-de0eb3a80511", "verbose_name": null, "warning_markdown":
+  null}, "aggregate": "AVG", "sqlExpression": null, "datasourceWarning": false, "hasCustomLabel":
+  false, "label": "AVG(retention_rate)", "optionName": "metric_2si5bxsfi4a_nhitvz7x3mc"}],
+  "orderby": [[{"expressionType": "SIMPLE", "column": {"advanced_data_type": null,
+  "certification_details": null, "certified_by": null, "column_name": "cohort_month",
+  "description": null, "expression": null, "filterable": true, "groupby": true, "id":
+  1275, "is_certified": false, "is_dttm": true, "python_date_format": null, "type":
+  "DATE", "type_generic": 2, "uuid": "3abe17fe-3b6a-49f6-884a-6df3c17dd28e", "verbose_name":
+  null, "warning_markdown": null}, "aggregate": "MAX", "sqlExpression": null, "datasourceWarning":
+  false, "hasCustomLabel": false, "label": "MAX(cohort_month)", "optionName": "metric_5vwwgzosj67_dv1se6pfg7b"},
+  false]], "annotation_layers": [], "row_limit": 10000, "series_columns": ["cohort_month"],
+  "series_limit": 10, "series_limit_metric": {"expressionType": "SIMPLE", "column":
+  {"advanced_data_type": null, "certification_details": null, "certified_by": null,
+  "column_name": "cohort_month", "description": null, "expression": null, "filterable":
+  true, "groupby": true, "id": 1275, "is_certified": false, "is_dttm": true, "python_date_format":
+  null, "type": "DATE", "type_generic": 2, "uuid": "3abe17fe-3b6a-49f6-884a-6df3c17dd28e",
+  "verbose_name": null, "warning_markdown": null}, "aggregate": "MAX", "sqlExpression":
+  null, "datasourceWarning": false, "hasCustomLabel": false, "label": "MAX(cohort_month)",
+  "optionName": "metric_5vwwgzosj67_dv1se6pfg7b"}, "group_others_when_limit_reached":
+  false, "order_desc": true, "url_params": {}, "custom_params": {}, "custom_form_data":
+  {}, "time_offsets": [], "post_processing": [{"operation": "pivot", "options": {"index":
+  ["months_since_signup"], "columns": ["cohort_month"], "aggregates": {"AVG(retention_rate)":
+  {"operator": "mean"}}, "drop_missing_columns": false}}, {"operation": "rename",
+  "options": {"columns": {"AVG(retention_rate)": null}, "level": 0, "inplace": true}},
+  {"operation": "flatten"}]}], "form_data": {"datasource": "73__table", "viz_type":
+  "echarts_timeseries_line", "matrixify_enable_horizontal_layout": false, "matrixify_show_column_headers":
+  true, "matrixify_mode_columns": "metrics", "matrixify_dimension_selection_mode_columns":
+  "members", "matrixify_dimension_columns": {"dimension": "", "values": []}, "matrixify_topn_value_columns":
+  10, "matrixify_topn_order_columns": "desc", "matrixify_enable_vertical_layout":
+  false, "matrixify_show_row_labels": true, "matrixify_mode_rows": "dimensions", "matrixify_dimension_selection_mode_rows":
+  "members", "matrixify_dimension_rows": {"dimension": "", "values": []}, "matrixify_topn_value_rows":
+  10, "matrixify_topn_order_rows": "desc", "matrixify_row_height": 300, "matrixify_fit_columns_dynamically":
+  true, "matrixify_charts_per_row": 4, "matrixify_cell_title_template": "", "x_axis":
+  "months_since_signup", "time_grain_sqla": "P1D", "xAxisForceCategorical": false,
+  "x_axis_sort_asc": true, "metrics": [{"expressionType": "SIMPLE", "column": {"advanced_data_type":
+  null, "certification_details": null, "certified_by": null, "column_name": "retention_rate",
+  "description": null, "expression": null, "filterable": true, "groupby": true, "id":
+  1279, "is_certified": false, "is_dttm": false, "python_date_format": null, "type":
+  "DECIMAL", "type_generic": 0, "uuid": "9bd240e6-2753-4387-a0a8-de0eb3a80511", "verbose_name":
+  null, "warning_markdown": null}, "aggregate": "AVG", "sqlExpression": null, "datasourceWarning":
+  false, "hasCustomLabel": false, "label": "AVG(retention_rate)", "optionName": "metric_2si5bxsfi4a_nhitvz7x3mc"}],
+  "groupby": ["cohort_month"], "adhoc_filters": [{"clause": "WHERE", "subject": "cohort_month",
+  "operator": "TEMPORAL_RANGE", "comparator": "No filter", "expressionType": "SIMPLE"}],
+  "limit": 10, "group_others_when_limit_reached": false, "timeseries_limit_metric":
+  {"expressionType": "SIMPLE", "column": {"advanced_data_type": null, "certification_details":
+  null, "certified_by": null, "column_name": "cohort_month", "description": null,
+  "expression": null, "filterable": true, "groupby": true, "id": 1275, "is_certified":
+  false, "is_dttm": true, "python_date_format": null, "type": "DATE", "type_generic":
+  2, "uuid": "3abe17fe-3b6a-49f6-884a-6df3c17dd28e", "verbose_name": null, "warning_markdown":
+  null}, "aggregate": "MAX", "sqlExpression": null, "datasourceWarning": false, "hasCustomLabel":
+  false, "label": "MAX(cohort_month)", "optionName": "metric_5vwwgzosj67_dv1se6pfg7b"},
+  "order_desc": true, "row_limit": 10000, "truncate_metric": true, "show_empty_columns":
+  true, "comparison_type": "values", "annotation_layers": [], "forecastEnabled": false,
+  "forecastPeriods": 10, "forecastInterval": 0.8, "x_axis_title": "Months Since Signup",
+  "x_axis_title_margin": 30, "y_axis_title": "Retention Rate", "y_axis_title_margin":
+  "40", "y_axis_title_position": "Left", "sort_series_type": "sum", "sort_series_ascending":
+  false, "color_scheme": "presetColors", "time_shift_color": true, "show_value": false,
+  "only_total": true, "percentage_threshold": 0, "area": false, "opacity": 0.2, "markerEnabled":
+  false, "markerSize": 6, "zoomable": false, "minorTicks": false, "show_legend": true,
+  "legendType": "scroll", "legendOrientation": "top", "x_axis_time_format": "smart_date",
+  "xAxisLabelRotation": 0, "xAxisLabelInterval": "auto", "force_max_interval": false,
+  "rich_tooltip": true, "showTooltipTotal": true, "showTooltipPercentage": false,
+  "tooltipSortByMetric": false, "tooltipTimeFormat": "smart_date", "y_axis_format":
+  ".0%", "logAxis": false, "minorSplitLine": false, "truncateXAxis": true, "truncateYAxis":
+  false, "y_axis_bounds": [null, null], "extra_form_data": {}, "dashboards": [11],
+  "force": false, "result_format": "json", "result_type": "full"}, "result_format":
+  "json", "result_type": "full"}'
+cache_timeout: null
+uuid: d8e73b76-3059-400a-b74f-bd93adac0b10
+version: 1.0.0
+dataset_uuid: 40d49a0c-9ae0-4afe-8733-a6014ae7e061
+tags: []

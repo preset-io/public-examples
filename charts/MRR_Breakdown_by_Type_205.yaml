@@ -1,0 +1,75 @@
+slice_name: MRR Breakdown by Type
+description: null
+certified_by: null
+certification_details: null
+viz_type: echarts_timeseries_bar
+params:
+  viz_type: echarts_timeseries_bar
+  metrics:
+  - aggregate: SUM
+    column:
+      column_name: new_mrr
+    expressionType: SIMPLE
+    label: New
+    optionName: metric_new_mrr
+    sqlExpression: null
+    hasCustomLabel: true
+    datasourceWarning: false
+  - aggregate: SUM
+    column:
+      column_name: expansion_mrr
+    expressionType: SIMPLE
+    label: Expansion
+    optionName: metric_expansion_mrr
+    sqlExpression: null
+    hasCustomLabel: true
+    datasourceWarning: false
+  - aggregate: SUM
+    column:
+      column_name: churned_mrr
+    expressionType: SIMPLE
+    label: Churned
+    optionName: metric_churned_mrr
+    sqlExpression: null
+    hasCustomLabel: true
+    datasourceWarning: false
+  x_axis: month
+  time_grain_sqla: P1M
+  stack: Stack
+query_context: '{"datasource": {"id": 0, "type": "table"}, "force": false, "queries":
+  [{"extras": {"having": "", "where": "", "time_grain_sqla": "P1M"}, "applied_time_extras":
+  {}, "annotation_layers": [], "series_limit": 0, "group_others_when_limit_reached":
+  false, "order_desc": true, "url_params": {}, "custom_params": {}, "custom_form_data":
+  {}, "time_offsets": [], "filters": [{"col": "month", "op": "TEMPORAL_RANGE", "val":
+  "No filter"}], "row_limit": 10000, "series_columns": [], "metrics": [{"aggregate":
+  "SUM", "column": {"column_name": "new_mrr"}, "expressionType": "SIMPLE", "label":
+  "New", "optionName": "metric_new_mrr", "sqlExpression": null, "hasCustomLabel":
+  true, "datasourceWarning": false}, {"aggregate": "SUM", "column": {"column_name":
+  "expansion_mrr"}, "expressionType": "SIMPLE", "label": "Expansion", "optionName":
+  "metric_expansion_mrr", "sqlExpression": null, "hasCustomLabel": true, "datasourceWarning":
+  false}, {"aggregate": "SUM", "column": {"column_name": "churned_mrr"}, "expressionType":
+  "SIMPLE", "label": "Churned", "optionName": "metric_churned_mrr", "sqlExpression":
+  null, "hasCustomLabel": true, "datasourceWarning": false}], "orderby": [[{"aggregate":
+  "SUM", "column": {"column_name": "new_mrr"}, "expressionType": "SIMPLE", "label":
+  "New", "optionName": "metric_new_mrr", "sqlExpression": null, "hasCustomLabel":
+  true, "datasourceWarning": false}, false]], "columns": [{"timeGrain": "P1M", "columnType":
+  "BASE_AXIS", "sqlExpression": "month", "label": "month", "expressionType": "SQL",
+  "isColumnReference": true}], "post_processing": [{"operation": "pivot", "options":
+  {"index": ["month"], "columns": [], "aggregates": {"New": {"operator": "mean"},
+  "Expansion": {"operator": "mean"}, "Churned": {"operator": "mean"}}, "drop_missing_columns":
+  false}}, {"operation": "flatten"}]}], "form_data": {"viz_type": "echarts_timeseries_bar",
+  "metrics": [{"aggregate": "SUM", "column": {"column_name": "new_mrr"}, "expressionType":
+  "SIMPLE", "label": "New", "optionName": "metric_new_mrr", "sqlExpression": null,
+  "hasCustomLabel": true, "datasourceWarning": false}, {"aggregate": "SUM", "column":
+  {"column_name": "expansion_mrr"}, "expressionType": "SIMPLE", "label": "Expansion",
+  "optionName": "metric_expansion_mrr", "sqlExpression": null, "hasCustomLabel": true,
+  "datasourceWarning": false}, {"aggregate": "SUM", "column": {"column_name": "churned_mrr"},
+  "expressionType": "SIMPLE", "label": "Churned", "optionName": "metric_churned_mrr",
+  "sqlExpression": null, "hasCustomLabel": true, "datasourceWarning": false}], "x_axis":
+  "month", "time_grain_sqla": "P1M", "stack": "Stack"}, "result_format": "json", "result_type":
+  "full"}'
+cache_timeout: null
+uuid: 8ca9054c-0eb3-4f7f-ba4f-a57d35c367bd
+version: 1.0.0
+dataset_uuid: db268764-b921-4747-8b45-e1722fd0b1de
+tags: []

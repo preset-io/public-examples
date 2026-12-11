@@ -1,0 +1,111 @@
+slice_name: Mobile Web Users
+description: null
+certified_by: null
+certification_details: null
+viz_type: big_number_total
+params:
+  datasource: 83__table
+  viz_type: big_number_total
+  slice_id: 243
+  matrixify_enable_horizontal_layout: false
+  matrixify_show_column_headers: true
+  matrixify_mode_columns: metrics
+  matrixify_dimension_selection_mode_columns: members
+  matrixify_dimension_columns:
+    dimension: ''
+    values: []
+  matrixify_topn_value_columns: 10
+  matrixify_topn_order_columns: desc
+  matrixify_enable_vertical_layout: false
+  matrixify_show_row_labels: true
+  matrixify_mode_rows: dimensions
+  matrixify_dimension_selection_mode_rows: members
+  matrixify_dimension_rows:
+    dimension: ''
+    values: []
+  matrixify_topn_value_rows: 10
+  matrixify_topn_order_rows: desc
+  matrixify_row_height: 300
+  matrixify_fit_columns_dynamically: true
+  matrixify_charts_per_row: 4
+  matrixify_cell_title_template: ''
+  metric:
+    aggregate: COUNT
+    column:
+      column_name: user_id
+    datasourceWarning: false
+    expressionType: SIMPLE
+    hasCustomLabel: false
+    label: COUNT(user_id)
+    optionName: metric_user_id
+    sqlExpression: null
+  adhoc_filters:
+  - expressionType: SIMPLE
+    subject: date
+    operator: TEMPORAL_RANGE
+    comparator: No filter
+    clause: WHERE
+    sqlExpression: null
+    isExtra: false
+    isNew: false
+    datasourceWarning: false
+    filterOptionName: filter_wf52nhycj1i_2643mv9jg4r
+  - expressionType: SIMPLE
+    subject: platform
+    operator: IN
+    operatorId: IN
+    comparator:
+    - mobile_web
+    clause: WHERE
+    sqlExpression: null
+    isExtra: false
+    isNew: false
+    datasourceWarning: false
+    filterOptionName: filter_n4iikn4jt69_5pwnfophivj
+  header_font_size: 0.4
+  subtitle: Mobile Web
+  subtitle_font_size: 0.15
+  show_metric_name: false
+  y_axis_format: SMART_NUMBER
+  time_format: smart_date
+  force_timestamp_formatting: false
+  conditional_formatting: []
+  extra_form_data: {}
+  dashboards:
+  - 19
+query_context: '{"datasource": {"id": 83, "type": "table"}, "force": false, "queries":
+  [{"filters": [{"col": "date", "op": "TEMPORAL_RANGE", "val": "No filter"}, {"col":
+  "platform", "op": "IN", "val": ["mobile_web"]}], "extras": {"having": "", "where":
+  ""}, "applied_time_extras": {}, "columns": [], "metrics": [{"aggregate": "COUNT",
+  "column": {"column_name": "user_id"}, "datasourceWarning": false, "expressionType":
+  "SIMPLE", "hasCustomLabel": false, "label": "COUNT(user_id)", "optionName": "metric_user_id",
+  "sqlExpression": null}], "annotation_layers": [], "series_limit": 0, "group_others_when_limit_reached":
+  false, "order_desc": true, "url_params": {}, "custom_params": {}, "custom_form_data":
+  {}}], "form_data": {"datasource": "83__table", "viz_type": "big_number_total", "slice_id":
+  243, "matrixify_enable_horizontal_layout": false, "matrixify_show_column_headers":
+  true, "matrixify_mode_columns": "metrics", "matrixify_dimension_selection_mode_columns":
+  "members", "matrixify_dimension_columns": {"dimension": "", "values": []}, "matrixify_topn_value_columns":
+  10, "matrixify_topn_order_columns": "desc", "matrixify_enable_vertical_layout":
+  false, "matrixify_show_row_labels": true, "matrixify_mode_rows": "dimensions", "matrixify_dimension_selection_mode_rows":
+  "members", "matrixify_dimension_rows": {"dimension": "", "values": []}, "matrixify_topn_value_rows":
+  10, "matrixify_topn_order_rows": "desc", "matrixify_row_height": 300, "matrixify_fit_columns_dynamically":
+  true, "matrixify_charts_per_row": 4, "matrixify_cell_title_template": "", "metric":
+  {"aggregate": "COUNT", "column": {"column_name": "user_id"}, "datasourceWarning":
+  false, "expressionType": "SIMPLE", "hasCustomLabel": false, "label": "COUNT(user_id)",
+  "optionName": "metric_user_id", "sqlExpression": null}, "adhoc_filters": [{"expressionType":
+  "SIMPLE", "subject": "date", "operator": "TEMPORAL_RANGE", "comparator": "No filter",
+  "clause": "WHERE", "sqlExpression": null, "isExtra": false, "isNew": false, "datasourceWarning":
+  false, "filterOptionName": "filter_wf52nhycj1i_2643mv9jg4r"}, {"expressionType":
+  "SIMPLE", "subject": "platform", "operator": "IN", "operatorId": "IN", "comparator":
+  ["mobile_web"], "clause": "WHERE", "sqlExpression": null, "isExtra": false, "isNew":
+  false, "datasourceWarning": false, "filterOptionName": "filter_n4iikn4jt69_5pwnfophivj"}],
+  "header_font_size": 0.4, "subtitle": "Mobile Web", "subtitle_font_size": 0.15, "show_metric_name":
+  false, "y_axis_format": "SMART_NUMBER", "time_format": "smart_date", "force_timestamp_formatting":
+  false, "conditional_formatting": [], "extra_form_data": {}, "dashboards": [19],
+  "force": false, "result_format": "json", "result_type": "full"}, "result_format":
+  "json", "result_type": "full"}'
+cache_timeout: null
+uuid: a3a5fc36-850d-4a6a-8a0d-530b1b8d96a1
+version: 1.0.0
+dataset_uuid: c5539cea-adeb-4112-95ef-74e802fa66b3
+tags: []

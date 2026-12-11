@@ -1,0 +1,1266 @@
+dashboard_title: Workaroo Example - User Dashboard
+description: null
+css: ''
+slug: null
+certified_by: ''
+certification_details: ''
+published: true
+uuid: abff0fb1-fed9-4310-a20d-f5a1097d4513
+position:
+  CHART-130:
+    children: []
+    id: CHART-130
+    meta:
+      chartId: 174758315
+      height: 41
+      sliceName: 7 Day Retention
+      uuid: f751849c-6377-419f-92b5-0f361c974fcd
+      width: 3
+    parents:
+    - ROOT_ID
+    - TABS-pR46v_b9_P2UZR1JTTQ_V
+    - TAB-Zxt0SIPzZ_ZBvQITA2mBL
+    - ROW-Bxvf2mE2cmGJj6HUrYcoc
+    type: CHART
+  CHART-131:
+    children: []
+    id: CHART-131
+    meta:
+      chartId: 369271408
+      height: 41
+      sliceName: 28 Day Retention
+      uuid: 2f24007a-3834-47c3-b15b-6d58595aa4db
+      width: 3
+    parents:
+    - ROOT_ID
+    - TABS-pR46v_b9_P2UZR1JTTQ_V
+    - TAB-Zxt0SIPzZ_ZBvQITA2mBL
+    - ROW-Bxvf2mE2cmGJj6HUrYcoc
+    type: CHART
+  CHART-132:
+    children: []
+    id: CHART-132
+    meta:
+      chartId: 619340322
+      height: 57
+      sliceName: Retention Curve by Cohort
+      uuid: d8e73b76-3059-400a-b74f-bd93adac0b10
+      width: 12
+    parents:
+    - ROOT_ID
+    - TABS-pR46v_b9_P2UZR1JTTQ_V
+    - TAB-Zxt0SIPzZ_ZBvQITA2mBL
+    - ROW-Yv7M4oyl-JaL-7hwk2tuq
+    type: CHART
+  CHART-133:
+    children: []
+    id: CHART-133
+    meta:
+      chartId: 1854212860
+      height: 41
+      sliceName: Active Customers (This Month)
+      uuid: b0447b0e-c683-45aa-9003-70e1324d3a0e
+      width: 3
+    parents:
+    - ROOT_ID
+    - TABS-pR46v_b9_P2UZR1JTTQ_V
+    - TAB-S4nwf61YlWo0Pf744O2RC
+    - ROW-CDSJMWvN-A0XXYrHhQY9b
+    type: CHART
+  CHART-134:
+    children: []
+    id: CHART-134
+    meta:
+      chartId: 140544456
+      height: 41
+      sliceName: New This Month
+      uuid: bb5f7401-9747-4529-b5b2-e40f64e20ce9
+      width: 3
+    parents:
+    - ROOT_ID
+    - TABS-pR46v_b9_P2UZR1JTTQ_V
+    - TAB-S4nwf61YlWo0Pf744O2RC
+    - ROW-CDSJMWvN-A0XXYrHhQY9b
+    type: CHART
+  CHART-135:
+    children: []
+    id: CHART-135
+    meta:
+      chartId: 642964959
+      height: 64
+      sliceName: Customer Locations
+      uuid: 439fe17a-04be-4deb-84a3-9d5a6d135fa7
+      width: 8
+    parents:
+    - ROOT_ID
+    - TABS-pR46v_b9_P2UZR1JTTQ_V
+    - TAB-S4nwf61YlWo0Pf744O2RC
+    - ROW-WoRGs0qQ49TySpkkymryS
+    type: CHART
+  CHART-3Cl5ZlIwoVipQIFJAs0eP:
+    children: []
+    id: CHART-3Cl5ZlIwoVipQIFJAs0eP
+    meta:
+      chartId: 788001931
+      height: 50
+      sliceName: Customer Growth Over Time
+      uuid: 04e9784d-8d4f-41a7-a3bb-06118af91f5c
+      width: 8
+    parents:
+    - ROOT_ID
+    - TABS-pR46v_b9_P2UZR1JTTQ_V
+    - TAB-S4nwf61YlWo0Pf744O2RC
+    - ROW-v6Xl_PfgZ4us7IJ5oDTbO
+    type: CHART
+  CHART-AnztURXds3aPLrkeKs9e6:
+    children: []
+    id: CHART-AnztURXds3aPLrkeKs9e6
+    meta:
+      chartId: 1184361180
+      height: 50
+      sliceName: Customers by Plan
+      uuid: 20054e44-7d27-4549-ad59-fb7c771c6c96
+      width: 4
+    parents:
+    - ROOT_ID
+    - TABS-pR46v_b9_P2UZR1JTTQ_V
+    - TAB-S4nwf61YlWo0Pf744O2RC
+    - ROW-v6Xl_PfgZ4us7IJ5oDTbO
+    type: CHART
+  CHART-B0K4Xw8lGo74n8icTGYrH:
+    children: []
+    id: CHART-B0K4Xw8lGo74n8icTGYrH
+    meta:
+      chartId: 1053061501
+      height: 64
+      sliceName: Customers by Region
+      uuid: 2a63c15a-64ab-47ca-8c1e-1a59c0bd12c9
+      width: 4
+    parents:
+    - ROOT_ID
+    - TABS-pR46v_b9_P2UZR1JTTQ_V
+    - TAB-S4nwf61YlWo0Pf744O2RC
+    - ROW-WoRGs0qQ49TySpkkymryS
+    type: CHART
+  CHART-XHnQsERSZ4zJDEn7nrfag:
+    children: []
+    id: CHART-XHnQsERSZ4zJDEn7nrfag
+    meta:
+      chartId: 408731202
+      height: 47
+      sliceName: Sessions per Customer Trend
+      uuid: 840b7b16-b5c8-4e2e-8312-9c8e9aba73ac
+      width: 6
+    parents:
+    - ROOT_ID
+    - TABS-pR46v_b9_P2UZR1JTTQ_V
+    - TAB-ImqR0YZg_O3_7OYV7-Jd8
+    - ROW-wZrwqMeQjkY0-wZZZHCD7
+    type: CHART
+  CHART-explore-101-1:
+    children: []
+    id: CHART-explore-101-1
+    meta:
+      chartId: 1540210048
+      height: 60
+      sliceName: Activity Heatmap (Hour x Day of Week)
+      uuid: 638194b8-b4c2-4b45-acac-9d57135eafef
+      width: 8
+    parents:
+    - ROOT_ID
+    - TABS-pR46v_b9_P2UZR1JTTQ_V
+    - TAB-ImqR0YZg_O3_7OYV7-Jd8
+    - ROW-b8kr7uIipDW8D3AkdFbcr
+    type: CHART
+  CHART-explore-102-1:
+    children: []
+    id: CHART-explore-102-1
+    meta:
+      chartId: 1871506763
+      height: 60
+      sliceName: Users by Platform
+      uuid: 3e75c71c-0196-4ed4-90bb-60e9540eb742
+      width: 4
+    parents:
+    - ROOT_ID
+    - TABS-pR46v_b9_P2UZR1JTTQ_V
+    - TAB-ImqR0YZg_O3_7OYV7-Jd8
+    - ROW-b8kr7uIipDW8D3AkdFbcr
+    type: CHART
+  CHART-explore-103-1:
+    children: []
+    id: CHART-explore-103-1
+    meta:
+      chartId: 37575698
+      height: 47
+      sliceName: New Signups Over Time
+      uuid: 4df821f9-0abb-469e-928a-0cbcc27b1850
+      width: 6
+    parents:
+    - ROOT_ID
+    - TABS-pR46v_b9_P2UZR1JTTQ_V
+    - TAB-ImqR0YZg_O3_7OYV7-Jd8
+    - ROW-wZrwqMeQjkY0-wZZZHCD7
+    type: CHART
+  CHART-explore-104-1:
+    children: []
+    id: CHART-explore-104-1
+    meta:
+      chartId: 152686636
+      height: 50
+      sliceName: Stickiness (DAU/MAU) Over Time
+      uuid: d82f5aec-94d8-4e7e-a7cf-6daea49ee361
+      width: 6
+    parents:
+    - ROOT_ID
+    - TABS-pR46v_b9_P2UZR1JTTQ_V
+    - TAB-ImqR0YZg_O3_7OYV7-Jd8
+    - ROW--aHM_oDFWOl-1vVe7czzb
+    type: CHART
+  CHART-explore-105-1:
+    children: []
+    id: CHART-explore-105-1
+    meta:
+      chartId: 2109132193
+      height: 41
+      sliceName: Activation Rate
+      uuid: 2284f74d-f425-46bc-9bbb-3139618395ca
+      width: 3
+    parents:
+    - ROOT_ID
+    - TABS-pR46v_b9_P2UZR1JTTQ_V
+    - TAB-Zxt0SIPzZ_ZBvQITA2mBL
+    - ROW-Bxvf2mE2cmGJj6HUrYcoc
+    type: CHART
+  CHART-explore-106-1:
+    children: []
+    id: CHART-explore-106-1
+    meta:
+      chartId: 2013366088
+      height: 91
+      sliceName: Cohort Retention Heatmap
+      uuid: 61572f66-b3bd-48f1-8f19-030b8020e22f
+      width: 12
+    parents:
+    - ROOT_ID
+    - TABS-pR46v_b9_P2UZR1JTTQ_V
+    - TAB-Zxt0SIPzZ_ZBvQITA2mBL
+    - ROW-LssjJgFqE3gZLtWH0WiGM
+    type: CHART
+  CHART-explore-107-1:
+    children: []
+    id: CHART-explore-107-1
+    meta:
+      chartId: 1904170344
+      height: 41
+      sliceName: Total Customers
+      uuid: 0604e55e-83c2-4125-aeab-0ca6d4f90c8f
+      width: 3
+    parents:
+    - ROOT_ID
+    - TABS-pR46v_b9_P2UZR1JTTQ_V
+    - TAB-S4nwf61YlWo0Pf744O2RC
+    - ROW-CDSJMWvN-A0XXYrHhQY9b
+    type: CHART
+  CHART-explore-97-1:
+    children: []
+    id: CHART-explore-97-1
+    meta:
+      chartId: 749985812
+      height: 42
+      sliceName: DAU (Daily Active Users) - Workaroo Example
+      uuid: d48abada-6f05-4074-aa68-09177778f531
+      width: 3
+    parents:
+    - ROOT_ID
+    - TABS-pR46v_b9_P2UZR1JTTQ_V
+    - TAB-ImqR0YZg_O3_7OYV7-Jd8
+    - ROW-_VDfnTyiBz-EFNnNCB5Ty
+    type: CHART
+  CHART-explore-98-1:
+    children: []
+    id: CHART-explore-98-1
+    meta:
+      chartId: 2080673172
+      height: 42
+      sliceName: WAU (Weekly Active Users) - Workaroo Example
+      uuid: 8a92c283-f237-4d39-8adc-3d6848d8c9b5
+      width: 3
+    parents:
+    - ROOT_ID
+    - TABS-pR46v_b9_P2UZR1JTTQ_V
+    - TAB-ImqR0YZg_O3_7OYV7-Jd8
+    - ROW-_VDfnTyiBz-EFNnNCB5Ty
+    type: CHART
+  CHART-explore-99-1:
+    children: []
+    id: CHART-explore-99-1
+    meta:
+      chartId: 285213862
+      height: 42
+      sliceName: MAU (Monthly Active Users) - Workaroo Example
+      uuid: 2c9618ea-2d83-49d4-8413-332d6e1bafa4
+      width: 3
+    parents:
+    - ROOT_ID
+    - TABS-pR46v_b9_P2UZR1JTTQ_V
+    - TAB-ImqR0YZg_O3_7OYV7-Jd8
+    - ROW-_VDfnTyiBz-EFNnNCB5Ty
+    type: CHART
+  CHART-herfAfNwXC_-ls5BjsA-w:
+    children: []
+    id: CHART-herfAfNwXC_-ls5BjsA-w
+    meta:
+      chartId: 1249625432
+      height: 50
+      sliceName: Customers by Industry
+      uuid: ad7c7114-fdf5-4856-9e8e-46f2a9a68d65
+      width: 6
+    parents:
+    - ROOT_ID
+    - TABS-pR46v_b9_P2UZR1JTTQ_V
+    - TAB-S4nwf61YlWo0Pf744O2RC
+    - ROW-GVvPLUWFezrqGWyNeN4oT
+    type: CHART
+  CHART-iT6J4lJPccP0BXfPvsYrR:
+    children: []
+    id: CHART-iT6J4lJPccP0BXfPvsYrR
+    meta:
+      chartId: 1493637454
+      height: 50
+      sliceName: Active Users Over Time
+      uuid: 5ddf7b42-577e-4b9c-be3c-a44c8f98c829
+      width: 6
+    parents:
+    - ROOT_ID
+    - TABS-pR46v_b9_P2UZR1JTTQ_V
+    - TAB-ImqR0YZg_O3_7OYV7-Jd8
+    - ROW--aHM_oDFWOl-1vVe7czzb
+    type: CHART
+  CHART-xVCdzc6kki1iDH6lVaddY:
+    children: []
+    id: CHART-xVCdzc6kki1iDH6lVaddY
+    meta:
+      chartId: 1543407257
+      height: 50
+      sliceName: Customers by Size
+      uuid: 0da3887a-19e8-49f4-8f02-ef73e93b3c0d
+      width: 6
+    parents:
+    - ROOT_ID
+    - TABS-pR46v_b9_P2UZR1JTTQ_V
+    - TAB-S4nwf61YlWo0Pf744O2RC
+    - ROW-GVvPLUWFezrqGWyNeN4oT
+    type: CHART
+  DASHBOARD_VERSION_KEY: v2
+  HEADER_ID:
+    id: HEADER_ID
+    meta:
+      text: Workaroo Example - User Dashboard
+    type: HEADER
+  MARKDOWN-OTqo5tnLkNfWKSS9Fv3Jl:
+    children: []
+    id: MARKDOWN-OTqo5tnLkNfWKSS9Fv3Jl
+    meta:
+      code: "### \U0001F4CB About This Dashboard\n\U0001F998**Workaroo** is a fictional\
+        \ workflow automation and team collaboration platform used for demonstration\
+        \ purposes.\n\n⚠️ **This is example data**\n\nTrack user activity, engagement,\
+        \ and retention metrics. \n\nMonitor DAU/WAU/MAU trends, analyze cohort retention,\
+        \ and understand customer segmentation by plan, region, and industry."
+      height: 41
+      width: 3
+    parents:
+    - ROOT_ID
+    - TABS-pR46v_b9_P2UZR1JTTQ_V
+    - TAB-S4nwf61YlWo0Pf744O2RC
+    - ROW-CDSJMWvN-A0XXYrHhQY9b
+    type: MARKDOWN
+  MARKDOWN-PPYw3kH91DJt1--bJlW1Y:
+    children: []
+    id: MARKDOWN-PPYw3kH91DJt1--bJlW1Y
+    meta:
+      code: "### \U0001F4CB About This Dashboard\n\U0001F998**Workaroo** is a fictional\
+        \ workflow automation and team collaboration platform used for demonstration\
+        \ purposes.\n\n⚠️ **This is example data**\n\nTrack user activity, engagement,\
+        \ and retention metrics. \n\nMonitor DAU/WAU/MAU trends, analyze cohort retention,\
+        \ and understand customer segmentation by plan, region, and industry."
+      height: 42
+      width: 3
+    parents:
+    - ROOT_ID
+    - TABS-pR46v_b9_P2UZR1JTTQ_V
+    - TAB-ImqR0YZg_O3_7OYV7-Jd8
+    - ROW-_VDfnTyiBz-EFNnNCB5Ty
+    type: MARKDOWN
+  MARKDOWN-YoEMxHYJwgBVVSh7_kXk0:
+    children: []
+    id: MARKDOWN-YoEMxHYJwgBVVSh7_kXk0
+    meta:
+      code: "### \U0001F4CB About This Dashboard\n\U0001F998**Workaroo** is a fictional\
+        \ workflow automation and team collaboration platform used for demonstration\
+        \ purposes.\n\n⚠️ **This is example data**\n\nTrack user activity, engagement,\
+        \ and retention metrics. \n\nMonitor DAU/WAU/MAU trends, analyze cohort retention,\
+        \ and understand customer segmentation by plan, region, and industry."
+      height: 41
+      width: 3
+    parents:
+    - ROOT_ID
+    - TABS-pR46v_b9_P2UZR1JTTQ_V
+    - TAB-Zxt0SIPzZ_ZBvQITA2mBL
+    - ROW-Bxvf2mE2cmGJj6HUrYcoc
+    type: MARKDOWN
+  ROOT_ID:
+    children:
+    - TABS-pR46v_b9_P2UZR1JTTQ_V
+    id: ROOT_ID
+    type: ROOT
+  ROW--aHM_oDFWOl-1vVe7czzb:
+    children:
+    - CHART-iT6J4lJPccP0BXfPvsYrR
+    - CHART-explore-104-1
+    id: ROW--aHM_oDFWOl-1vVe7czzb
+    meta:
+      background: BACKGROUND_TRANSPARENT
+    parents:
+    - ROOT_ID
+    - TABS-pR46v_b9_P2UZR1JTTQ_V
+    - TAB-ImqR0YZg_O3_7OYV7-Jd8
+    type: ROW
+  ROW-Bxvf2mE2cmGJj6HUrYcoc:
+    children:
+    - MARKDOWN-YoEMxHYJwgBVVSh7_kXk0
+    - CHART-130
+    - CHART-131
+    - CHART-explore-105-1
+    id: ROW-Bxvf2mE2cmGJj6HUrYcoc
+    meta:
+      background: BACKGROUND_WHITE
+    parents:
+    - ROOT_ID
+    - TABS-pR46v_b9_P2UZR1JTTQ_V
+    - TAB-Zxt0SIPzZ_ZBvQITA2mBL
+    type: ROW
+  ROW-CDSJMWvN-A0XXYrHhQY9b:
+    children:
+    - MARKDOWN-OTqo5tnLkNfWKSS9Fv3Jl
+    - CHART-explore-107-1
+    - CHART-133
+    - CHART-134
+    id: ROW-CDSJMWvN-A0XXYrHhQY9b
+    meta:
+      background: BACKGROUND_WHITE
+    parents:
+    - ROOT_ID
+    - TABS-pR46v_b9_P2UZR1JTTQ_V
+    - TAB-S4nwf61YlWo0Pf744O2RC
+    type: ROW
+  ROW-GVvPLUWFezrqGWyNeN4oT:
+    children:
+    - CHART-herfAfNwXC_-ls5BjsA-w
+    - CHART-xVCdzc6kki1iDH6lVaddY
+    id: ROW-GVvPLUWFezrqGWyNeN4oT
+    meta:
+      background: BACKGROUND_TRANSPARENT
+    parents:
+    - ROOT_ID
+    - TABS-pR46v_b9_P2UZR1JTTQ_V
+    - TAB-S4nwf61YlWo0Pf744O2RC
+    type: ROW
+  ROW-LssjJgFqE3gZLtWH0WiGM:
+    children:
+    - CHART-explore-106-1
+    id: ROW-LssjJgFqE3gZLtWH0WiGM
+    meta:
+      background: BACKGROUND_TRANSPARENT
+    parents:
+    - ROOT_ID
+    - TABS-pR46v_b9_P2UZR1JTTQ_V
+    - TAB-Zxt0SIPzZ_ZBvQITA2mBL
+    type: ROW
+  ROW-WoRGs0qQ49TySpkkymryS:
+    children:
+    - CHART-135
+    - CHART-B0K4Xw8lGo74n8icTGYrH
+    id: ROW-WoRGs0qQ49TySpkkymryS
+    meta:
+      background: BACKGROUND_TRANSPARENT
+    parents:
+    - ROOT_ID
+    - TABS-pR46v_b9_P2UZR1JTTQ_V
+    - TAB-S4nwf61YlWo0Pf744O2RC
+    type: ROW
+  ROW-Yv7M4oyl-JaL-7hwk2tuq:
+    children:
+    - CHART-132
+    id: ROW-Yv7M4oyl-JaL-7hwk2tuq
+    meta:
+      background: BACKGROUND_TRANSPARENT
+    parents:
+    - ROOT_ID
+    - TABS-pR46v_b9_P2UZR1JTTQ_V
+    - TAB-Zxt0SIPzZ_ZBvQITA2mBL
+    type: ROW
+  ROW-_VDfnTyiBz-EFNnNCB5Ty:
+    children:
+    - MARKDOWN-PPYw3kH91DJt1--bJlW1Y
+    - CHART-explore-97-1
+    - CHART-explore-98-1
+    - CHART-explore-99-1
+    id: ROW-_VDfnTyiBz-EFNnNCB5Ty
+    meta:
+      background: BACKGROUND_WHITE
+    parents:
+    - ROOT_ID
+    - TABS-pR46v_b9_P2UZR1JTTQ_V
+    - TAB-ImqR0YZg_O3_7OYV7-Jd8
+    type: ROW
+  ROW-b8kr7uIipDW8D3AkdFbcr:
+    children:
+    - CHART-explore-101-1
+    - CHART-explore-102-1
+    id: ROW-b8kr7uIipDW8D3AkdFbcr
+    meta:
+      '0': ROOT_ID
+      '1': TABS-pR46v_b9_P2UZR1JTTQ_V
+      background: BACKGROUND_TRANSPARENT
+    parents:
+    - ROOT_ID
+    - TABS-pR46v_b9_P2UZR1JTTQ_V
+    - TAB-ImqR0YZg_O3_7OYV7-Jd8
+    type: ROW
+  ROW-v6Xl_PfgZ4us7IJ5oDTbO:
+    children:
+    - CHART-AnztURXds3aPLrkeKs9e6
+    - CHART-3Cl5ZlIwoVipQIFJAs0eP
+    id: ROW-v6Xl_PfgZ4us7IJ5oDTbO
+    meta:
+      background: BACKGROUND_TRANSPARENT
+    parents:
+    - ROOT_ID
+    - TABS-pR46v_b9_P2UZR1JTTQ_V
+    - TAB-S4nwf61YlWo0Pf744O2RC
+    type: ROW
+  ROW-wZrwqMeQjkY0-wZZZHCD7:
+    children:
+    - CHART-XHnQsERSZ4zJDEn7nrfag
+    - CHART-explore-103-1
+    id: ROW-wZrwqMeQjkY0-wZZZHCD7
+    meta:
+      background: BACKGROUND_TRANSPARENT
+    parents:
+    - ROOT_ID
+    - TABS-pR46v_b9_P2UZR1JTTQ_V
+    - TAB-ImqR0YZg_O3_7OYV7-Jd8
+    type: ROW
+  TAB-ImqR0YZg_O3_7OYV7-Jd8:
+    children:
+    - ROW-_VDfnTyiBz-EFNnNCB5Ty
+    - ROW--aHM_oDFWOl-1vVe7czzb
+    - ROW-b8kr7uIipDW8D3AkdFbcr
+    - ROW-wZrwqMeQjkY0-wZZZHCD7
+    id: TAB-ImqR0YZg_O3_7OYV7-Jd8
+    meta:
+      defaultText: Tab title
+      placeholder: Tab title
+      text: 📊 Activity Metrics
+    parents:
+    - ROOT_ID
+    - TABS-pR46v_b9_P2UZR1JTTQ_V
+    type: TAB
+  TAB-S4nwf61YlWo0Pf744O2RC:
+    children:
+    - ROW-CDSJMWvN-A0XXYrHhQY9b
+    - ROW-WoRGs0qQ49TySpkkymryS
+    - ROW-v6Xl_PfgZ4us7IJ5oDTbO
+    - ROW-GVvPLUWFezrqGWyNeN4oT
+    id: TAB-S4nwf61YlWo0Pf744O2RC
+    meta:
+      defaultText: Tab title
+      placeholder: Tab title
+      text: 🏢 Customers
+    parents:
+    - ROOT_ID
+    - TABS-pR46v_b9_P2UZR1JTTQ_V
+    type: TAB
+  TAB-Zxt0SIPzZ_ZBvQITA2mBL:
+    children:
+    - ROW-Bxvf2mE2cmGJj6HUrYcoc
+    - ROW-LssjJgFqE3gZLtWH0WiGM
+    - ROW-Yv7M4oyl-JaL-7hwk2tuq
+    id: TAB-Zxt0SIPzZ_ZBvQITA2mBL
+    meta:
+      defaultText: Tab title
+      placeholder: Tab title
+      text: 🔄 Retention
+    parents:
+    - ROOT_ID
+    - TABS-pR46v_b9_P2UZR1JTTQ_V
+    type: TAB
+  TABS-pR46v_b9_P2UZR1JTTQ_V:
+    children:
+    - TAB-ImqR0YZg_O3_7OYV7-Jd8
+    - TAB-Zxt0SIPzZ_ZBvQITA2mBL
+    - TAB-S4nwf61YlWo0Pf744O2RC
+    id: TABS-pR46v_b9_P2UZR1JTTQ_V
+    meta: {}
+    parents:
+    - ROOT_ID
+    type: TABS
+metadata:
+  chart_configuration:
+    '1493637454':
+      id: 1493637454
+      crossFilters:
+        scope: global
+        chartsInScope:
+        - 749985812
+        - 2080673172
+        - 285213862
+        - 1540210048
+        - 1871506763
+        - 37575698
+        - 152686636
+        - 2109132193
+        - 2013366088
+        - 1904170344
+        - 408731202
+        - 174758315
+        - 369271408
+        - 619340322
+        - 1854212860
+        - 140544456
+        - 642964959
+        - 1053061501
+        - 1184361180
+        - 1543407257
+        - 1249625432
+        - 788001931
+    '1871506763':
+      id: 1871506763
+      crossFilters:
+        scope: global
+        chartsInScope:
+        - 749985812
+        - 2080673172
+        - 285213862
+        - 1493637454
+        - 1540210048
+        - 37575698
+        - 152686636
+        - 2109132193
+        - 2013366088
+        - 1904170344
+        - 408731202
+        - 174758315
+        - 369271408
+        - 619340322
+        - 1854212860
+        - 140544456
+        - 642964959
+        - 1053061501
+        - 1184361180
+        - 1543407257
+        - 1249625432
+        - 788001931
+    '37575698':
+      id: 37575698
+      crossFilters:
+        scope: global
+        chartsInScope:
+        - 749985812
+        - 2080673172
+        - 285213862
+        - 1493637454
+        - 1540210048
+        - 1871506763
+        - 152686636
+        - 2109132193
+        - 2013366088
+        - 1904170344
+        - 408731202
+        - 174758315
+        - 369271408
+        - 619340322
+        - 1854212860
+        - 140544456
+        - 642964959
+        - 1053061501
+        - 1184361180
+        - 1543407257
+        - 1249625432
+        - 788001931
+    '152686636':
+      id: 152686636
+      crossFilters:
+        scope: global
+        chartsInScope:
+        - 749985812
+        - 2080673172
+        - 285213862
+        - 1493637454
+        - 1540210048
+        - 1871506763
+        - 37575698
+        - 2109132193
+        - 2013366088
+        - 1904170344
+        - 408731202
+        - 174758315
+        - 369271408
+        - 619340322
+        - 1854212860
+        - 140544456
+        - 642964959
+        - 1053061501
+        - 1184361180
+        - 1543407257
+        - 1249625432
+        - 788001931
+    '2013366088':
+      id: 2013366088
+      crossFilters:
+        scope: global
+        chartsInScope:
+        - 749985812
+        - 2080673172
+        - 285213862
+        - 1493637454
+        - 1540210048
+        - 1871506763
+        - 37575698
+        - 152686636
+        - 2109132193
+        - 1904170344
+        - 408731202
+        - 174758315
+        - 369271408
+        - 619340322
+        - 1854212860
+        - 140544456
+        - 642964959
+        - 1053061501
+        - 1184361180
+        - 1543407257
+        - 1249625432
+        - 788001931
+    '408731202':
+      id: 408731202
+      crossFilters:
+        scope: global
+        chartsInScope:
+        - 749985812
+        - 2080673172
+        - 285213862
+        - 1493637454
+        - 1540210048
+        - 1871506763
+        - 37575698
+        - 152686636
+        - 2109132193
+        - 2013366088
+        - 1904170344
+        - 174758315
+        - 369271408
+        - 619340322
+        - 1854212860
+        - 140544456
+        - 642964959
+        - 1053061501
+        - 1184361180
+        - 1543407257
+        - 1249625432
+        - 788001931
+    '619340322':
+      id: 619340322
+      crossFilters:
+        scope: global
+        chartsInScope:
+        - 749985812
+        - 2080673172
+        - 285213862
+        - 1493637454
+        - 1540210048
+        - 1871506763
+        - 37575698
+        - 152686636
+        - 2109132193
+        - 2013366088
+        - 1904170344
+        - 408731202
+        - 174758315
+        - 369271408
+        - 1854212860
+        - 140544456
+        - 642964959
+        - 1053061501
+        - 1184361180
+        - 1543407257
+        - 1249625432
+        - 788001931
+    '642964959':
+      id: 642964959
+      crossFilters:
+        scope: global
+        chartsInScope:
+        - 749985812
+        - 2080673172
+        - 285213862
+        - 1493637454
+        - 1540210048
+        - 1871506763
+        - 37575698
+        - 152686636
+        - 2109132193
+        - 2013366088
+        - 1904170344
+        - 408731202
+        - 174758315
+        - 369271408
+        - 619340322
+        - 1854212860
+        - 140544456
+        - 1053061501
+        - 1184361180
+        - 1543407257
+        - 1249625432
+        - 788001931
+    '1053061501':
+      id: 1053061501
+      crossFilters:
+        scope: global
+        chartsInScope:
+        - 749985812
+        - 2080673172
+        - 285213862
+        - 1493637454
+        - 1540210048
+        - 1871506763
+        - 37575698
+        - 152686636
+        - 2109132193
+        - 2013366088
+        - 1904170344
+        - 408731202
+        - 174758315
+        - 369271408
+        - 619340322
+        - 1854212860
+        - 140544456
+        - 642964959
+        - 1184361180
+        - 1543407257
+        - 1249625432
+        - 788001931
+    '1184361180':
+      id: 1184361180
+      crossFilters:
+        scope: global
+        chartsInScope:
+        - 749985812
+        - 2080673172
+        - 285213862
+        - 1493637454
+        - 1540210048
+        - 1871506763
+        - 37575698
+        - 152686636
+        - 2109132193
+        - 2013366088
+        - 1904170344
+        - 408731202
+        - 174758315
+        - 369271408
+        - 619340322
+        - 1854212860
+        - 140544456
+        - 642964959
+        - 1053061501
+        - 1543407257
+        - 1249625432
+        - 788001931
+    '1543407257':
+      id: 1543407257
+      crossFilters:
+        scope: global
+        chartsInScope:
+        - 749985812
+        - 2080673172
+        - 285213862
+        - 1493637454
+        - 1540210048
+        - 1871506763
+        - 37575698
+        - 152686636
+        - 2109132193
+        - 2013366088
+        - 1904170344
+        - 408731202
+        - 174758315
+        - 369271408
+        - 619340322
+        - 1854212860
+        - 140544456
+        - 642964959
+        - 1053061501
+        - 1184361180
+        - 1249625432
+        - 788001931
+    '1249625432':
+      id: 1249625432
+      crossFilters:
+        scope: global
+        chartsInScope:
+        - 749985812
+        - 2080673172
+        - 285213862
+        - 1493637454
+        - 1540210048
+        - 1871506763
+        - 37575698
+        - 152686636
+        - 2109132193
+        - 2013366088
+        - 1904170344
+        - 408731202
+        - 174758315
+        - 369271408
+        - 619340322
+        - 1854212860
+        - 140544456
+        - 642964959
+        - 1053061501
+        - 1184361180
+        - 1543407257
+        - 788001931
+    '788001931':
+      id: 788001931
+      crossFilters:
+        scope: global
+        chartsInScope:
+        - 749985812
+        - 2080673172
+        - 285213862
+        - 1493637454
+        - 1540210048
+        - 1871506763
+        - 37575698
+        - 152686636
+        - 2109132193
+        - 2013366088
+        - 1904170344
+        - 408731202
+        - 174758315
+        - 369271408
+        - 619340322
+        - 1854212860
+        - 140544456
+        - 642964959
+        - 1053061501
+        - 1184361180
+        - 1543407257
+        - 1249625432
+  global_chart_configuration:
+    scope:
+      rootPath:
+      - ROOT_ID
+      excluded: []
+    chartsInScope:
+    - 749985812
+    - 2080673172
+    - 285213862
+    - 1493637454
+    - 1540210048
+    - 1871506763
+    - 37575698
+    - 152686636
+    - 2109132193
+    - 2013366088
+    - 1904170344
+    - 408731202
+    - 174758315
+    - 369271408
+    - 619340322
+    - 1854212860
+    - 140544456
+    - 642964959
+    - 1053061501
+    - 1184361180
+    - 1543407257
+    - 1249625432
+    - 788001931
+  color_scheme: presetColors
+  refresh_frequency: 0
+  expanded_slices: {}
+  label_colors: {}
+  timed_refresh_immune_slices: []
+  cross_filters_enabled: true
+  default_filters: '{}'
+  native_filter_configuration:
+  - cascadeParentIds: []
+    controlValues:
+      enableEmptyFilter: false
+      timeShift: false
+    defaultDataMask:
+      extraFormData: {}
+      filterState: {}
+      ownState: {}
+    description: ''
+    filterType: filter_time
+    id: NATIVE_FILTER-Rt2dGBvJDNlo6-kLkpa31
+    name: Date Range
+    scope:
+      excluded:
+      - 1871506763
+      - 37575698
+      - 152686636
+      - 2109132193
+      - 2013366088
+      - 1904170344
+      rootPath:
+      - ROOT_ID
+    targets:
+    - {}
+    type: NATIVE_FILTER
+    chartsInScope:
+    - 2080673172
+    - 1493637454
+    - 619340322
+    - 1854212860
+    - 140544456
+    - 642964959
+    - 749985812
+    - 1053061501
+    - 1184361180
+    - 788001931
+    - 1543407257
+    - 1249625432
+    - 408731202
+    - 285213862
+    - 1540210048
+    - 174758315
+    - 369271408
+    tabsInScope:
+    - TAB-ImqR0YZg_O3_7OYV7-Jd8
+    - TAB-Zxt0SIPzZ_ZBvQITA2mBL
+    - TAB-S4nwf61YlWo0Pf744O2RC
+  - id: NATIVE_FILTER-lUptA_9WKXcIziTV4QgR0
+    type: NATIVE_FILTER
+    name: Region
+    filterType: filter_select
+    description: ''
+    targets:
+    - column:
+        name: region
+      datasetUuid: 2739226a-114e-45da-a0b2-28501f0bc42f
+    scope:
+      rootPath:
+      - ROOT_ID
+      excluded:
+      - 174758315
+      - 369271408
+      - 619340322
+      - 2109132193
+      - 2013366088
+    controlValues:
+      enableEmptyFilter: false
+      defaultToFirstItem: false
+      creatable: true
+      multiSelect: true
+      searchAllOptions: false
+      inverseSelection: false
+    defaultDataMask:
+      extraFormData: {}
+      filterState: {}
+      ownState: {}
+    cascadeParentIds: []
+    sortMetric: null
+    chartsInScope:
+    - 152686636
+    - 1904170344
+    - 2080673172
+    - 1493637454
+    - 37575698
+    - 1854212860
+    - 140544456
+    - 642964959
+    - 749985812
+    - 1053061501
+    - 1184361180
+    - 788001931
+    - 1543407257
+    - 1249625432
+    - 408731202
+    - 285213862
+    - 1540210048
+    - 1871506763
+    tabsInScope:
+    - TAB-ImqR0YZg_O3_7OYV7-Jd8
+    - TAB-S4nwf61YlWo0Pf744O2RC
+  - id: NATIVE_FILTER-jupgDnCuuqq3QjZGOYdEk
+    type: NATIVE_FILTER
+    name: Plan
+    filterType: filter_select
+    description: ''
+    targets:
+    - column:
+        name: current_plan
+      datasetUuid: 2739226a-114e-45da-a0b2-28501f0bc42f
+    scope:
+      rootPath:
+      - ROOT_ID
+      excluded:
+      - 174758315
+      - 369271408
+      - 619340322
+      - 2109132193
+      - 2013366088
+    controlValues:
+      enableEmptyFilter: false
+      defaultToFirstItem: false
+      creatable: true
+      multiSelect: true
+      searchAllOptions: false
+      inverseSelection: false
+    defaultDataMask:
+      extraFormData: {}
+      filterState: {}
+      ownState: {}
+    cascadeParentIds: []
+    sortMetric: null
+    chartsInScope:
+    - 152686636
+    - 1904170344
+    - 2080673172
+    - 1493637454
+    - 37575698
+    - 1854212860
+    - 140544456
+    - 642964959
+    - 749985812
+    - 1053061501
+    - 1184361180
+    - 788001931
+    - 1543407257
+    - 1249625432
+    - 408731202
+    - 285213862
+    - 1540210048
+    - 1871506763
+    tabsInScope:
+    - TAB-ImqR0YZg_O3_7OYV7-Jd8
+    - TAB-S4nwf61YlWo0Pf744O2RC
+  - id: NATIVE_FILTER-x6yDvDQ7I3-jzchRzovYi
+    type: NATIVE_FILTER
+    name: Industry
+    filterType: filter_select
+    description: ''
+    targets:
+    - column:
+        name: industry_name
+      datasetUuid: 2739226a-114e-45da-a0b2-28501f0bc42f
+    scope:
+      rootPath:
+      - ROOT_ID
+      excluded:
+      - 174758315
+      - 369271408
+      - 619340322
+      - 2109132193
+      - 2013366088
+    controlValues:
+      enableEmptyFilter: false
+      defaultToFirstItem: false
+      creatable: true
+      multiSelect: true
+      searchAllOptions: false
+      inverseSelection: false
+    defaultDataMask:
+      extraFormData: {}
+      filterState: {}
+      ownState: {}
+    cascadeParentIds: []
+    sortMetric: null
+    chartsInScope:
+    - 152686636
+    - 1904170344
+    - 2080673172
+    - 1493637454
+    - 37575698
+    - 1854212860
+    - 140544456
+    - 642964959
+    - 749985812
+    - 1053061501
+    - 1184361180
+    - 788001931
+    - 1543407257
+    - 1249625432
+    - 408731202
+    - 285213862
+    - 1540210048
+    - 1871506763
+    tabsInScope:
+    - TAB-ImqR0YZg_O3_7OYV7-Jd8
+    - TAB-S4nwf61YlWo0Pf744O2RC
+  - id: NATIVE_FILTER-9P75i1bb_4FOywc4TySDG
+    type: NATIVE_FILTER
+    name: Company Size
+    filterType: filter_select
+    description: ''
+    targets:
+    - column:
+        name: company_size
+      datasetUuid: 2739226a-114e-45da-a0b2-28501f0bc42f
+    scope:
+      rootPath:
+      - ROOT_ID
+      excluded:
+      - 174758315
+      - 369271408
+      - 619340322
+      - 2109132193
+      - 2013366088
+    controlValues:
+      enableEmptyFilter: false
+      defaultToFirstItem: false
+      creatable: true
+      multiSelect: true
+      searchAllOptions: false
+      inverseSelection: false
+    defaultDataMask:
+      extraFormData: {}
+      filterState: {}
+      ownState: {}
+    cascadeParentIds: []
+    sortMetric: null
+    chartsInScope:
+    - 152686636
+    - 1904170344
+    - 2080673172
+    - 1493637454
+    - 37575698
+    - 1854212860
+    - 140544456
+    - 642964959
+    - 749985812
+    - 1053061501
+    - 1184361180
+    - 788001931
+    - 1543407257
+    - 1249625432
+    - 408731202
+    - 285213862
+    - 1540210048
+    - 1871506763
+    tabsInScope:
+    - TAB-ImqR0YZg_O3_7OYV7-Jd8
+    - TAB-S4nwf61YlWo0Pf744O2RC
+  filter_bar_orientation: HORIZONTAL
+  chart_customization_config: []
+  color_scheme_domain: []
+  shared_label_colors: []
+  map_label_colors: {}
+theme_uuid: null
+version: 1.0.0
+tags:
+- Examples

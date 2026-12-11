@@ -1,0 +1,264 @@
+table_name: Workaroo - Daily Activity with Customer Info
+main_dttm_col: date
+currency_code_column: null
+description: Daily per-customer product usage joined with customer firmographics (industry,
+  size, country, plan). Built on workaroo_daily_customer_activity and workaroo_customers.
+default_endpoint: null
+offset: 0
+cache_timeout: null
+catalog: preset_qa
+schema: public
+sql: "SELECT \n    dca.date,\n    dca.customer_id,\n    dca.active_users,\n    dca.total_sessions,\n\
+  \    dca.total_events,\n    dca.tasks_created,\n    dca.tasks_completed,\n    dca.projects_created,\n\
+  \    dca.integrations_used,\n    dca.api_calls,\n    dca.avg_session_duration_seconds,\n\
+  \    c.customer_name,\n    c.current_plan,\n    c.region,\n    c.industry_name,\n\
+  \    c.employee_count_range\nFROM workaroo_daily_customer_activity dca\nJOIN workaroo_customers\
+  \ c ON dca.customer_id = c.customer_id"
+params: null
+template_params: null
+filter_select_enabled: true
+fetch_values_predicate: null
+extra: null
+normalize_columns: false
+always_filter_main_dttm: false
+folders: null
+uuid: 7bc62f3a-b7a7-40c0-ac1a-ce42ffa5a997
+metrics:
+- metric_name: count
+  verbose_name: COUNT(*)
+  metric_type: count
+  expression: COUNT(*)
+  description: Number of rows.
+  d3format: null
+  currency: null
+  extra: null
+  warning_text: null
+  uuid: e98aa1b4-dd5e-4965-a0b5-b468e5e36f29
+columns:
+- column_name: integrations_used
+  verbose_name: null
+  is_dttm: false
+  is_active: true
+  type: LONGINTEGER
+  advanced_data_type: null
+  groupby: true
+  filterable: true
+  expression: null
+  description: Number of integrations used that day.
+  python_date_format: null
+  datetime_format: null
+  extra: null
+  uuid: 07de30a4-2311-46b9-9a82-318ee06018bd
+- column_name: customer_id
+  verbose_name: null
+  is_dttm: false
+  is_active: true
+  type: LONGINTEGER
+  advanced_data_type: null
+  groupby: true
+  filterable: true
+  expression: null
+  description: Workaroo customer account ID (joins to workaroo_customers).
+  python_date_format: null
+  datetime_format: null
+  extra: null
+  uuid: 20234243-e02a-4950-9183-05ea7ff7c317
+- column_name: avg_session_duration_seconds
+  verbose_name: null
+  is_dttm: false
+  is_active: true
+  type: LONGINTEGER
+  advanced_data_type: null
+  groupby: true
+  filterable: true
+  expression: null
+  description: Average session length in seconds.
+  python_date_format: null
+  datetime_format: null
+  extra: null
+  uuid: 8b904e54-681b-465a-8158-dde0383094e0
+- column_name: active_users
+  verbose_name: null
+  is_dttm: false
+  is_active: true
+  type: LONGINTEGER
+  advanced_data_type: null
+  groupby: true
+  filterable: true
+  expression: null
+  description: Number of the customer's users active that day.
+  python_date_format: null
+  datetime_format: null
+  extra: null
+  uuid: dc52d01f-5755-40a9-8d0b-e526ae850b6e
+- column_name: total_sessions
+  verbose_name: null
+  is_dttm: false
+  is_active: true
+  type: LONGINTEGER
+  advanced_data_type: null
+  groupby: true
+  filterable: true
+  expression: null
+  description: Total sessions that day.
+  python_date_format: null
+  datetime_format: null
+  extra: null
+  uuid: 68c55b05-978c-4a16-b500-db44161b718e
+- column_name: industry_name
+  verbose_name: null
+  is_dttm: false
+  is_active: true
+  type: STRING
+  advanced_data_type: null
+  groupby: true
+  filterable: true
+  expression: null
+  description: Customer's industry.
+  python_date_format: null
+  datetime_format: null
+  extra: null
+  uuid: 0a7a535c-0766-45f1-a566-a84307152be8
+- column_name: projects_created
+  verbose_name: null
+  is_dttm: false
+  is_active: true
+  type: LONGINTEGER
+  advanced_data_type: null
+  groupby: true
+  filterable: true
+  expression: null
+  description: Projects created that day.
+  python_date_format: null
+  datetime_format: null
+  extra: null
+  uuid: 7f3715e7-602d-4156-9ae9-7fa424f936a0
+- column_name: current_plan
+  verbose_name: null
+  is_dttm: false
+  is_active: true
+  type: STRING
+  advanced_data_type: null
+  groupby: true
+  filterable: true
+  expression: null
+  description: Customer's current plan (free, pro, enterprise, or churned).
+  python_date_format: null
+  datetime_format: null
+  extra: null
+  uuid: eef61f6f-81d4-4dec-b6e3-a020ff38e98e
+- column_name: date
+  verbose_name: null
+  is_dttm: true
+  is_active: true
+  type: DATETIME
+  advanced_data_type: null
+  groupby: true
+  filterable: true
+  expression: '"date" + make_interval(days => (floor((CURRENT_DATE - DATE ''2026-12-31'')
+    / 7.0) * 7)::int)'
+  description: Activity date.
+  python_date_format: null
+  datetime_format: null
+  extra: null
+  uuid: 80c98fe0-3a14-4fec-9b1a-97c86da652e4
+- column_name: employee_count_range
+  verbose_name: null
+  is_dttm: false
+  is_active: true
+  type: STRING
+  advanced_data_type: null
+  groupby: true
+  filterable: true
+  expression: null
+  description: Customer company size band by number of employees.
+  python_date_format: null
+  datetime_format: null
+  extra: null
+  uuid: 16054f48-e778-421a-84f5-b8d98d4c4a18
+- column_name: customer_name
+  verbose_name: null
+  is_dttm: false
+  is_active: true
+  type: STRING
+  advanced_data_type: null
+  groupby: true
+  filterable: true
+  expression: null
+  description: Customer company name.
+  python_date_format: null
+  datetime_format: null
+  extra: null
+  uuid: fb886b75-4eec-43b2-a601-acfc2cbdbaf9
+- column_name: tasks_created
+  verbose_name: null
+  is_dttm: false
+  is_active: true
+  type: LONGINTEGER
+  advanced_data_type: null
+  groupby: true
+  filterable: true
+  expression: null
+  description: Tasks created that day.
+  python_date_format: null
+  datetime_format: null
+  extra: null
+  uuid: 0fa38783-56a4-457a-bc68-5c332d9d14f5
+- column_name: total_events
+  verbose_name: null
+  is_dttm: false
+  is_active: true
+  type: LONGINTEGER
+  advanced_data_type: null
+  groupby: true
+  filterable: true
+  expression: null
+  description: Total product events that day.
+  python_date_format: null
+  datetime_format: null
+  extra: null
+  uuid: 766cdef0-a6c7-4a96-b358-45ceef5a7b48
+- column_name: api_calls
+  verbose_name: null
+  is_dttm: false
+  is_active: true
+  type: LONGINTEGER
+  advanced_data_type: null
+  groupby: true
+  filterable: true
+  expression: null
+  description: API calls made that day.
+  python_date_format: null
+  datetime_format: null
+  extra: null
+  uuid: a4817cf1-4517-4b1e-8a66-6a7688f1ec89
+- column_name: region
+  verbose_name: null
+  is_dttm: false
+  is_active: true
+  type: STRING
+  advanced_data_type: null
+  groupby: true
+  filterable: true
+  expression: null
+  description: Geographic region (APAC, EMEA, LATAM; empty for North America).
+  python_date_format: null
+  datetime_format: null
+  extra: null
+  uuid: 2d446169-a373-482b-937d-b3f869546895
+- column_name: tasks_completed
+  verbose_name: null
+  is_dttm: false
+  is_active: true
+  type: LONGINTEGER
+  advanced_data_type: null
+  groupby: true
+  filterable: true
+  expression: null
+  description: Tasks completed that day.
+  python_date_format: null
+  datetime_format: null
+  extra: null
+  uuid: ba226b99-5d1f-4789-a888-be5a3c33eaaa
+version: 1.0.0
+database_uuid: a2dc77af-e654-49bb-b321-40f6b559a1ee

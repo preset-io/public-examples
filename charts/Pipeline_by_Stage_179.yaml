@@ -1,0 +1,128 @@
+slice_name: Pipeline by Stage
+description: null
+certified_by: null
+certification_details: null
+viz_type: funnel
+params:
+  datasource: 85__table
+  viz_type: funnel
+  slice_id: 179
+  matrixify_enable_horizontal_layout: false
+  matrixify_show_column_headers: true
+  matrixify_mode_columns: metrics
+  matrixify_dimension_selection_mode_columns: members
+  matrixify_dimension_columns:
+    dimension: ''
+    values: []
+  matrixify_topn_value_columns: 10
+  matrixify_topn_order_columns: desc
+  matrixify_enable_vertical_layout: false
+  matrixify_show_row_labels: true
+  matrixify_mode_rows: dimensions
+  matrixify_dimension_selection_mode_rows: members
+  matrixify_dimension_rows:
+    dimension: ''
+    values: []
+  matrixify_topn_value_rows: 10
+  matrixify_topn_order_rows: desc
+  matrixify_row_height: 300
+  matrixify_fit_columns_dynamically: true
+  matrixify_charts_per_row: 4
+  matrixify_cell_title_template: ''
+  groupby:
+  - stage
+  metric:
+    expressionType: SIMPLE
+    column:
+      advanced_data_type: null
+      certification_details: null
+      certified_by: null
+      column_name: value
+      description: null
+      expression: null
+      filterable: true
+      groupby: true
+      id: 1441
+      is_certified: false
+      is_dttm: false
+      python_date_format: null
+      type: DECIMAL
+      type_generic: 0
+      uuid: c6277357-6964-4d52-939b-0860a7964658
+      verbose_name: null
+      warning_markdown: null
+    aggregate: SUM
+    sqlExpression: null
+    datasourceWarning: false
+    hasCustomLabel: false
+    label: SUM(value)
+    optionName: metric_d3b4n5owcy_4sjxeitqd1f
+  adhoc_filters:
+  - clause: WHERE
+    comparator:
+    - closed_won
+    - closed_lost
+    expressionType: SIMPLE
+    operator: NOT IN
+    subject: stage
+  row_limit: 10
+  sort_by_metric: true
+  percent_calculation_type: first_step
+  color_scheme: presetColors
+  show_legend: true
+  legendOrientation: top
+  label_type: 0
+  tooltip_label_type: 5
+  number_format: SMART_NUMBER
+  show_labels: true
+  show_tooltip_labels: true
+  extra_form_data: {}
+  dashboards:
+  - 17
+query_context: '{"datasource": {"id": 85, "type": "table"}, "force": false, "queries":
+  [{"filters": [{"col": "stage", "op": "NOT IN", "val": ["closed_won", "closed_lost"]}],
+  "extras": {"having": "", "where": ""}, "applied_time_extras": {}, "columns": ["stage"],
+  "metrics": [{"expressionType": "SIMPLE", "column": {"advanced_data_type": null,
+  "certification_details": null, "certified_by": null, "column_name": "value", "description":
+  null, "expression": null, "filterable": true, "groupby": true, "id": 1441, "is_certified":
+  false, "is_dttm": false, "python_date_format": null, "type": "DECIMAL", "type_generic":
+  0, "uuid": "c6277357-6964-4d52-939b-0860a7964658", "verbose_name": null, "warning_markdown":
+  null}, "aggregate": "SUM", "sqlExpression": null, "datasourceWarning": false, "hasCustomLabel":
+  false, "label": "SUM(value)", "optionName": "metric_d3b4n5owcy_4sjxeitqd1f"}], "orderby":
+  [[{"expressionType": "SIMPLE", "column": {"advanced_data_type": null, "certification_details":
+  null, "certified_by": null, "column_name": "value", "description": null, "expression":
+  null, "filterable": true, "groupby": true, "id": 1441, "is_certified": false, "is_dttm":
+  false, "python_date_format": null, "type": "DECIMAL", "type_generic": 0, "uuid":
+  "c6277357-6964-4d52-939b-0860a7964658", "verbose_name": null, "warning_markdown":
+  null}, "aggregate": "SUM", "sqlExpression": null, "datasourceWarning": false, "hasCustomLabel":
+  false, "label": "SUM(value)", "optionName": "metric_d3b4n5owcy_4sjxeitqd1f"}, false]],
+  "annotation_layers": [], "row_limit": 10, "series_limit": 0, "group_others_when_limit_reached":
+  false, "order_desc": true, "url_params": {}, "custom_params": {}, "custom_form_data":
+  {}}], "form_data": {"datasource": "85__table", "viz_type": "funnel", "slice_id":
+  179, "matrixify_enable_horizontal_layout": false, "matrixify_show_column_headers":
+  true, "matrixify_mode_columns": "metrics", "matrixify_dimension_selection_mode_columns":
+  "members", "matrixify_dimension_columns": {"dimension": "", "values": []}, "matrixify_topn_value_columns":
+  10, "matrixify_topn_order_columns": "desc", "matrixify_enable_vertical_layout":
+  false, "matrixify_show_row_labels": true, "matrixify_mode_rows": "dimensions", "matrixify_dimension_selection_mode_rows":
+  "members", "matrixify_dimension_rows": {"dimension": "", "values": []}, "matrixify_topn_value_rows":
+  10, "matrixify_topn_order_rows": "desc", "matrixify_row_height": 300, "matrixify_fit_columns_dynamically":
+  true, "matrixify_charts_per_row": 4, "matrixify_cell_title_template": "", "groupby":
+  ["stage"], "metric": {"expressionType": "SIMPLE", "column": {"advanced_data_type":
+  null, "certification_details": null, "certified_by": null, "column_name": "value",
+  "description": null, "expression": null, "filterable": true, "groupby": true, "id":
+  1441, "is_certified": false, "is_dttm": false, "python_date_format": null, "type":
+  "DECIMAL", "type_generic": 0, "uuid": "c6277357-6964-4d52-939b-0860a7964658", "verbose_name":
+  null, "warning_markdown": null}, "aggregate": "SUM", "sqlExpression": null, "datasourceWarning":
+  false, "hasCustomLabel": false, "label": "SUM(value)", "optionName": "metric_d3b4n5owcy_4sjxeitqd1f"},
+  "adhoc_filters": [{"clause": "WHERE", "comparator": ["closed_won", "closed_lost"],
+  "expressionType": "SIMPLE", "operator": "NOT IN", "subject": "stage"}], "row_limit":
+  10, "sort_by_metric": true, "percent_calculation_type": "first_step", "color_scheme":
+  "presetColors", "show_legend": true, "legendOrientation": "top", "label_type": 0,
+  "tooltip_label_type": 5, "number_format": "SMART_NUMBER", "show_labels": true, "show_tooltip_labels":
+  true, "extra_form_data": {}, "dashboards": [17], "force": false, "result_format":
+  "json", "result_type": "full"}, "result_format": "json", "result_type": "full"}'
+cache_timeout: null
+uuid: d3baaf57-ef3f-4707-8755-e35eee2dba24
+version: 1.0.0
+dataset_uuid: e488c5d5-e5f1-4e20-b192-5a94d6d738e1
+tags: []

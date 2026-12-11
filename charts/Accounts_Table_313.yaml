@@ -1,0 +1,251 @@
+slice_name: Accounts Table
+description: null
+certified_by: null
+certification_details: null
+viz_type: ag-grid-table
+params:
+  datasource: 74__table
+  viz_type: ag-grid-table
+  slice_id: 313
+  matrixify_enable_horizontal_layout: false
+  matrixify_show_column_headers: true
+  matrixify_mode_columns: metrics
+  matrixify_dimension_selection_mode_columns: members
+  matrixify_dimension_columns:
+    dimension: ''
+    values: []
+  matrixify_topn_value_columns: 10
+  matrixify_topn_order_columns: desc
+  matrixify_enable_vertical_layout: false
+  matrixify_show_row_labels: true
+  matrixify_mode_rows: dimensions
+  matrixify_dimension_selection_mode_rows: members
+  matrixify_dimension_rows:
+    dimension: ''
+    values: []
+  matrixify_topn_value_rows: 10
+  matrixify_topn_order_rows: desc
+  matrixify_row_height: 300
+  matrixify_fit_columns_dynamically: true
+  matrixify_charts_per_row: 4
+  matrixify_cell_title_template: ''
+  query_mode: aggregate
+  groupby:
+  - customer_name
+  - current_plan
+  - health_tier
+  temporal_columns_lookup:
+    calculated_at: true
+  metrics:
+  - aggregate: AVG
+    column:
+      column_name: overall_score
+    datasourceWarning: false
+    expressionType: SIMPLE
+    hasCustomLabel: true
+    label: Health Score
+    optionName: metric_overall_score
+    sqlExpression: null
+  - aggregate: SUM
+    column:
+      column_name: mrr
+    datasourceWarning: false
+    expressionType: SIMPLE
+    hasCustomLabel: true
+    label: MRR
+    optionName: metric_mrr
+    sqlExpression: null
+  all_columns:
+  - customer_name
+  - current_plan
+  - health_tier
+  percent_metrics: []
+  adhoc_filters:
+  - clause: WHERE
+    subject: calculated_at
+    operator: TEMPORAL_RANGE
+    comparator: No filter
+    expressionType: SIMPLE
+  order_by_cols: []
+  row_limit: 1000
+  order_desc: true
+  show_totals: false
+  table_timestamp_format: smart_date
+  include_search: true
+  allow_render_html: true
+  show_raw_record_totals: false
+  show_cell_bars: true
+  align_pn: false
+  color_pn: true
+  comparison_color_enabled: false
+  comparison_color_scheme: Green
+  table_state:
+    columnState:
+    - colId: customer_name
+      width: 123
+      hide: false
+      pinned: null
+      sort: null
+      sortIndex: null
+      aggFunc: null
+      rowGroup: false
+      rowGroupIndex: null
+      pivot: false
+      pivotIndex: null
+      flex: 1
+    - colId: current_plan
+      width: 123
+      hide: false
+      pinned: null
+      sort: null
+      sortIndex: null
+      aggFunc: null
+      rowGroup: false
+      rowGroupIndex: null
+      pivot: false
+      pivotIndex: null
+      flex: 1
+    - colId: health_tier
+      width: 122
+      hide: false
+      pinned: null
+      sort: null
+      sortIndex: null
+      aggFunc: null
+      rowGroup: false
+      rowGroupIndex: null
+      pivot: false
+      pivotIndex: null
+      flex: 1
+    - colId: Health Score
+      width: 123
+      hide: false
+      pinned: null
+      sort: null
+      sortIndex: null
+      aggFunc: Metric total
+      rowGroup: false
+      rowGroupIndex: null
+      pivot: false
+      pivotIndex: null
+      flex: 1
+    - colId: MRR
+      width: 123
+      hide: false
+      pinned: null
+      sort: null
+      sortIndex: null
+      aggFunc: Metric total
+      rowGroup: false
+      rowGroupIndex: null
+      pivot: false
+      pivotIndex: null
+      flex: 1
+    sortModel: []
+    filterModel: {}
+    metricSqlExpressions:
+      count: COUNT(*)
+      '%count': COUNT(*)
+      score_id: score_id
+      SCORE_ID: score_id
+      customer_id: customer_id
+      CUSTOMER_ID: customer_id
+      calculated_at: calculated_at
+      CALCULATED_AT: calculated_at
+      overall_score: overall_score
+      OVERALL_SCORE: overall_score
+      usage_score: usage_score
+      USAGE_SCORE: usage_score
+      engagement_score: engagement_score
+      ENGAGEMENT_SCORE: engagement_score
+      support_score: support_score
+      SUPPORT_SCORE: support_score
+      health_tier: health_tier
+      HEALTH_TIER: health_tier
+      customer_name: customer_name
+      CUSTOMER_NAME: customer_name
+      current_plan: current_plan
+      CURRENT_PLAN: current_plan
+      region: region
+      REGION: region
+      industry_name: industry_name
+      INDUSTRY_NAME: industry_name
+      employee_count_range: employee_count_range
+      EMPLOYEE_COUNT_RANGE: employee_count_range
+      mrr: mrr
+      MRR: mrr
+    pagination:
+      page: 0
+      pageSize: 100
+  comparison_type: values
+  extra_form_data: {}
+  dashboards:
+  - 25
+query_context: '{"datasource": {"id": 74, "type": "table"}, "force": false, "queries":
+  [{"filters": [{"col": "calculated_at", "op": "TEMPORAL_RANGE", "val": "No filter"}],
+  "extras": {"having": "", "where": ""}, "applied_time_extras": {}, "columns": ["customer_name",
+  "current_plan", "health_tier"], "metrics": [{"aggregate": "AVG", "column": {"column_name":
+  "overall_score"}, "datasourceWarning": false, "expressionType": "SIMPLE", "hasCustomLabel":
+  true, "label": "Health Score", "optionName": "metric_overall_score", "sqlExpression":
+  null}, {"aggregate": "SUM", "column": {"column_name": "mrr"}, "datasourceWarning":
+  false, "expressionType": "SIMPLE", "hasCustomLabel": true, "label": "MRR", "optionName":
+  "metric_mrr", "sqlExpression": null}], "orderby": [[{"aggregate": "AVG", "column":
+  {"column_name": "overall_score"}, "datasourceWarning": false, "expressionType":
+  "SIMPLE", "hasCustomLabel": true, "label": "Health Score", "optionName": "metric_overall_score",
+  "sqlExpression": null}, false]], "annotation_layers": [], "row_limit": 1000, "series_limit":
+  0, "group_others_when_limit_reached": false, "order_desc": true, "url_params": {},
+  "custom_params": {}, "custom_form_data": {}, "post_processing": [], "time_offsets":
+  []}], "form_data": {"datasource": "74__table", "viz_type": "ag-grid-table", "slice_id":
+  313, "matrixify_enable_horizontal_layout": false, "matrixify_show_column_headers":
+  true, "matrixify_mode_columns": "metrics", "matrixify_dimension_selection_mode_columns":
+  "members", "matrixify_dimension_columns": {"dimension": "", "values": []}, "matrixify_topn_value_columns":
+  10, "matrixify_topn_order_columns": "desc", "matrixify_enable_vertical_layout":
+  false, "matrixify_show_row_labels": true, "matrixify_mode_rows": "dimensions", "matrixify_dimension_selection_mode_rows":
+  "members", "matrixify_dimension_rows": {"dimension": "", "values": []}, "matrixify_topn_value_rows":
+  10, "matrixify_topn_order_rows": "desc", "matrixify_row_height": 300, "matrixify_fit_columns_dynamically":
+  true, "matrixify_charts_per_row": 4, "matrixify_cell_title_template": "", "query_mode":
+  "aggregate", "groupby": ["customer_name", "current_plan", "health_tier"], "temporal_columns_lookup":
+  {"calculated_at": true}, "metrics": [{"aggregate": "AVG", "column": {"column_name":
+  "overall_score"}, "datasourceWarning": false, "expressionType": "SIMPLE", "hasCustomLabel":
+  true, "label": "Health Score", "optionName": "metric_overall_score", "sqlExpression":
+  null}, {"aggregate": "SUM", "column": {"column_name": "mrr"}, "datasourceWarning":
+  false, "expressionType": "SIMPLE", "hasCustomLabel": true, "label": "MRR", "optionName":
+  "metric_mrr", "sqlExpression": null}], "all_columns": ["customer_name", "current_plan",
+  "health_tier"], "percent_metrics": [], "adhoc_filters": [{"clause": "WHERE", "subject":
+  "calculated_at", "operator": "TEMPORAL_RANGE", "comparator": "No filter", "expressionType":
+  "SIMPLE"}], "order_by_cols": [], "row_limit": 1000, "order_desc": true, "show_totals":
+  false, "table_timestamp_format": "smart_date", "include_search": true, "allow_render_html":
+  true, "show_raw_record_totals": false, "show_cell_bars": true, "align_pn": false,
+  "color_pn": true, "comparison_color_enabled": false, "comparison_color_scheme":
+  "Green", "table_state": {"columnState": [{"colId": "customer_name", "width": 123,
+  "hide": false, "pinned": null, "sort": null, "sortIndex": null, "aggFunc": null,
+  "rowGroup": false, "rowGroupIndex": null, "pivot": false, "pivotIndex": null, "flex":
+  1}, {"colId": "current_plan", "width": 123, "hide": false, "pinned": null, "sort":
+  null, "sortIndex": null, "aggFunc": null, "rowGroup": false, "rowGroupIndex": null,
+  "pivot": false, "pivotIndex": null, "flex": 1}, {"colId": "health_tier", "width":
+  122, "hide": false, "pinned": null, "sort": null, "sortIndex": null, "aggFunc":
+  null, "rowGroup": false, "rowGroupIndex": null, "pivot": false, "pivotIndex": null,
+  "flex": 1}, {"colId": "Health Score", "width": 123, "hide": false, "pinned": null,
+  "sort": null, "sortIndex": null, "aggFunc": "Metric total", "rowGroup": false, "rowGroupIndex":
+  null, "pivot": false, "pivotIndex": null, "flex": 1}, {"colId": "MRR", "width":
+  123, "hide": false, "pinned": null, "sort": null, "sortIndex": null, "aggFunc":
+  "Metric total", "rowGroup": false, "rowGroupIndex": null, "pivot": false, "pivotIndex":
+  null, "flex": 1}], "sortModel": [], "filterModel": {}, "metricSqlExpressions": {"count":
+  "COUNT(*)", "%count": "COUNT(*)", "score_id": "score_id", "SCORE_ID": "score_id",
+  "customer_id": "customer_id", "CUSTOMER_ID": "customer_id", "calculated_at": "calculated_at",
+  "CALCULATED_AT": "calculated_at", "overall_score": "overall_score", "OVERALL_SCORE":
+  "overall_score", "usage_score": "usage_score", "USAGE_SCORE": "usage_score", "engagement_score":
+  "engagement_score", "ENGAGEMENT_SCORE": "engagement_score", "support_score": "support_score",
+  "SUPPORT_SCORE": "support_score", "health_tier": "health_tier", "HEALTH_TIER": "health_tier",
+  "customer_name": "customer_name", "CUSTOMER_NAME": "customer_name", "current_plan":
+  "current_plan", "CURRENT_PLAN": "current_plan", "region": "region", "REGION": "region",
+  "industry_name": "industry_name", "INDUSTRY_NAME": "industry_name", "employee_count_range":
+  "employee_count_range", "EMPLOYEE_COUNT_RANGE": "employee_count_range", "mrr": "mrr",
+  "MRR": "mrr"}, "pagination": {"page": 0, "pageSize": 100}}, "comparison_type": "values",
+  "extra_form_data": {}, "dashboards": [25], "force": false, "result_format": "json",
+  "result_type": "full"}, "result_format": "json", "result_type": "full"}'
+cache_timeout: null
+uuid: eed06ba5-cd69-427b-95fd-465fac861793
+version: 1.0.0
+dataset_uuid: d68c9272-2ff8-4b61-8561-c4b1779414b2
+tags: []

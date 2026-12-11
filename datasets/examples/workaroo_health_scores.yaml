@@ -1,0 +1,148 @@
+table_name: workaroo_health_scores
+main_dttm_col: calculated_at
+currency_code_column: null
+description: Monthly customer health scores calculated by Customer Success. One row
+  per customer per month, with component scores (0-100) and a health tier.
+default_endpoint: null
+offset: 0
+cache_timeout: null
+catalog: null
+schema: public
+sql: null
+params: null
+template_params: null
+filter_select_enabled: true
+fetch_values_predicate: null
+extra: null
+normalize_columns: false
+always_filter_main_dttm: false
+folders: null
+uuid: f22d97ea-25d6-42ed-a649-7baf41826dd1
+metrics:
+- metric_name: count
+  verbose_name: COUNT(*)
+  metric_type: count
+  expression: COUNT(*)
+  description: Number of rows.
+  d3format: null
+  currency: null
+  extra: null
+  warning_text: null
+  uuid: d754d585-61a4-4b91-a90f-7a8cdf4d6c82
+columns:
+- column_name: calculated_at
+  verbose_name: null
+  is_dttm: true
+  is_active: true
+  type: TIMESTAMP WITHOUT TIME ZONE
+  advanced_data_type: null
+  groupby: true
+  filterable: true
+  expression: '"calculated_at" + make_interval(days => (floor((CURRENT_DATE - DATE
+    ''2026-12-31'') / 7.0) * 7)::int)'
+  description: Date the health score was calculated.
+  python_date_format: null
+  datetime_format: null
+  extra: null
+  uuid: bc729558-6f7f-4d40-a09f-df0d0287b7b4
+- column_name: support_score
+  verbose_name: null
+  is_dttm: false
+  is_active: true
+  type: DOUBLE PRECISION
+  advanced_data_type: null
+  groupby: true
+  filterable: true
+  expression: ''
+  description: Support experience component of health (0-100).
+  python_date_format: null
+  datetime_format: null
+  extra: null
+  uuid: 4b08eb1f-349b-4804-b14b-69cd2d83cf7b
+- column_name: engagement_score
+  verbose_name: null
+  is_dttm: false
+  is_active: true
+  type: DOUBLE PRECISION
+  advanced_data_type: null
+  groupby: true
+  filterable: true
+  expression: ''
+  description: Engagement component of health (0-100).
+  python_date_format: null
+  datetime_format: null
+  extra: null
+  uuid: cf44492b-0fd5-4157-a7cc-a3e2214a3cb7
+- column_name: usage_score
+  verbose_name: null
+  is_dttm: false
+  is_active: true
+  type: DOUBLE PRECISION
+  advanced_data_type: null
+  groupby: true
+  filterable: true
+  expression: ''
+  description: Product usage component of health (0-100).
+  python_date_format: null
+  datetime_format: null
+  extra: null
+  uuid: 98a26bba-df24-46e1-beda-4b1cd17d4154
+- column_name: overall_score
+  verbose_name: null
+  is_dttm: false
+  is_active: true
+  type: DOUBLE PRECISION
+  advanced_data_type: null
+  groupby: true
+  filterable: true
+  expression: ''
+  description: Overall customer health score (0-100).
+  python_date_format: null
+  datetime_format: null
+  extra: null
+  uuid: 6baac4d5-4327-471b-83f6-a739c9b6894c
+- column_name: health_tier
+  verbose_name: null
+  is_dttm: false
+  is_active: true
+  type: TEXT
+  advanced_data_type: null
+  groupby: true
+  filterable: true
+  expression: ''
+  description: 'Health tier: healthy, neutral or at_risk.'
+  python_date_format: null
+  datetime_format: null
+  extra: null
+  uuid: 5049285f-5745-45ff-900c-98f72d430e99
+- column_name: customer_id
+  verbose_name: null
+  is_dttm: false
+  is_active: true
+  type: BIGINT
+  advanced_data_type: null
+  groupby: true
+  filterable: true
+  expression: ''
+  description: Workaroo customer account ID (joins to workaroo_customers).
+  python_date_format: null
+  datetime_format: null
+  extra: null
+  uuid: 857d83ae-c158-4ed5-bd91-6b033add6a7a
+- column_name: score_id
+  verbose_name: null
+  is_dttm: false
+  is_active: true
+  type: BIGINT
+  advanced_data_type: null
+  groupby: true
+  filterable: true
+  expression: ''
+  description: Health score record ID.
+  python_date_format: null
+  datetime_format: null
+  extra: null
+  uuid: 4acc9ebb-268e-492d-9186-ad3bf368d417
+version: 1.0.0
+database_uuid: a2dc77af-e654-49bb-b321-40f6b559a1ee
+data: https://raw.githubusercontent.com/preset-io/public-examples/master/data/workaroo_health_scores.csv.gz

@@ -1,0 +1,164 @@
+table_name: workaroo_invoices
+main_dttm_col: invoice_date
+currency_code_column: null
+description: Invoices billed to customers, with amount, due date, payment status and
+  payment method. One row per invoice.
+default_endpoint: null
+offset: 0
+cache_timeout: null
+catalog: null
+schema: public
+sql: null
+params: null
+template_params: null
+filter_select_enabled: true
+fetch_values_predicate: null
+extra: null
+normalize_columns: false
+always_filter_main_dttm: false
+folders: null
+uuid: e5b3e5a2-dad0-41f2-8083-b19ad87da18a
+metrics:
+- metric_name: count
+  verbose_name: COUNT(*)
+  metric_type: count
+  expression: COUNT(*)
+  description: Number of rows.
+  d3format: null
+  currency: null
+  extra: null
+  warning_text: null
+  uuid: d4526602-7a5e-4d1f-9f0b-e4d1f1d83297
+columns:
+- column_name: invoice_date
+  verbose_name: null
+  is_dttm: true
+  is_active: true
+  type: TIMESTAMP WITHOUT TIME ZONE
+  advanced_data_type: null
+  groupby: true
+  filterable: true
+  expression: '"invoice_date" + make_interval(days => (floor((CURRENT_DATE - DATE
+    ''2026-12-31'') / 7.0) * 7)::int)'
+  description: Date the invoice was issued.
+  python_date_format: null
+  datetime_format: null
+  extra: null
+  uuid: 9020a2c5-5031-44c9-8269-6b8e326fff00
+- column_name: paid_at
+  verbose_name: null
+  is_dttm: true
+  is_active: true
+  type: TIMESTAMP WITHOUT TIME ZONE
+  advanced_data_type: null
+  groupby: true
+  filterable: true
+  expression: '"paid_at" + make_interval(days => (floor((CURRENT_DATE - DATE ''2026-12-31'')
+    / 7.0) * 7)::int)'
+  description: When the invoice was paid (empty if unpaid).
+  python_date_format: null
+  datetime_format: null
+  extra: null
+  uuid: 944e7f5c-d5fe-42ff-b805-0b5b2c90df10
+- column_name: due_date
+  verbose_name: null
+  is_dttm: true
+  is_active: true
+  type: TIMESTAMP WITHOUT TIME ZONE
+  advanced_data_type: null
+  groupby: true
+  filterable: true
+  expression: '"due_date" + make_interval(days => (floor((CURRENT_DATE - DATE ''2026-12-31'')
+    / 7.0) * 7)::int)'
+  description: Date payment is due.
+  python_date_format: null
+  datetime_format: null
+  extra: null
+  uuid: 88c80ad7-6313-46a5-aa4d-80ebc394e779
+- column_name: amount
+  verbose_name: null
+  is_dttm: false
+  is_active: true
+  type: DOUBLE PRECISION
+  advanced_data_type: null
+  groupby: true
+  filterable: true
+  expression: ''
+  description: Invoice amount in US dollars.
+  python_date_format: null
+  datetime_format: null
+  extra: null
+  uuid: 966cd085-2007-485a-b95f-82a8d0a3048e
+- column_name: subscription_id
+  verbose_name: null
+  is_dttm: false
+  is_active: true
+  type: BIGINT
+  advanced_data_type: null
+  groupby: true
+  filterable: true
+  expression: ''
+  description: Subscription ID (joins to workaroo_subscriptions).
+  python_date_format: null
+  datetime_format: null
+  extra: null
+  uuid: ed156e42-f3c3-4cb7-a4a0-15476aaf0fcc
+- column_name: customer_id
+  verbose_name: null
+  is_dttm: false
+  is_active: true
+  type: BIGINT
+  advanced_data_type: null
+  groupby: true
+  filterable: true
+  expression: ''
+  description: Workaroo customer account ID (joins to workaroo_customers).
+  python_date_format: null
+  datetime_format: null
+  extra: null
+  uuid: 524b42de-c460-4a39-be84-a907eeedda96
+- column_name: payment_method
+  verbose_name: null
+  is_dttm: false
+  is_active: true
+  type: TEXT
+  advanced_data_type: null
+  groupby: true
+  filterable: true
+  expression: ''
+  description: Payment method (card, ACH, wire).
+  python_date_format: null
+  datetime_format: null
+  extra: null
+  uuid: 334164c6-f912-4550-92bb-c3657527b511
+- column_name: status
+  verbose_name: null
+  is_dttm: false
+  is_active: true
+  type: TEXT
+  advanced_data_type: null
+  groupby: true
+  filterable: true
+  expression: ''
+  description: Invoice status (sent or paid).
+  python_date_format: null
+  datetime_format: null
+  extra: null
+  uuid: 2907cb12-63ff-49d1-9ef4-6be28d637cd8
+- column_name: invoice_id
+  verbose_name: null
+  is_dttm: false
+  is_active: true
+  type: BIGINT
+  advanced_data_type: null
+  groupby: true
+  filterable: true
+  expression: ''
+  description: Invoice ID.
+  python_date_format: null
+  datetime_format: null
+  extra: null
+  uuid: 1539a535-d8ce-4ae1-9e21-fa1d2d46156d
+version: 1.0.0
+database_uuid: a2dc77af-e654-49bb-b321-40f6b559a1ee
+data: https://raw.githubusercontent.com/preset-io/public-examples/master/data/workaroo_invoices.csv.gz

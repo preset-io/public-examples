@@ -1,0 +1,145 @@
+slice_name: WAU (Weekly Active Users) - Workaroo Example
+description: null
+certified_by: null
+certification_details: null
+viz_type: big_number
+params:
+  datasource: 78__table
+  viz_type: big_number
+  slice_id: 98
+  matrixify_enable_horizontal_layout: false
+  matrixify_show_column_headers: true
+  matrixify_mode_columns: metrics
+  matrixify_dimension_selection_mode_columns: members
+  matrixify_dimension_columns:
+    dimension: ''
+    values: []
+  matrixify_topn_value_columns: 10
+  matrixify_topn_order_columns: desc
+  matrixify_enable_vertical_layout: false
+  matrixify_show_row_labels: true
+  matrixify_mode_rows: dimensions
+  matrixify_dimension_selection_mode_rows: members
+  matrixify_dimension_rows:
+    dimension: ''
+    values: []
+  matrixify_topn_value_rows: 10
+  matrixify_topn_order_rows: desc
+  matrixify_row_height: 300
+  matrixify_fit_columns_dynamically: true
+  matrixify_charts_per_row: 4
+  matrixify_cell_title_template: ''
+  x_axis: date
+  time_grain_sqla: P1W
+  aggregation: LAST_VALUE
+  metric:
+    aggregate: SUM
+    column:
+      advanced_data_type: null
+      changed_on: '2025-12-18T10:13:02.137171'
+      column_name: active_users
+      created_on: '2025-12-18T10:13:01.491223'
+      description: null
+      expression: ''
+      extra: '{"warning_markdown":null}'
+      filterable: true
+      groupby: true
+      id: 793
+      is_active: true
+      is_dttm: false
+      python_date_format: null
+      type: INTEGER
+      type_generic: 0
+      uuid: 36c5440d-21d6-4c9a-93dc-c84acbfd0388
+      verbose_name: null
+    datasourceWarning: false
+    expressionType: SIMPLE
+    hasCustomLabel: false
+    label: SUM(active_users)
+    optionName: metric_2qo7krj5gjl_z46jls0ji4k
+    sqlExpression: null
+  adhoc_filters:
+  - clause: WHERE
+    comparator: ' : now'
+    datasourceWarning: false
+    expressionType: SIMPLE
+    filterOptionName: filter_dsvgdkk1b9v_z4oe8xwxff
+    isExtra: false
+    isNew: false
+    operator: TEMPORAL_RANGE
+    sqlExpression: null
+    subject: date
+  compare_lag: 52
+  compare_suffix: YoY Growth
+  show_timestamp: false
+  show_trend_line: true
+  start_y_axis_at_zero: true
+  color_picker:
+    r: 64
+    g: 129
+    b: 132
+    a: 1
+  header_font_size: 0.4
+  subheader_font_size: 0.15
+  subtitle_font_size: 0.15
+  show_metric_name: false
+  metric_name_font_size: 0.15
+  y_axis_format: SMART_NUMBER
+  time_format: smart_date
+  force_timestamp_formatting: false
+  rolling_type: None
+  rolling_periods: ''
+  min_periods: ''
+  extra_form_data: {}
+  dashboards:
+  - 11
+query_context: '{"datasource": {"id": 78, "type": "table"}, "force": false, "queries":
+  [{"filters": [{"col": "date", "op": "TEMPORAL_RANGE", "val": " : now"}], "extras":
+  {"time_grain_sqla": "P1W", "having": "", "where": ""}, "applied_time_extras": {},
+  "columns": [{"timeGrain": "P1W", "columnType": "BASE_AXIS", "sqlExpression": "date",
+  "label": "date", "expressionType": "SQL", "isColumnReference": true}], "metrics":
+  [{"aggregate": "SUM", "column": {"advanced_data_type": null, "changed_on": "2025-12-18T10:13:02.137171",
+  "column_name": "active_users", "created_on": "2025-12-18T10:13:01.491223", "description":
+  null, "expression": "", "extra": "{\"warning_markdown\":null}", "filterable": true,
+  "groupby": true, "id": 793, "is_active": true, "is_dttm": false, "python_date_format":
+  null, "type": "INTEGER", "type_generic": 0, "uuid": "36c5440d-21d6-4c9a-93dc-c84acbfd0388",
+  "verbose_name": null}, "datasourceWarning": false, "expressionType": "SIMPLE", "hasCustomLabel":
+  false, "label": "SUM(active_users)", "optionName": "metric_2qo7krj5gjl_z46jls0ji4k",
+  "sqlExpression": null}], "annotation_layers": [], "series_limit": 0, "group_others_when_limit_reached":
+  false, "order_desc": true, "url_params": {}, "custom_params": {}, "custom_form_data":
+  {}, "post_processing": [{"operation": "pivot", "options": {"index": ["date"], "columns":
+  [], "aggregates": {"SUM(active_users)": {"operator": "mean"}}, "drop_missing_columns":
+  true}}, {"operation": "flatten"}]}], "form_data": {"datasource": "78__table", "viz_type":
+  "big_number", "slice_id": 98, "matrixify_enable_horizontal_layout": false, "matrixify_show_column_headers":
+  true, "matrixify_mode_columns": "metrics", "matrixify_dimension_selection_mode_columns":
+  "members", "matrixify_dimension_columns": {"dimension": "", "values": []}, "matrixify_topn_value_columns":
+  10, "matrixify_topn_order_columns": "desc", "matrixify_enable_vertical_layout":
+  false, "matrixify_show_row_labels": true, "matrixify_mode_rows": "dimensions", "matrixify_dimension_selection_mode_rows":
+  "members", "matrixify_dimension_rows": {"dimension": "", "values": []}, "matrixify_topn_value_rows":
+  10, "matrixify_topn_order_rows": "desc", "matrixify_row_height": 300, "matrixify_fit_columns_dynamically":
+  true, "matrixify_charts_per_row": 4, "matrixify_cell_title_template": "", "x_axis":
+  "date", "time_grain_sqla": "P1W", "aggregation": "LAST_VALUE", "metric": {"aggregate":
+  "SUM", "column": {"advanced_data_type": null, "changed_on": "2025-12-18T10:13:02.137171",
+  "column_name": "active_users", "created_on": "2025-12-18T10:13:01.491223", "description":
+  null, "expression": "", "extra": "{\"warning_markdown\":null}", "filterable": true,
+  "groupby": true, "id": 793, "is_active": true, "is_dttm": false, "python_date_format":
+  null, "type": "INTEGER", "type_generic": 0, "uuid": "36c5440d-21d6-4c9a-93dc-c84acbfd0388",
+  "verbose_name": null}, "datasourceWarning": false, "expressionType": "SIMPLE", "hasCustomLabel":
+  false, "label": "SUM(active_users)", "optionName": "metric_2qo7krj5gjl_z46jls0ji4k",
+  "sqlExpression": null}, "adhoc_filters": [{"clause": "WHERE", "comparator": " :
+  now", "datasourceWarning": false, "expressionType": "SIMPLE", "filterOptionName":
+  "filter_dsvgdkk1b9v_z4oe8xwxff", "isExtra": false, "isNew": false, "operator": "TEMPORAL_RANGE",
+  "sqlExpression": null, "subject": "date"}], "compare_lag": 52, "compare_suffix":
+  "YoY Growth", "show_timestamp": false, "show_trend_line": true, "start_y_axis_at_zero":
+  true, "color_picker": {"r": 64, "g": 129, "b": 132, "a": 1}, "header_font_size":
+  0.4, "subheader_font_size": 0.15, "subtitle_font_size": 0.15, "show_metric_name":
+  false, "metric_name_font_size": 0.15, "y_axis_format": "SMART_NUMBER", "time_format":
+  "smart_date", "force_timestamp_formatting": false, "rolling_type": "None", "rolling_periods":
+  "", "min_periods": "", "extra_form_data": {}, "dashboards": [11], "force": false,
+  "result_format": "json", "result_type": "full"}, "result_format": "json", "result_type":
+  "full"}'
+cache_timeout: null
+uuid: 8a92c283-f237-4d39-8adc-3d6848d8c9b5
+version: 1.0.0
+dataset_uuid: 7bc62f3a-b7a7-40c0-ac1a-ce42ffa5a997
+tags: []

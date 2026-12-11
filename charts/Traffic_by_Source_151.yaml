@@ -1,0 +1,119 @@
+slice_name: Traffic by Source
+description: null
+certified_by: null
+certification_details: null
+viz_type: echarts_area
+params:
+  viz_type: echarts_area
+  metrics:
+  - aggregate: SUM
+    column:
+      column_name: visits_organic
+    expressionType: SIMPLE
+    label: Organic
+    optionName: metric_visits_organic
+    sqlExpression: null
+    hasCustomLabel: true
+    datasourceWarning: false
+  - aggregate: SUM
+    column:
+      column_name: visits_paid_search
+    expressionType: SIMPLE
+    label: Paid Search
+    optionName: metric_visits_paid_search
+    sqlExpression: null
+    hasCustomLabel: true
+    datasourceWarning: false
+  - aggregate: SUM
+    column:
+      column_name: visits_paid_social
+    expressionType: SIMPLE
+    label: Paid Social
+    optionName: metric_visits_paid_social
+    sqlExpression: null
+    hasCustomLabel: true
+    datasourceWarning: false
+  - aggregate: SUM
+    column:
+      column_name: visits_referral
+    expressionType: SIMPLE
+    label: Referral
+    optionName: metric_visits_referral
+    sqlExpression: null
+    hasCustomLabel: true
+    datasourceWarning: false
+  - aggregate: SUM
+    column:
+      column_name: visits_direct
+    expressionType: SIMPLE
+    label: Direct
+    optionName: metric_visits_direct
+    sqlExpression: null
+    hasCustomLabel: true
+    datasourceWarning: false
+  - aggregate: SUM
+    column:
+      column_name: visits_email
+    expressionType: SIMPLE
+    label: Email
+    optionName: metric_visits_email
+    sqlExpression: null
+    hasCustomLabel: true
+    datasourceWarning: false
+  x_axis: date
+  time_grain_sqla: P1W
+  stack: Stack
+query_context: '{"datasource": {"id": 0, "type": "table"}, "force": false, "queries":
+  [{"extras": {"having": "", "where": "", "time_grain_sqla": "P1W"}, "applied_time_extras":
+  {}, "annotation_layers": [], "series_limit": 0, "group_others_when_limit_reached":
+  false, "order_desc": true, "url_params": {}, "custom_params": {}, "custom_form_data":
+  {}, "time_offsets": [], "filters": [{"col": "date", "op": "TEMPORAL_RANGE", "val":
+  "No filter"}], "row_limit": 10000, "series_columns": [], "metrics": [{"aggregate":
+  "SUM", "column": {"column_name": "visits_organic"}, "expressionType": "SIMPLE",
+  "label": "Organic", "optionName": "metric_visits_organic", "sqlExpression": null,
+  "hasCustomLabel": true, "datasourceWarning": false}, {"aggregate": "SUM", "column":
+  {"column_name": "visits_paid_search"}, "expressionType": "SIMPLE", "label": "Paid
+  Search", "optionName": "metric_visits_paid_search", "sqlExpression": null, "hasCustomLabel":
+  true, "datasourceWarning": false}, {"aggregate": "SUM", "column": {"column_name":
+  "visits_paid_social"}, "expressionType": "SIMPLE", "label": "Paid Social", "optionName":
+  "metric_visits_paid_social", "sqlExpression": null, "hasCustomLabel": true, "datasourceWarning":
+  false}, {"aggregate": "SUM", "column": {"column_name": "visits_referral"}, "expressionType":
+  "SIMPLE", "label": "Referral", "optionName": "metric_visits_referral", "sqlExpression":
+  null, "hasCustomLabel": true, "datasourceWarning": false}, {"aggregate": "SUM",
+  "column": {"column_name": "visits_direct"}, "expressionType": "SIMPLE", "label":
+  "Direct", "optionName": "metric_visits_direct", "sqlExpression": null, "hasCustomLabel":
+  true, "datasourceWarning": false}, {"aggregate": "SUM", "column": {"column_name":
+  "visits_email"}, "expressionType": "SIMPLE", "label": "Email", "optionName": "metric_visits_email",
+  "sqlExpression": null, "hasCustomLabel": true, "datasourceWarning": false}], "orderby":
+  [[{"aggregate": "SUM", "column": {"column_name": "visits_organic"}, "expressionType":
+  "SIMPLE", "label": "Organic", "optionName": "metric_visits_organic", "sqlExpression":
+  null, "hasCustomLabel": true, "datasourceWarning": false}, false]], "columns": [{"timeGrain":
+  "P1W", "columnType": "BASE_AXIS", "sqlExpression": "date", "label": "date", "expressionType":
+  "SQL", "isColumnReference": true}], "post_processing": [{"operation": "pivot", "options":
+  {"index": ["date"], "columns": [], "aggregates": {"Organic": {"operator": "mean"},
+  "Paid Search": {"operator": "mean"}, "Paid Social": {"operator": "mean"}, "Referral":
+  {"operator": "mean"}, "Direct": {"operator": "mean"}, "Email": {"operator": "mean"}},
+  "drop_missing_columns": false}}, {"operation": "flatten"}]}], "form_data": {"viz_type":
+  "echarts_area", "metrics": [{"aggregate": "SUM", "column": {"column_name": "visits_organic"},
+  "expressionType": "SIMPLE", "label": "Organic", "optionName": "metric_visits_organic",
+  "sqlExpression": null, "hasCustomLabel": true, "datasourceWarning": false}, {"aggregate":
+  "SUM", "column": {"column_name": "visits_paid_search"}, "expressionType": "SIMPLE",
+  "label": "Paid Search", "optionName": "metric_visits_paid_search", "sqlExpression":
+  null, "hasCustomLabel": true, "datasourceWarning": false}, {"aggregate": "SUM",
+  "column": {"column_name": "visits_paid_social"}, "expressionType": "SIMPLE", "label":
+  "Paid Social", "optionName": "metric_visits_paid_social", "sqlExpression": null,
+  "hasCustomLabel": true, "datasourceWarning": false}, {"aggregate": "SUM", "column":
+  {"column_name": "visits_referral"}, "expressionType": "SIMPLE", "label": "Referral",
+  "optionName": "metric_visits_referral", "sqlExpression": null, "hasCustomLabel":
+  true, "datasourceWarning": false}, {"aggregate": "SUM", "column": {"column_name":
+  "visits_direct"}, "expressionType": "SIMPLE", "label": "Direct", "optionName": "metric_visits_direct",
+  "sqlExpression": null, "hasCustomLabel": true, "datasourceWarning": false}, {"aggregate":
+  "SUM", "column": {"column_name": "visits_email"}, "expressionType": "SIMPLE", "label":
+  "Email", "optionName": "metric_visits_email", "sqlExpression": null, "hasCustomLabel":
+  true, "datasourceWarning": false}], "x_axis": "date", "time_grain_sqla": "P1W",
+  "stack": "Stack"}, "result_format": "json", "result_type": "full"}'
+cache_timeout: null
+uuid: 7afcf40f-46c7-44cd-8f4b-a4b685bc0c56
+version: 1.0.0
+dataset_uuid: 3b575d9a-6be7-4ae5-a4e5-98b17f5d45d8
+tags: []

@@ -1,0 +1,135 @@
+slice_name: New Signups Over Time
+description: null
+certified_by: null
+certification_details: null
+viz_type: echarts_area
+params:
+  datasource: 79__table
+  viz_type: echarts_area
+  slice_id: 103
+  matrixify_enable_horizontal_layout: false
+  matrixify_show_column_headers: true
+  matrixify_mode_columns: metrics
+  matrixify_dimension_selection_mode_columns: members
+  matrixify_dimension_columns:
+    dimension: ''
+    values: []
+  matrixify_topn_value_columns: 10
+  matrixify_topn_order_columns: desc
+  matrixify_enable_vertical_layout: false
+  matrixify_show_row_labels: true
+  matrixify_mode_rows: dimensions
+  matrixify_dimension_selection_mode_rows: members
+  matrixify_dimension_rows:
+    dimension: ''
+    values: []
+  matrixify_topn_value_rows: 10
+  matrixify_topn_order_rows: desc
+  matrixify_row_height: 300
+  matrixify_fit_columns_dynamically: true
+  matrixify_charts_per_row: 4
+  matrixify_cell_title_template: ''
+  x_axis: signed_up_at
+  time_grain_sqla: P1W
+  metrics:
+  - count
+  groupby: []
+  adhoc_filters:
+  - clause: WHERE
+    comparator: No filter
+    expressionType: SIMPLE
+    operator: TEMPORAL_RANGE
+    subject: signed_up_at
+  row_limit: 10000
+  truncate_metric: true
+  show_empty_columns: true
+  comparison_type: values
+  annotation_layers: []
+  forecastEnabled: false
+  forecastPeriods: 10
+  forecastInterval: 0.8
+  x_axis_title: ''
+  x_axis_title_margin: 15
+  y_axis_title: New Signups
+  y_axis_title_margin: 30
+  y_axis_title_position: Left
+  sort_series_type: sum
+  sort_series_ascending: false
+  color_scheme: presetColors
+  time_shift_color: true
+  seriesType: line
+  opacity: 0.2
+  show_value: false
+  only_total: true
+  percentage_threshold: 0
+  show_extra_controls: false
+  markerEnabled: false
+  markerSize: 6
+  minorTicks: false
+  zoomable: false
+  show_legend: true
+  legendType: scroll
+  legendOrientation: top
+  x_axis_time_format: smart_date
+  xAxisLabelRotation: 0
+  xAxisLabelInterval: auto
+  force_max_interval: false
+  rich_tooltip: true
+  showTooltipTotal: true
+  showTooltipPercentage: false
+  tooltipSortByMetric: false
+  tooltipTimeFormat: smart_date
+  y_axis_format: SMART_NUMBER
+  logAxis: false
+  minorSplitLine: false
+  truncateXAxis: true
+  truncateYAxis: false
+  y_axis_bounds:
+  - null
+  - null
+  extra_form_data: {}
+  dashboards:
+  - 11
+query_context: '{"datasource": {"id": 79, "type": "table"}, "force": false, "queries":
+  [{"filters": [{"col": "signed_up_at", "op": "TEMPORAL_RANGE", "val": "No filter"}],
+  "extras": {"time_grain_sqla": "P1W", "having": "", "where": ""}, "applied_time_extras":
+  {}, "columns": [{"timeGrain": "P1W", "columnType": "BASE_AXIS", "sqlExpression":
+  "signed_up_at", "label": "signed_up_at", "expressionType": "SQL", "isColumnReference":
+  true}], "metrics": ["count"], "orderby": [["count", false]], "annotation_layers":
+  [], "row_limit": 10000, "series_columns": [], "series_limit": 0, "group_others_when_limit_reached":
+  false, "order_desc": true, "url_params": {}, "custom_params": {}, "custom_form_data":
+  {}, "time_offsets": [], "post_processing": [{"operation": "pivot", "options": {"index":
+  ["signed_up_at"], "columns": [], "aggregates": {"count": {"operator": "mean"}},
+  "drop_missing_columns": false}}, {"operation": "flatten"}]}], "form_data": {"datasource":
+  "79__table", "viz_type": "echarts_area", "slice_id": 103, "matrixify_enable_horizontal_layout":
+  false, "matrixify_show_column_headers": true, "matrixify_mode_columns": "metrics",
+  "matrixify_dimension_selection_mode_columns": "members", "matrixify_dimension_columns":
+  {"dimension": "", "values": []}, "matrixify_topn_value_columns": 10, "matrixify_topn_order_columns":
+  "desc", "matrixify_enable_vertical_layout": false, "matrixify_show_row_labels":
+  true, "matrixify_mode_rows": "dimensions", "matrixify_dimension_selection_mode_rows":
+  "members", "matrixify_dimension_rows": {"dimension": "", "values": []}, "matrixify_topn_value_rows":
+  10, "matrixify_topn_order_rows": "desc", "matrixify_row_height": 300, "matrixify_fit_columns_dynamically":
+  true, "matrixify_charts_per_row": 4, "matrixify_cell_title_template": "", "x_axis":
+  "signed_up_at", "time_grain_sqla": "P1W", "metrics": ["count"], "groupby": [], "adhoc_filters":
+  [{"clause": "WHERE", "comparator": "No filter", "expressionType": "SIMPLE", "operator":
+  "TEMPORAL_RANGE", "subject": "signed_up_at"}], "row_limit": 10000, "truncate_metric":
+  true, "show_empty_columns": true, "comparison_type": "values", "annotation_layers":
+  [], "forecastEnabled": false, "forecastPeriods": 10, "forecastInterval": 0.8, "x_axis_title":
+  "", "x_axis_title_margin": 15, "y_axis_title": "New Signups", "y_axis_title_margin":
+  30, "y_axis_title_position": "Left", "sort_series_type": "sum", "sort_series_ascending":
+  false, "color_scheme": "presetColors", "time_shift_color": true, "seriesType": "line",
+  "opacity": 0.2, "show_value": false, "only_total": true, "percentage_threshold":
+  0, "show_extra_controls": false, "markerEnabled": false, "markerSize": 6, "minorTicks":
+  false, "zoomable": false, "show_legend": true, "legendType": "scroll", "legendOrientation":
+  "top", "x_axis_time_format": "smart_date", "xAxisLabelRotation": 0, "xAxisLabelInterval":
+  "auto", "force_max_interval": false, "rich_tooltip": true, "showTooltipTotal": true,
+  "showTooltipPercentage": false, "tooltipSortByMetric": false, "tooltipTimeFormat":
+  "smart_date", "y_axis_format": "SMART_NUMBER", "logAxis": false, "minorSplitLine":
+  false, "truncateXAxis": true, "truncateYAxis": false, "y_axis_bounds": [null, null],
+  "extra_form_data": {}, "dashboards": [11], "force": false, "result_format": "json",
+  "result_type": "full"}, "result_format": "json", "result_type": "full"}'
+cache_timeout: null
+uuid: 4df821f9-0abb-469e-928a-0cbcc27b1850
+version: 1.0.0
+dataset_uuid: 2d823ee1-3860-4cc9-ac90-ed38708ec7d7
+tags: []

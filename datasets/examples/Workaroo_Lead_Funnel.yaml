@@ -1,0 +1,88 @@
+table_name: Workaroo - Lead Funnel
+main_dttm_col: null
+currency_code_column: null
+description: Number of leads at each lead stage for a funnel chart. Built on workaroo_leads.
+default_endpoint: null
+offset: 0
+cache_timeout: null
+catalog: preset_qa
+schema: public
+sql: 'SELECT ''All Leads'' AS stage, 1 AS sort_order, COUNT(*) AS leads FROM workaroo_leads
+
+  UNION ALL
+
+  SELECT ''Contacted+'', 2, COUNT(*) FROM workaroo_leads WHERE status IN (''contacted'',
+  ''qualified'')
+
+  UNION ALL
+
+  SELECT ''Qualified'', 3, COUNT(*) FROM workaroo_leads WHERE status = ''qualified''
+
+  UNION ALL
+
+  SELECT ''Converted'', 4, COUNT(*) FROM workaroo_leads WHERE customer_id IS NOT NULL'
+params: null
+template_params: null
+filter_select_enabled: true
+fetch_values_predicate: null
+extra: null
+normalize_columns: false
+always_filter_main_dttm: false
+folders: null
+uuid: 08886614-d23b-468f-853c-715d2b844d70
+metrics:
+- metric_name: count
+  verbose_name: COUNT(*)
+  metric_type: count
+  expression: COUNT(*)
+  description: Number of rows.
+  d3format: null
+  currency: null
+  extra: null
+  warning_text: null
+  uuid: c9cc85ee-0788-4bc4-bcd0-ede8728e1530
+columns:
+- column_name: leads
+  verbose_name: null
+  is_dttm: false
+  is_active: true
+  type: LONGINTEGER
+  advanced_data_type: null
+  groupby: true
+  filterable: true
+  expression: null
+  description: Number of leads at this stage.
+  python_date_format: null
+  datetime_format: null
+  extra: null
+  uuid: 0b68dc5b-35e8-4138-9bdf-46f1e0904c54
+- column_name: sort_order
+  verbose_name: null
+  is_dttm: false
+  is_active: true
+  type: INTEGER
+  advanced_data_type: null
+  groupby: true
+  filterable: true
+  expression: null
+  description: Stage position, for sorting the funnel.
+  python_date_format: null
+  datetime_format: null
+  extra: null
+  uuid: c899eeb9-7509-42b5-a168-a055b552b603
+- column_name: stage
+  verbose_name: null
+  is_dttm: false
+  is_active: true
+  type: STRING
+  advanced_data_type: null
+  groupby: true
+  filterable: true
+  expression: null
+  description: Funnel or pipeline stage.
+  python_date_format: null
+  datetime_format: null
+  extra: null
+  uuid: 4b784d98-3bb2-443d-b8be-2653803cded3
+version: 1.0.0
+database_uuid: a2dc77af-e654-49bb-b321-40f6b559a1ee

@@ -1,0 +1,118 @@
+slice_name: Unique Visitors
+description: null
+certified_by: null
+certification_details: null
+viz_type: big_number
+params:
+  datasource: 66__table
+  viz_type: big_number
+  slice_id: 147
+  matrixify_enable_horizontal_layout: false
+  matrixify_show_column_headers: true
+  matrixify_mode_columns: metrics
+  matrixify_dimension_selection_mode_columns: members
+  matrixify_dimension_columns:
+    dimension: ''
+    values: []
+  matrixify_topn_value_columns: 10
+  matrixify_topn_order_columns: desc
+  matrixify_enable_vertical_layout: false
+  matrixify_show_row_labels: true
+  matrixify_mode_rows: dimensions
+  matrixify_dimension_selection_mode_rows: members
+  matrixify_dimension_rows:
+    dimension: ''
+    values: []
+  matrixify_topn_value_rows: 10
+  matrixify_topn_order_rows: desc
+  matrixify_row_height: 300
+  matrixify_fit_columns_dynamically: true
+  matrixify_charts_per_row: 4
+  matrixify_cell_title_template: ''
+  x_axis: date
+  time_grain_sqla: P1D
+  aggregation: LAST_VALUE
+  metric:
+    aggregate: SUM
+    column:
+      column_name: unique_visitors
+    datasourceWarning: false
+    expressionType: SIMPLE
+    hasCustomLabel: false
+    label: SUM(unique_visitors)
+    optionName: metric_unique_visitors
+    sqlExpression: null
+  adhoc_filters:
+  - clause: WHERE
+    comparator: '30 days ago : now'
+    datasourceWarning: false
+    expressionType: SIMPLE
+    filterOptionName: filter_t0xs7to0tsi_77vuhdblhqr
+    isExtra: false
+    isNew: false
+    operator: TEMPORAL_RANGE
+    sqlExpression: null
+    subject: date
+  compare_lag: 28
+  compare_suffix: MoM
+  show_timestamp: false
+  show_trend_line: true
+  start_y_axis_at_zero: true
+  color_picker:
+    r: 64
+    g: 129
+    b: 132
+    a: 1
+  header_font_size: 0.4
+  subheader_font_size: 0.15
+  subtitle: Unique Visitors
+  subtitle_font_size: 0.15
+  show_metric_name: false
+  y_axis_format: SMART_NUMBER
+  time_format: smart_date
+  force_timestamp_formatting: false
+  rolling_type: None
+  extra_form_data: {}
+  dashboards:
+  - 15
+query_context: '{"datasource": {"id": 66, "type": "table"}, "force": false, "queries":
+  [{"filters": [{"col": "date", "op": "TEMPORAL_RANGE", "val": "30 days ago : now"}],
+  "extras": {"time_grain_sqla": "P1D", "having": "", "where": ""}, "applied_time_extras":
+  {}, "columns": [{"timeGrain": "P1D", "columnType": "BASE_AXIS", "sqlExpression":
+  "date", "label": "date", "expressionType": "SQL", "isColumnReference": true}], "metrics":
+  [{"aggregate": "SUM", "column": {"column_name": "unique_visitors"}, "datasourceWarning":
+  false, "expressionType": "SIMPLE", "hasCustomLabel": false, "label": "SUM(unique_visitors)",
+  "optionName": "metric_unique_visitors", "sqlExpression": null}], "annotation_layers":
+  [], "series_limit": 0, "group_others_when_limit_reached": false, "order_desc": true,
+  "url_params": {}, "custom_params": {}, "custom_form_data": {}, "post_processing":
+  [{"operation": "pivot", "options": {"index": ["date"], "columns": [], "aggregates":
+  {"SUM(unique_visitors)": {"operator": "mean"}}, "drop_missing_columns": true}},
+  {"operation": "flatten"}]}], "form_data": {"datasource": "66__table", "viz_type":
+  "big_number", "slice_id": 147, "matrixify_enable_horizontal_layout": false, "matrixify_show_column_headers":
+  true, "matrixify_mode_columns": "metrics", "matrixify_dimension_selection_mode_columns":
+  "members", "matrixify_dimension_columns": {"dimension": "", "values": []}, "matrixify_topn_value_columns":
+  10, "matrixify_topn_order_columns": "desc", "matrixify_enable_vertical_layout":
+  false, "matrixify_show_row_labels": true, "matrixify_mode_rows": "dimensions", "matrixify_dimension_selection_mode_rows":
+  "members", "matrixify_dimension_rows": {"dimension": "", "values": []}, "matrixify_topn_value_rows":
+  10, "matrixify_topn_order_rows": "desc", "matrixify_row_height": 300, "matrixify_fit_columns_dynamically":
+  true, "matrixify_charts_per_row": 4, "matrixify_cell_title_template": "", "x_axis":
+  "date", "time_grain_sqla": "P1D", "aggregation": "LAST_VALUE", "metric": {"aggregate":
+  "SUM", "column": {"column_name": "unique_visitors"}, "datasourceWarning": false,
+  "expressionType": "SIMPLE", "hasCustomLabel": false, "label": "SUM(unique_visitors)",
+  "optionName": "metric_unique_visitors", "sqlExpression": null}, "adhoc_filters":
+  [{"clause": "WHERE", "comparator": "30 days ago : now", "datasourceWarning": false,
+  "expressionType": "SIMPLE", "filterOptionName": "filter_t0xs7to0tsi_77vuhdblhqr",
+  "isExtra": false, "isNew": false, "operator": "TEMPORAL_RANGE", "sqlExpression":
+  null, "subject": "date"}], "compare_lag": 28, "compare_suffix": "MoM", "show_timestamp":
+  false, "show_trend_line": true, "start_y_axis_at_zero": true, "color_picker": {"r":
+  64, "g": 129, "b": 132, "a": 1}, "header_font_size": 0.4, "subheader_font_size":
+  0.15, "subtitle": "Unique Visitors", "subtitle_font_size": 0.15, "show_metric_name":
+  false, "y_axis_format": "SMART_NUMBER", "time_format": "smart_date", "force_timestamp_formatting":
+  false, "rolling_type": "None", "extra_form_data": {}, "dashboards": [15], "force":
+  false, "result_format": "json", "result_type": "full"}, "result_format": "json",
+  "result_type": "full"}'
+cache_timeout: null
+uuid: bedc3fb1-f018-43f8-a0fd-1a955c58c39d
+version: 1.0.0
+dataset_uuid: 3b575d9a-6be7-4ae5-a4e5-98b17f5d45d8
+tags: []

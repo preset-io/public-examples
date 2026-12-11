@@ -1,0 +1,135 @@
+table_name: Workaroo - User Retention Daily
+main_dttm_col: cohort_month
+currency_code_column: null
+description: Monthly signup cohorts with 7-day and 28-day retention rates. Built on
+  workaroo_users and workaroo_daily_user_activity.
+default_endpoint: null
+offset: 0
+cache_timeout: null
+catalog: preset_qa
+schema: public
+sql: "WITH cohorts AS (\n    SELECT \n        user_id,\n        DATE_TRUNC('month',\
+  \ created_at::date)::date AS cohort_month,\n        created_at::date AS signup_date\n\
+  \    FROM workaroo_users\n    WHERE activated_at IS NOT NULL AND activated_at::text\
+  \ != 'NULL'\n),\ncohort_sizes AS (\n    SELECT \n        cohort_month,\n       \
+  \ COUNT(DISTINCT user_id) AS cohort_size\n    FROM cohorts\n    GROUP BY cohort_month\n\
+  ),\nretention_flags AS (\n    SELECT \n        c.user_id,\n        c.cohort_month,\n\
+  \        c.signup_date,\n        MAX(CASE WHEN a.date::date BETWEEN c.signup_date\
+  \ + 7 AND c.signup_date + 13 \n            THEN 1 ELSE 0 END) AS retained_7d,\n\
+  \        MAX(CASE WHEN a.date::date BETWEEN c.signup_date + 28 AND c.signup_date\
+  \ + 34 \n            THEN 1 ELSE 0 END) AS retained_28d\n    FROM cohorts c\n  \
+  \  LEFT JOIN workaroo_daily_user_activity a ON c.user_id = a.user_id::int\n    GROUP\
+  \ BY c.user_id, c.cohort_month, c.signup_date\n)\nSELECT \n    rf.cohort_month,\n\
+  \    cs.cohort_size,\n    SUM(rf.retained_7d) AS retained_7d_users,\n    SUM(rf.retained_28d)\
+  \ AS retained_28d_users,\n    ROUND(SUM(rf.retained_7d)::numeric / cs.cohort_size,\
+  \ 3) AS retention_7d,\n    ROUND(SUM(rf.retained_28d)::numeric / cs.cohort_size,\
+  \ 3) AS retention_28d\nFROM retention_flags rf\nJOIN cohort_sizes cs ON rf.cohort_month\
+  \ = cs.cohort_month\nGROUP BY rf.cohort_month, cs.cohort_size\nORDER BY rf.cohort_month"
+params: null
+template_params: null
+filter_select_enabled: true
+fetch_values_predicate: null
+extra: null
+normalize_columns: false
+always_filter_main_dttm: false
+folders: null
+uuid: fdad9ab7-d5f5-406f-b056-c882c1f4411f
+metrics:
+- metric_name: count
+  verbose_name: COUNT(*)
+  metric_type: count
+  expression: COUNT(*)
+  description: Number of rows.
+  d3format: null
+  currency: null
+  extra: null
+  warning_text: null
+  uuid: c7b5db48-4e44-4f34-90a4-d3c313995b70
+columns:
+- column_name: retained_28d_users
+  verbose_name: null
+  is_dttm: false
+  is_active: true
+  type: LONGINTEGER
+  advanced_data_type: null
+  groupby: true
+  filterable: true
+  expression: null
+  description: Cohort users active 28 days after signup.
+  python_date_format: null
+  datetime_format: null
+  extra: null
+  uuid: 8c97b900-034c-4ba3-b594-f01bb9909dab
+- column_name: retained_7d_users
+  verbose_name: null
+  is_dttm: false
+  is_active: true
+  type: LONGINTEGER
+  advanced_data_type: null
+  groupby: true
+  filterable: true
+  expression: null
+  description: Cohort users active 7 days after signup.
+  python_date_format: null
+  datetime_format: null
+  extra: null
+  uuid: f74a9a3e-3342-4ead-9ac5-0f20720c8da5
+- column_name: cohort_month
+  verbose_name: null
+  is_dttm: true
+  is_active: true
+  type: DATE
+  advanced_data_type: null
+  groupby: true
+  filterable: true
+  expression: date_trunc('month', "cohort_month" + make_interval(days => (floor((CURRENT_DATE
+    - DATE '2026-12-31') / 7.0) * 7)::int))
+  description: Month the users signed up (their cohort).
+  python_date_format: null
+  datetime_format: null
+  extra: null
+  uuid: d6a1db78-0a61-461e-862b-5a82e55c7930
+- column_name: retention_7d
+  verbose_name: null
+  is_dttm: false
+  is_active: true
+  type: DECIMAL
+  advanced_data_type: null
+  groupby: true
+  filterable: true
+  expression: null
+  description: 7-day retention rate (0-1).
+  python_date_format: null
+  datetime_format: null
+  extra: null
+  uuid: 7d86bf17-49c2-4c40-bed4-b99c81830c2f
+- column_name: retention_28d
+  verbose_name: null
+  is_dttm: false
+  is_active: true
+  type: DECIMAL
+  advanced_data_type: null
+  groupby: true
+  filterable: true
+  expression: null
+  description: 28-day retention rate (0-1).
+  python_date_format: null
+  datetime_format: null
+  extra: null
+  uuid: 682084b5-c5ad-4eb1-96f3-269ae8b1ef64
+- column_name: cohort_size
+  verbose_name: null
+  is_dttm: false
+  is_active: true
+  type: LONGINTEGER
+  advanced_data_type: null
+  groupby: true
+  filterable: true
+  expression: null
+  description: Users in the signup cohort.
+  python_date_format: null
+  datetime_format: null
+  extra: null
+  uuid: f8774fc1-b5ff-4e28-8984-9785ad0d963b
+version: 1.0.0
+database_uuid: a2dc77af-e654-49bb-b321-40f6b559a1ee

@@ -1,0 +1,189 @@
+table_name: Workaroo - Hourly Activity Heatmap
+main_dttm_col: null
+currency_code_column: null
+description: User activity by day of week and hour of day, for heatmaps. Built on
+  workaroo_daily_user_activity.
+default_endpoint: null
+offset: 0
+cache_timeout: null
+catalog: preset_qa
+schema: public
+sql: "SELECT \n    TO_CHAR(ua.date::date, 'Day') AS day_of_week,\n    EXTRACT(DOW\
+  \ FROM ua.date::date)::int AS day_of_week_num,\n    ua.hour_of_day,\n    SUM(ua.sessions)\
+  \ AS total_sessions,\n    SUM(ua.total_events) AS total_events,\n    COUNT(DISTINCT\
+  \ ua.user_id) AS unique_users,\n    c.current_plan,\n    c.region,\n    c.industry_name,\n\
+  \    c.employee_count_range\nFROM workaroo_daily_user_activity ua\nJOIN workaroo_users\
+  \ u ON ua.user_id = u.user_id\nJOIN workaroo_customers c ON u.customer_id = c.customer_id\n\
+  GROUP BY TO_CHAR(ua.date::date, 'Day'), EXTRACT(DOW FROM ua.date::date)::int, ua.hour_of_day,\n\
+  \    c.current_plan, c.region, c.industry_name, c.employee_count_range\nORDER BY\
+  \ day_of_week_num, ua.hour_of_day"
+params: null
+template_params: null
+filter_select_enabled: true
+fetch_values_predicate: null
+extra: null
+normalize_columns: false
+always_filter_main_dttm: false
+folders: null
+uuid: 7d1b700a-fda7-42d6-83f2-d22cc4a30bdd
+metrics:
+- metric_name: count
+  verbose_name: COUNT(*)
+  metric_type: count
+  expression: COUNT(*)
+  description: Number of rows.
+  d3format: null
+  currency: null
+  extra:
+    warning_markdown: ''
+  warning_text: null
+  uuid: e527b0de-8abd-4c53-924b-d54f3e2ee6ef
+columns:
+- column_name: total_sessions
+  verbose_name: null
+  is_dttm: false
+  is_active: true
+  type: DECIMAL
+  advanced_data_type: null
+  groupby: true
+  filterable: true
+  expression: ''
+  description: Total sessions that day.
+  python_date_format: null
+  datetime_format: null
+  extra:
+    warning_markdown: null
+  uuid: d0465fe0-3819-4c8a-b721-a08f022f9314
+- column_name: day_of_week
+  verbose_name: null
+  is_dttm: false
+  is_active: true
+  type: STRING
+  advanced_data_type: null
+  groupby: true
+  filterable: true
+  expression: ''
+  description: Day of the week of the activity.
+  python_date_format: null
+  datetime_format: null
+  extra:
+    warning_markdown: null
+  uuid: 7b6e2405-9788-42c5-aaca-936e0f20f40f
+- column_name: day_of_week_num
+  verbose_name: null
+  is_dttm: false
+  is_active: true
+  type: INTEGER
+  advanced_data_type: null
+  groupby: true
+  filterable: true
+  expression: ''
+  description: Day of the week as a number, for sorting.
+  python_date_format: null
+  datetime_format: null
+  extra:
+    warning_markdown: null
+  uuid: 8e4ef973-1659-45f0-95c2-34f43e0908bc
+- column_name: total_events
+  verbose_name: null
+  is_dttm: false
+  is_active: true
+  type: DECIMAL
+  advanced_data_type: null
+  groupby: true
+  filterable: true
+  expression: ''
+  description: Total product events that day.
+  python_date_format: null
+  datetime_format: null
+  extra:
+    warning_markdown: null
+  uuid: 15b196ba-65f9-4735-b610-2412fbcb0b18
+- column_name: unique_users
+  verbose_name: null
+  is_dttm: false
+  is_active: true
+  type: LONGINTEGER
+  advanced_data_type: null
+  groupby: true
+  filterable: true
+  expression: ''
+  description: Distinct users who used the feature that day.
+  python_date_format: null
+  datetime_format: null
+  extra:
+    warning_markdown: null
+  uuid: 84f18446-1ff1-4fde-9c05-562aa5b5f317
+- column_name: hour_of_day
+  verbose_name: null
+  is_dttm: false
+  is_active: true
+  type: LONGINTEGER
+  advanced_data_type: null
+  groupby: true
+  filterable: true
+  expression: ''
+  description: Hour of day (0-23) of the user's main activity.
+  python_date_format: null
+  datetime_format: null
+  extra:
+    warning_markdown: null
+  uuid: 24631858-d15e-4609-b2aa-436cab68ce44
+- column_name: employee_count_range
+  verbose_name: null
+  is_dttm: false
+  is_active: true
+  type: STRING
+  advanced_data_type: null
+  groupby: true
+  filterable: true
+  expression: null
+  description: Customer company size band by number of employees.
+  python_date_format: null
+  datetime_format: null
+  extra: null
+  uuid: adee503e-c2a1-4960-9591-04d6bf9026f2
+- column_name: industry_name
+  verbose_name: null
+  is_dttm: false
+  is_active: true
+  type: STRING
+  advanced_data_type: null
+  groupby: true
+  filterable: true
+  expression: null
+  description: Customer's industry.
+  python_date_format: null
+  datetime_format: null
+  extra: null
+  uuid: 12cfc47b-fb87-4baf-b0da-a1d4c6d7904d
+- column_name: region
+  verbose_name: null
+  is_dttm: false
+  is_active: true
+  type: STRING
+  advanced_data_type: null
+  groupby: true
+  filterable: true
+  expression: null
+  description: Geographic region (APAC, EMEA, LATAM; empty for North America).
+  python_date_format: null
+  datetime_format: null
+  extra: null
+  uuid: bc4d1adf-2d4e-48c2-9af9-9fa203f638e3
+- column_name: current_plan
+  verbose_name: null
+  is_dttm: false
+  is_active: true
+  type: STRING
+  advanced_data_type: null
+  groupby: true
+  filterable: true
+  expression: null
+  description: Customer's current plan (free, pro, enterprise, or churned).
+  python_date_format: null
+  datetime_format: null
+  extra: null
+  uuid: 55bfb22e-99b5-4727-86eb-e839eb134de8
+version: 1.0.0
+database_uuid: a2dc77af-e654-49bb-b321-40f6b559a1ee

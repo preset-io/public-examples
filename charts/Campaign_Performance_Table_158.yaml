@@ -1,0 +1,62 @@
+slice_name: Campaign Performance Table
+description: null
+certified_by: null
+certification_details: null
+viz_type: ag-grid-table
+params:
+  viz_type: ag-grid-table
+  all_columns:
+  - campaign_name
+  - channel
+  - status
+  metrics:
+  - aggregate: SUM
+    column:
+      column_name: budget
+    expressionType: SIMPLE
+    label: SUM(budget)
+    optionName: metric_budget
+    sqlExpression: null
+    hasCustomLabel: false
+    datasourceWarning: false
+  - aggregate: SUM
+    column:
+      column_name: spend_to_date
+    expressionType: SIMPLE
+    label: SUM(spend_to_date)
+    optionName: metric_spend_to_date
+    sqlExpression: null
+    hasCustomLabel: false
+    datasourceWarning: false
+  groupby:
+  - campaign_name
+  - channel
+  - status
+  query_mode: aggregate
+query_context: '{"datasource": {"id": 0, "type": "table"}, "force": false, "queries":
+  [{"extras": {"having": "", "where": ""}, "applied_time_extras": {}, "annotation_layers":
+  [], "series_limit": 0, "group_others_when_limit_reached": false, "order_desc": true,
+  "url_params": {}, "custom_params": {}, "custom_form_data": {}, "time_offsets": [],
+  "filters": [], "columns": ["campaign_name", "channel", "status"], "metrics": [{"aggregate":
+  "SUM", "column": {"column_name": "budget"}, "expressionType": "SIMPLE", "label":
+  "SUM(budget)", "optionName": "metric_budget", "sqlExpression": null, "hasCustomLabel":
+  false, "datasourceWarning": false}, {"aggregate": "SUM", "column": {"column_name":
+  "spend_to_date"}, "expressionType": "SIMPLE", "label": "SUM(spend_to_date)", "optionName":
+  "metric_spend_to_date", "sqlExpression": null, "hasCustomLabel": false, "datasourceWarning":
+  false}], "orderby": [[{"aggregate": "SUM", "column": {"column_name": "budget"},
+  "expressionType": "SIMPLE", "label": "SUM(budget)", "optionName": "metric_budget",
+  "sqlExpression": null, "hasCustomLabel": false, "datasourceWarning": false}, false]],
+  "row_limit": 1000, "post_processing": []}], "form_data": {"viz_type": "ag-grid-table",
+  "all_columns": ["campaign_name", "channel", "status"], "metrics": [{"aggregate":
+  "SUM", "column": {"column_name": "budget"}, "expressionType": "SIMPLE", "label":
+  "SUM(budget)", "optionName": "metric_budget", "sqlExpression": null, "hasCustomLabel":
+  false, "datasourceWarning": false}, {"aggregate": "SUM", "column": {"column_name":
+  "spend_to_date"}, "expressionType": "SIMPLE", "label": "SUM(spend_to_date)", "optionName":
+  "metric_spend_to_date", "sqlExpression": null, "hasCustomLabel": false, "datasourceWarning":
+  false}], "groupby": ["campaign_name", "channel", "status"], "query_mode": "aggregate"},
+  "result_format": "json", "result_type": "full"}'
+cache_timeout: null
+uuid: 79f55736-cf24-4b5e-9d9f-ba42b18d7ef2
+version: 1.0.0
+dataset_uuid: b64b2e48-2167-4663-857a-7799d2a12df7
+tags: []
