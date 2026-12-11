@@ -97,76 +97,6 @@ position:
     - TAB-S4nwf61YlWo0Pf744O2RC
     - ROW-WoRGs0qQ49TySpkkymryS
     type: CHART
-  CHART-136:
-    children: []
-    id: CHART-136
-    meta:
-      chartId: 136
-      height: 50
-      sliceName: Customers by Plan
-      uuid: null
-      width: 5
-    parents:
-    - ROOT_ID
-    - GRID_ID
-    - ROW-0
-    type: CHART
-  CHART-137:
-    children: []
-    id: CHART-137
-    meta:
-      chartId: 137
-      height: 50
-      sliceName: Customers by Region
-      uuid: null
-      width: 5
-    parents:
-    - ROOT_ID
-    - GRID_ID
-    - ROW-1
-    type: CHART
-  CHART-138:
-    children: []
-    id: CHART-138
-    meta:
-      chartId: 138
-      height: 50
-      sliceName: Customer Growth Over Time
-      uuid: null
-      width: 5
-    parents:
-    - ROOT_ID
-    - GRID_ID
-    - ROW-2
-    type: CHART
-  CHART-139:
-    children: []
-    id: CHART-139
-    meta:
-      chartId: 139
-      height: 50
-      sliceName: Customers by Industry
-      uuid: null
-      width: 5
-    parents:
-    - ROOT_ID
-    - GRID_ID
-    - ROW-3
-    type: CHART
-  CHART-140:
-    children: []
-    id: CHART-140
-    meta:
-      chartId: 140
-      height: 50
-      sliceName: Customers by Size
-      uuid: null
-      width: 5
-    parents:
-    - ROOT_ID
-    - GRID_ID
-    - ROW-4
-    type: CHART
   CHART-3Cl5ZlIwoVipQIFJAs0eP:
     children: []
     id: CHART-3Cl5ZlIwoVipQIFJAs0eP
@@ -423,17 +353,6 @@ position:
     - ROW-GVvPLUWFezrqGWyNeN4oT
     type: CHART
   DASHBOARD_VERSION_KEY: v2
-  GRID_ID:
-    children:
-    - ROW-0
-    - ROW-1
-    - ROW-2
-    - ROW-3
-    - ROW-4
-    id: GRID_ID
-    parents:
-    - ROOT_ID
-    type: GRID
   HEADER_ID:
     id: HEADER_ID
     meta:
@@ -493,7 +412,6 @@ position:
   ROOT_ID:
     children:
     - TABS-pR46v_b9_P2UZR1JTTQ_V
-    - GRID_ID
     id: ROOT_ID
     type: ROOT
   ROW--aHM_oDFWOl-1vVe7czzb:
@@ -507,56 +425,6 @@ position:
     - ROOT_ID
     - TABS-pR46v_b9_P2UZR1JTTQ_V
     - TAB-ImqR0YZg_O3_7OYV7-Jd8
-    type: ROW
-  ROW-0:
-    children:
-    - CHART-136
-    id: ROW-0
-    meta:
-      background: BACKGROUND_TRANSPARENT
-    parents:
-    - ROOT_ID
-    - GRID_ID
-    type: ROW
-  ROW-1:
-    children:
-    - CHART-137
-    id: ROW-1
-    meta:
-      background: BACKGROUND_TRANSPARENT
-    parents:
-    - ROOT_ID
-    - GRID_ID
-    type: ROW
-  ROW-2:
-    children:
-    - CHART-138
-    id: ROW-2
-    meta:
-      background: BACKGROUND_TRANSPARENT
-    parents:
-    - ROOT_ID
-    - GRID_ID
-    type: ROW
-  ROW-3:
-    children:
-    - CHART-139
-    id: ROW-3
-    meta:
-      background: BACKGROUND_TRANSPARENT
-    parents:
-    - ROOT_ID
-    - GRID_ID
-    type: ROW
-  ROW-4:
-    children:
-    - CHART-140
-    id: ROW-4
-    meta:
-      background: BACKGROUND_TRANSPARENT
-    parents:
-    - ROOT_ID
-    - GRID_ID
     type: ROW
   ROW-Bxvf2mE2cmGJj6HUrYcoc:
     children:

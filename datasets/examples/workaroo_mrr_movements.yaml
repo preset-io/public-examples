@@ -38,8 +38,8 @@ columns:
   advanced_data_type: null
   groupby: true
   filterable: true
-  expression: '"movement_date" + make_interval(days => ((CURRENT_DATE - DATE ''2026-12-31'')
-    / 7 * 7))'
+  expression: '"movement_date" + make_interval(days => (floor((CURRENT_DATE - DATE
+    ''2026-12-31'') / 7.0) * 7)::int)'
   description: Date of the MRR change.
   python_date_format: null
   datetime_format: null

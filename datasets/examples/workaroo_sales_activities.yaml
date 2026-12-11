@@ -1,0 +1,121 @@
+table_name: workaroo_sales_activities
+main_dttm_col: activity_date
+currency_code_column: null
+description: Sales rep activities (calls, emails, demos, meetings) logged against
+  opportunities. One row per activity.
+default_endpoint: null
+offset: 0
+cache_timeout: null
+catalog: preset_qa
+schema: public
+sql: ''
+params: null
+template_params: null
+filter_select_enabled: true
+fetch_values_predicate: null
+extra: null
+normalize_columns: false
+always_filter_main_dttm: false
+folders: null
+uuid: 8bf41049-0596-5651-a9b6-dcd17da3a5d8
+metrics:
+- metric_name: count
+  verbose_name: COUNT(*)
+  metric_type: count
+  expression: COUNT(*)
+  description: Number of rows.
+  d3format: null
+  currency: null
+  extra:
+    warning_markdown: ''
+  warning_text: null
+  uuid: d8f3f640-e5aa-4084-a312-b09a037da37c
+columns:
+- column_name: activity_id
+  verbose_name: null
+  is_dttm: false
+  is_active: true
+  type: BIGINT
+  advanced_data_type: null
+  groupby: true
+  filterable: true
+  expression: null
+  description: Sales activity ID.
+  python_date_format: null
+  extra: null
+- column_name: opportunity_id
+  verbose_name: null
+  is_dttm: false
+  is_active: true
+  type: BIGINT
+  advanced_data_type: null
+  groupby: true
+  filterable: true
+  expression: null
+  description: Opportunity ID (joins to workaroo_opportunities).
+  python_date_format: null
+  extra: null
+- column_name: rep_id
+  verbose_name: null
+  is_dttm: false
+  is_active: true
+  type: BIGINT
+  advanced_data_type: null
+  groupby: true
+  filterable: true
+  expression: null
+  description: Sales rep ID (joins to workaroo_sales_reps).
+  python_date_format: null
+  extra: null
+- column_name: activity_type
+  verbose_name: null
+  is_dttm: false
+  is_active: true
+  type: TEXT
+  advanced_data_type: null
+  groupby: true
+  filterable: true
+  expression: null
+  description: Activity type (call, email, demo, meeting).
+  python_date_format: null
+  extra: null
+- column_name: activity_date
+  verbose_name: null
+  is_dttm: true
+  is_active: true
+  type: TIMESTAMP WITHOUT TIME ZONE
+  advanced_data_type: null
+  groupby: true
+  filterable: true
+  expression: '"activity_date" + make_interval(days => (floor((CURRENT_DATE - DATE
+    ''2026-12-31'') / 7.0) * 7)::int)'
+  description: Date of the activity.
+  python_date_format: null
+  extra: null
+- column_name: outcome
+  verbose_name: null
+  is_dttm: false
+  is_active: true
+  type: TEXT
+  advanced_data_type: null
+  groupby: true
+  filterable: true
+  expression: null
+  description: Activity outcome.
+  python_date_format: null
+  extra: null
+- column_name: duration_minutes
+  verbose_name: null
+  is_dttm: false
+  is_active: true
+  type: BIGINT
+  advanced_data_type: null
+  groupby: true
+  filterable: true
+  expression: null
+  description: Activity length in minutes.
+  python_date_format: null
+  extra: null
+version: 1.0.0
+database_uuid: a2dc77af-e654-49bb-b321-40f6b559a1ee
+data: https://raw.githubusercontent.com/preset-io/public-examples/master/data/workaroo_sales_activities.csv.gz

@@ -125,8 +125,8 @@ columns:
   advanced_data_type: null
   groupby: true
   filterable: true
-  expression: '"termination_date" + make_interval(days => ((CURRENT_DATE - DATE ''2026-12-31'')
-    / 7 * 7))'
+  expression: '"termination_date" + make_interval(days => (floor((CURRENT_DATE - DATE
+    ''2026-12-31'') / 7.0) * 7)::int)'
   description: Date the employee left (empty if still employed).
   python_date_format: null
   datetime_format: null
@@ -141,8 +141,8 @@ columns:
   advanced_data_type: null
   groupby: true
   filterable: true
-  expression: '"hire_date" + make_interval(days => ((CURRENT_DATE - DATE ''2026-12-31'')
-    / 7 * 7))'
+  expression: '"hire_date" + make_interval(days => (floor((CURRENT_DATE - DATE ''2026-12-31'')
+    / 7.0) * 7)::int)'
   description: Date the employee was hired.
   python_date_format: null
   datetime_format: null

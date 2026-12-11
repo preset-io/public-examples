@@ -38,8 +38,8 @@ columns:
   advanced_data_type: null
   groupby: true
   filterable: true
-  expression: '"actual_close_date" + make_interval(days => ((CURRENT_DATE - DATE ''2026-12-31'')
-    / 7 * 7))'
+  expression: '"actual_close_date" + make_interval(days => (floor((CURRENT_DATE -
+    DATE ''2026-12-31'') / 7.0) * 7)::int)'
   description: Date the deal actually closed (empty if open).
   python_date_format: null
   datetime_format: null
@@ -53,8 +53,8 @@ columns:
   advanced_data_type: null
   groupby: true
   filterable: true
-  expression: '"expected_close_date" + make_interval(days => ((CURRENT_DATE - DATE
-    ''2026-12-31'') / 7 * 7))'
+  expression: '"expected_close_date" + make_interval(days => (floor((CURRENT_DATE
+    - DATE ''2026-12-31'') / 7.0) * 7)::int)'
   description: Expected close date.
   python_date_format: null
   datetime_format: null
@@ -68,8 +68,8 @@ columns:
   advanced_data_type: null
   groupby: true
   filterable: true
-  expression: '"created_at" + make_interval(days => ((CURRENT_DATE - DATE ''2026-12-31'')
-    / 7 * 7))'
+  expression: '"created_at" + make_interval(days => (floor((CURRENT_DATE - DATE ''2026-12-31'')
+    / 7.0) * 7)::int)'
   description: When the opportunity was created.
   python_date_format: null
   datetime_format: null

@@ -57,8 +57,8 @@ columns:
   advanced_data_type: null
   groupby: true
   filterable: true
-  expression: '"created_at" + make_interval(days => ((CURRENT_DATE - DATE ''2026-12-31'')
-    / 7 * 7))'
+  expression: '"created_at" + make_interval(days => (floor((CURRENT_DATE - DATE ''2026-12-31'')
+    / 7.0) * 7)::int)'
   description: When the customer account was created.
   python_date_format: null
   datetime_format: null
@@ -72,8 +72,8 @@ columns:
   advanced_data_type: null
   groupby: true
   filterable: true
-  expression: '"churned_at" + make_interval(days => ((CURRENT_DATE - DATE ''2026-12-31'')
-    / 7 * 7))'
+  expression: '"churned_at" + make_interval(days => (floor((CURRENT_DATE - DATE ''2026-12-31'')
+    / 7.0) * 7)::int)'
   description: When the customer churned (empty if still a customer).
   python_date_format: null
   datetime_format: null
@@ -189,7 +189,7 @@ columns:
   description: Customer's country.
   python_date_format: null
   datetime_format: null
-  extra: {}
+  extra: &id001 {}
   uuid: f618b58e-e5f2-4021-b624-fbebcc597cbe
 - column_name: churn_reason
   verbose_name: null
@@ -247,6 +247,20 @@ columns:
   datetime_format: null
   extra: {}
   uuid: aa39145a-ccc8-49b9-9faf-5fefb48a2ba1
+- column_name: city
+  verbose_name: null
+  is_dttm: false
+  is_active: true
+  type: VARCHAR(100)
+  advanced_data_type: null
+  groupby: true
+  filterable: true
+  expression: null
+  description: Customer's city.
+  python_date_format: null
+  datetime_format: null
+  extra: *id001
+  uuid: f618b58e-e5f2-4021-b624-fbebcc597cbe
 version: 1.0.0
 database_uuid: a2dc77af-e654-49bb-b321-40f6b559a1ee
 data: https://raw.githubusercontent.com/preset-io/public-examples/master/data/workaroo_customers.csv.gz

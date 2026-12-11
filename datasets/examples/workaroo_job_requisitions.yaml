@@ -70,8 +70,8 @@ columns:
   advanced_data_type: null
   groupby: true
   filterable: true
-  expression: '"opened_date" + make_interval(days => ((CURRENT_DATE - DATE ''2026-12-31'')
-    / 7 * 7))'
+  expression: '"opened_date" + make_interval(days => (floor((CURRENT_DATE - DATE ''2026-12-31'')
+    / 7.0) * 7)::int)'
   description: Date the job opening was posted.
   python_date_format: null
   datetime_format: null
@@ -86,8 +86,8 @@ columns:
   advanced_data_type: null
   groupby: true
   filterable: true
-  expression: '"filled_date" + make_interval(days => ((CURRENT_DATE - DATE ''2026-12-31'')
-    / 7 * 7))'
+  expression: '"filled_date" + make_interval(days => (floor((CURRENT_DATE - DATE ''2026-12-31'')
+    / 7.0) * 7)::int)'
   description: Date the job was filled.
   python_date_format: null
   datetime_format: null
@@ -102,8 +102,8 @@ columns:
   advanced_data_type: null
   groupby: true
   filterable: true
-  expression: '"closed_date" + make_interval(days => ((CURRENT_DATE - DATE ''2026-12-31'')
-    / 7 * 7))'
+  expression: '"closed_date" + make_interval(days => (floor((CURRENT_DATE - DATE ''2026-12-31'')
+    / 7.0) * 7)::int)'
   description: Date the requisition was closed.
   python_date_format: null
   datetime_format: null

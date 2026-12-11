@@ -87,8 +87,8 @@ columns:
   advanced_data_type: null
   groupby: true
   filterable: true
-  expression: '"hired_at" + make_interval(days => ((CURRENT_DATE - DATE ''2026-12-31'')
-    / 7 * 7))'
+  expression: '"hired_at" + make_interval(days => (floor((CURRENT_DATE - DATE ''2026-12-31'')
+    / 7.0) * 7)::int)'
   description: Date the rep was hired.
   python_date_format: null
   extra: null

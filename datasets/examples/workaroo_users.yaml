@@ -38,8 +38,8 @@ columns:
   advanced_data_type: null
   groupby: true
   filterable: true
-  expression: '"activated_at" + make_interval(days => ((CURRENT_DATE - DATE ''2026-12-31'')
-    / 7 * 7))'
+  expression: '"activated_at" + make_interval(days => (floor((CURRENT_DATE - DATE
+    ''2026-12-31'') / 7.0) * 7)::int)'
   description: When the user became active (empty if never activated).
   python_date_format: null
   datetime_format: null
@@ -53,8 +53,8 @@ columns:
   advanced_data_type: null
   groupby: true
   filterable: true
-  expression: '"last_login_at" + make_interval(days => ((CURRENT_DATE - DATE ''2026-12-31'')
-    / 7 * 7))'
+  expression: '"last_login_at" + make_interval(days => (floor((CURRENT_DATE - DATE
+    ''2026-12-31'') / 7.0) * 7)::int)'
   description: User's most recent login.
   python_date_format: null
   datetime_format: null
@@ -68,8 +68,8 @@ columns:
   advanced_data_type: null
   groupby: true
   filterable: true
-  expression: '"created_at" + make_interval(days => ((CURRENT_DATE - DATE ''2026-12-31'')
-    / 7 * 7))'
+  expression: '"created_at" + make_interval(days => (floor((CURRENT_DATE - DATE ''2026-12-31'')
+    / 7.0) * 7)::int)'
   description: When the user account was created.
   python_date_format: null
   datetime_format: null
@@ -83,8 +83,8 @@ columns:
   advanced_data_type: null
   groupby: true
   filterable: true
-  expression: '"deactivated_at" + make_interval(days => ((CURRENT_DATE - DATE ''2026-12-31'')
-    / 7 * 7))'
+  expression: '"deactivated_at" + make_interval(days => (floor((CURRENT_DATE - DATE
+    ''2026-12-31'') / 7.0) * 7)::int)'
   description: When the user was deactivated (empty if active).
   python_date_format: null
   datetime_format: null

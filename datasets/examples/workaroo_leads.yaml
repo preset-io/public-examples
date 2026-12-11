@@ -38,8 +38,8 @@ columns:
   advanced_data_type: null
   groupby: true
   filterable: true
-  expression: '"created_at" + make_interval(days => ((CURRENT_DATE - DATE ''2026-12-31'')
-    / 7 * 7))'
+  expression: '"created_at" + make_interval(days => (floor((CURRENT_DATE - DATE ''2026-12-31'')
+    / 7.0) * 7)::int)'
   description: When the lead was created.
   python_date_format: null
   datetime_format: null
@@ -53,8 +53,8 @@ columns:
   advanced_data_type: null
   groupby: true
   filterable: true
-  expression: '"qualified_at" + make_interval(days => ((CURRENT_DATE - DATE ''2026-12-31'')
-    / 7 * 7))'
+  expression: '"qualified_at" + make_interval(days => (floor((CURRENT_DATE - DATE
+    ''2026-12-31'') / 7.0) * 7)::int)'
   description: When the lead was qualified.
   python_date_format: null
   datetime_format: null
